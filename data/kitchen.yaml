@@ -83,3 +83,8 @@ substitutions:
     members:
       - braising steak
       - beef shin
+
+  - group: lamb
+    members:
+      - lamb cutlets
+      - lamb chops

@@ -98,9 +98,48 @@
         "braising steak",
         "beef shin"
       ]
+    },
+    {
+      "group": "lamb",
+      "members": [
+        "lamb cutlets",
+        "lamb chops"
+      ]
     }
   ],
   "recipes": [
+    {
+      "id": "abbacchio_scottadito",
+      "name": "Abbacchio Scottadito",
+      "teaches": "Scottadito means burnt fingers — these lamb cutlets are eaten straight off the griddle while too hot to hold politely. The technique teaches the value of a proper marinade and very high heat. Marinating breaks down surface proteins and carries flavour into the meat; the griddle sears at temperatures above 250°C, creating the charred crust that defines the dish. The interior stays pink only if the cutlets are thin and the heat is high — a tepid pan gives you grey meat and no crust.\n",
+      "method": [
+        "Lay lamb cutlets between baking paper and bash lightly to an even thickness of about 1cm. Place in a dish.",
+        "Make a marinade by combining olive oil, crushed garlic, chopped rosemary, lemon zest and black pepper. Pour over the cutlets, turn to coat and marinate at least 1 hour, ideally overnight in the fridge.",
+        "Remove from the fridge 30 minutes before cooking. Pat lightly dry — excess marinade burns before the meat sears.",
+        "Heat a griddle pan or heavy skillet until smoking hot. Season the cutlets with salt only now.",
+        "Cook 2-3 minutes per side for medium-rare. Rest 2 minutes, then serve with lemon wedges, fresh mint and parsley. Eat immediately."
+      ],
+      "prep_minutes": 70,
+      "cook_minutes": 10,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "lamb cutlets",
+          "rosemary",
+          "lemon"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "mint"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
     {
       "id": "acquacotta",
       "name": "Acquacotta",
@@ -366,6 +405,70 @@
       }
     },
     {
+      "id": "costolette_di_maiale",
+      "name": "Costolette di Maiale alla Salvia",
+      "teaches": "Pork chops teach the importance of resting: the proteins contract violently during cooking and the juices are forced to the centre. Rest the chops on a warm board for at least five minutes after cooking — the proteins relax and the juices redistribute throughout the meat. A pork chop cut open immediately after the pan will bleed half its moisture onto the plate.\n",
+      "method": [
+        "Pat pork chops completely dry. Season both sides generously with salt and pepper.",
+        "Heat olive oil in a heavy pan over medium-high. Lay in chops and cook without moving for 4-5 minutes until a deep golden crust forms. Flip and cook 3-4 more minutes.",
+        "Add butter, whole sage leaves and garlic to the pan. Tilt the pan and baste the chops continuously with the foaming butter for 1-2 minutes.",
+        "Remove chops to a warm board and rest 5 minutes — do not skip this step.",
+        "Add capers to the butter remaining in the pan. Squeeze over lemon and let it sizzle. Spoon the sauce over the rested chops."
+      ],
+      "prep_minutes": 5,
+      "cook_minutes": 16,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "pork chops",
+          "sage",
+          "lemon"
+        ],
+        "supporting": [
+          "butter",
+          "capers"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "cozze_al_vino",
+      "name": "Cozze al Vino Bianco",
+      "teaches": "Mussels teach the fastest of all Italian seafood techniques — from cold pan to table in under fifteen minutes. The single critical lesson is checking that each raw mussel is alive before cooking: tap any open ones sharply on the worktop. If they close, they are alive and safe. If they stay open, discard them. After cooking, discard any that stay shut — they were dead and never opened. All others are safe to eat.\n",
+      "method": [
+        "Scrub mussels under cold running water. Pull away any beards. Tap any open mussels on the worktop — discard those that do not close.",
+        "Warm olive oil in a large, wide pan with a lid over medium heat. Add finely sliced shallots and cook 3 minutes. Add garlic and cook 1 minute.",
+        "Turn heat to high. Add mussels and pour over the wine. Clamp on the lid.",
+        "Cook 3-4 minutes, shaking the pan once or twice, until all mussels have opened. Discard any that remain shut.",
+        "Scatter parsley, squeeze over lemon and grind over black pepper. Serve straight from the pan with crusty bread to mop up the broth."
+      ],
+      "prep_minutes": 15,
+      "cook_minutes": 12,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "fresh mussels",
+          "dry white wine",
+          "flat leaf parsley"
+        ],
+        "supporting": [
+          "shallots",
+          "lemon",
+          "crusty bread"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "black pepper"
+        ]
+      }
+    },
+    {
       "id": "fagioli_al_tonno",
       "name": "Fagioli al Tonno",
       "teaches": "A no-cook assembly that teaches composition by contrast: creamy beans, flaky tuna, sharp acid from the lemon, grassy oil. Everything already carries salt, so seasoning goes in last and with restraint — taste before you add anything.\n",
@@ -392,6 +495,37 @@
         ],
         "pantry": [
           "olive oil",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "fagioli_alluccelletto",
+      "name": "Fagioli all'Uccelletto",
+      "teaches": "One of the simplest Tuscan preparations, this dish teaches how beans become a complete course rather than a side. The sage-infused oil flavours the beans from the outside while crushed beans thicken the sauce from within. Drain and rinse tinned beans thoroughly — the canning liquid is starchy and dulls the final flavour of the dish.\n",
+      "method": [
+        "Drain and rinse the cannellini beans thoroughly. Set aside.",
+        "Warm olive oil in a pan over medium heat. Add sage leaves and fry gently for 1 minute until fragrant. Add garlic and cook 30 seconds.",
+        "Add tomatoes and simmer 8 minutes until slightly reduced. Add the beans and stir to combine.",
+        "Simmer 10 minutes. Crush a quarter of the beans against the side of the pan with a spoon to thicken the sauce naturally.",
+        "Taste and season generously. Serve with crusty bread or as a side to grilled meat."
+      ],
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "tinned cannellini beans",
+          "tinned tomatoes",
+          "sage"
+        ],
+        "supporting": [
+          "onion"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
           "table salt",
           "black pepper"
         ]
@@ -638,6 +772,69 @@
           "table salt",
           "black pepper",
           "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "panna_cotta",
+      "name": "Panna Cotta",
+      "teaches": "Panna cotta teaches gelatine — the most precise of all setting agents. Too little and the cream stays liquid; too much and the texture becomes rubbery and bounces like jelly. The correct set is just barely self-supporting: the panna cotta should tremble when the plate is moved. Gelatine must be bloomed in cold water first to soften, then dissolved in warm cream — never boiling, which destroys its setting power. Patience during unmoulding is everything: run a thin knife around the edge and invert onto the plate in one clean movement.\n",
+      "method": [
+        "Soak gelatine leaves in a bowl of cold water for 5 minutes until completely soft and floppy.",
+        "Combine cream, milk, sugar and vanilla in a saucepan. Heat over medium heat, stirring, until just below the boil — small bubbles at the edges. Remove from heat.",
+        "Squeeze excess water from the gelatine. Add to the warm cream and stir until completely dissolved. Do not reheat.",
+        "Pour into lightly oiled moulds or small glasses. Cool to room temperature, then refrigerate at least 4 hours, ideally overnight.",
+        "To unmould, run a thin knife around the edge of each mould, place a plate on top and invert with a clean movement. Serve with raspberries."
+      ],
+      "prep_minutes": 15,
+      "cook_minutes": 5,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "double cream",
+          "gelatine leaves",
+          "caster sugar",
+          "vanilla extract"
+        ],
+        "supporting": [
+          "fresh raspberries",
+          "whole milk"
+        ],
+        "pantry": [
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "panzanella",
+      "name": "Panzanella",
+      "teaches": "Panzanella teaches the Tuscan instinct for waste-nothing cooking — stale bread is not a substitute for fresh here, it is the point. The bread must be soaked in cold water and then squeezed bone-dry before dressing, which softens it without turning it to paste. The dressing is a simple vinaigrette, but the tomatoes release their juice into it as the salad rests, deepening the flavour. It improves enormously over 30 minutes and should never be served immediately.\n",
+      "method": [
+        "Tear bread into rough 3cm chunks. Soak in cold water for 5 minutes until softened. Squeeze firmly in your hands until nearly dry. Break into pieces in a large bowl.",
+        "Slice tomatoes into wedges, removing any tough cores. Season lightly and leave for 5 minutes — the juice will run and become part of the dressing.",
+        "Slice red onion very thinly. Soak in cold water for 10 minutes to mellow the sharpness, then drain.",
+        "Combine bread, tomatoes (with all their juice), drained onion, capers and sliced cucumber. Dress with olive oil and a splash of white wine vinegar. Season well. Tear basil over the top.",
+        "Rest at room temperature for at least 30 minutes before serving so the bread absorbs all the juices."
+      ],
+      "prep_minutes": 25,
+      "cook_minutes": 0,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "stale crusty bread",
+          "tomatoes",
+          "basil",
+          "red onion"
+        ],
+        "supporting": [
+          "capers",
+          "cucumber"
+        ],
+        "pantry": [
+          "olive oil",
+          "white wine vinegar",
+          "table salt",
+          "black pepper"
         ]
       }
     },
@@ -1075,6 +1272,36 @@
       }
     },
     {
+      "id": "patate_al_rosmarino",
+      "name": "Patate al Rosmarino",
+      "teaches": "Roasted potatoes teach the relationship between surface area, moisture and heat. Parboiling until just starting to soften, then roughing up the surface by shaking in a colander, gives the potato more surface to crisp. Heating the oil in the tray before the potatoes go in means the outside starts frying the moment it makes contact — the difference between a pale, soft roast potato and a shatteringly crisp one.\n",
+      "method": [
+        "Preheat oven to 220°C. Pour a generous layer of olive oil into a roasting tray and put it in the oven to heat while you prepare the potatoes.",
+        "Peel potatoes and cut into 4-5cm chunks. Boil in well-salted water for 8 minutes until just starting to soften at the edges but still firm in the centre.",
+        "Drain and let steam dry for 1 minute. Shake the colander vigorously to rough up the edges.",
+        "Carefully tip potatoes into the hot oil — they should sizzle immediately. Add whole garlic cloves and rosemary sprigs. Season and toss to coat.",
+        "Roast 35-40 minutes, turning once halfway, until deeply golden and crisp. Squeeze over a little lemon juice to serve."
+      ],
+      "prep_minutes": 10,
+      "cook_minutes": 45,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "floury potatoes",
+          "rosemary"
+        ],
+        "supporting": [
+          "lemon"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
       "id": "peperonata",
       "name": "Peperonata",
       "teaches": "Peperonata teaches long pepper cookery: the capsicums must be allowed to fully collapse and release their water, concentrating their natural sweetness. The dish should not be rushed — the soft, almost jammy result is entirely different from quickly sautéed peppers.\n",
@@ -1177,6 +1404,38 @@
           "table salt",
           "black pepper",
           "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pollo_al_forno",
+      "name": "Pollo al Forno",
+      "teaches": "Bone-in chicken thighs teach oven roasting fundamentals — they are forgiving enough for weeknights but teach the same principles as a whole bird. High initial heat sets a golden skin; the residual heat inside the thigh continues cooking the meat after the oven opens. Resting is not optional: cutting straight away loses half the moisture to the board. The skin must be completely dry before it goes into the oven or it steams instead of crisping.\n",
+      "method": [
+        "Preheat oven to 220°C. Pat chicken thighs completely dry with kitchen paper. Season aggressively with salt and pepper on both sides.",
+        "Arrange thighs skin-side up in a single layer in a roasting tin. Tuck in garlic cloves, rosemary sprigs, halved onion, cherry tomatoes and lemon slices. Drizzle with olive oil.",
+        "Splash white wine into the base of the tin. Roast 45-50 minutes until the skin is deeply golden and the juices run clear when the thickest part is pierced.",
+        "Rest 10 minutes before serving. Spoon the pan juices over the chicken as a sauce."
+      ],
+      "prep_minutes": 10,
+      "cook_minutes": 50,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "chicken thighs",
+          "lemon",
+          "rosemary"
+        ],
+        "supporting": [
+          "onion",
+          "cherry tomatoes",
+          "dry white wine"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
         ]
       }
     },
@@ -1719,6 +1978,37 @@
           "garlic",
           "table salt",
           "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisù",
+      "teaches": "Tiramisù teaches two things simultaneously — the zabaglione base and the whipped mascarpone. The egg yolks must be beaten with sugar until they triple in volume and the mixture holds a ribbon: this incorporates air that lightens the otherwise dense mascarpone. The savoiardi must be dipped briefly — one second per side — not soaked. Oversaturated biscuits collapse the structure entirely. The dish must rest overnight in the fridge; the flavours merge and the texture firms from a soft cream to something that can be cut cleanly.\n",
+      "method": [
+        "Brew strong espresso and allow to cool. Add marsala if using. Pour into a shallow dish for dipping.",
+        "Separate eggs. Beat yolks with sugar in a bowl set over a pan of barely simmering water, whisking continuously for 8-10 minutes until pale, thick and the mixture holds a ribbon when the whisk is lifted.",
+        "Remove from heat. Beat in mascarpone until smooth — the mixture should be thick and moussey.",
+        "In a clean bowl, whisk egg whites to stiff peaks. Fold gently into the mascarpone mixture in two additions, keeping as much air as possible.",
+        "Dip each savoiardo briefly — one second per side — in the coffee. Layer in a dish, cover with cream, repeat. Dust cocoa powder over the top. Refrigerate overnight before serving."
+      ],
+      "prep_minutes": 30,
+      "cook_minutes": 0,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "mascarpone",
+          "eggs",
+          "savoiardi",
+          "espresso",
+          "caster sugar"
+        ],
+        "supporting": [
+          "marsala wine",
+          "cocoa powder"
+        ],
+        "pantry": [
+          "water"
         ]
       }
     },

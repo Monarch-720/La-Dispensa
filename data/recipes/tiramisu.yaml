@@ -1,0 +1,31 @@
+name: Tiramisù
+prep_minutes: 30
+cook_minutes: 0
+complexity: 3
+teaches: >
+  Tiramisù teaches two things simultaneously — the zabaglione base and the
+  whipped mascarpone. The egg yolks must be beaten with sugar until they
+  triple in volume and the mixture holds a ribbon: this incorporates air that
+  lightens the otherwise dense mascarpone. The savoiardi must be dipped
+  briefly — one second per side — not soaked. Oversaturated biscuits collapse
+  the structure entirely. The dish must rest overnight in the fridge; the
+  flavours merge and the texture firms from a soft cream to something that
+  can be cut cleanly.
+ingredients:
+  core:
+    - mascarpone
+    - eggs
+    - savoiardi
+    - espresso
+    - caster sugar
+  supporting:
+    - marsala wine
+    - cocoa powder
+  pantry:
+    - water
+method:
+  - Brew strong espresso and allow to cool. Add marsala if using. Pour into a shallow dish for dipping.
+  - Separate eggs. Beat yolks with sugar in a bowl set over a pan of barely simmering water, whisking continuously for 8-10 minutes until pale, thick and the mixture holds a ribbon when the whisk is lifted.
+  - Remove from heat. Beat in mascarpone until smooth — the mixture should be thick and moussey.
+  - In a clean bowl, whisk egg whites to stiff peaks. Fold gently into the mascarpone mixture in two additions, keeping as much air as possible.
+  - Dip each savoiardo briefly — one second per side — in the coffee. Layer in a dish, cover with cream, repeat. Dust cocoa powder over the top. Refrigerate overnight before serving.

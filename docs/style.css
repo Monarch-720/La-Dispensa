@@ -875,3 +875,28 @@ body {
   cursor: pointer;
 }
 .unsync-btn:hover { color: #c0392b; border-color: #c0392b; }
+
+/* ── Search ── */
+
+.search-wrap {
+  margin-bottom: 14px;
+}
+
+#search-input {
+  width: 100%;
+  background: var(--limestone);
+  border: 1px solid var(--limestone-3);
+  border-radius: var(--radius);
+  padding: 9px 14px;
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  color: var(--ink);
+  outline: none;
+}
+
+#search-input:focus {
+  border-color: var(--green-mid);
+  box-shadow: 0 0 0 2px rgba(46, 102, 72, 0.15);
+}
+
+#search-input::placeholder { color: var(--limestone-3); }

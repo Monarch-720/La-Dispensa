@@ -70,6 +70,8 @@ let householdCode = null;
 let fbRef         = null;
 let syncActive    = false;
 
+let searchQuery = '';
+
 const TIME_BUCKETS = [
   { label: 'No limit', value: 0 },
   { label: '< 30m',    value: 30 },
@@ -417,7 +419,15 @@ function render() {
     scoreRecipe(r, cupboard, pantryOff, DATA.substitutions)
   );
 
-  const scored = allScored.filter(s => {
+  // Search filter — matches recipe name or any core/supporting ingredient
+  const sq = searchQuery.trim().toLowerCase();
+  const afterSearch = sq ? allScored.filter(s => {
+    if (s.recipe.name.toLowerCase().includes(sq)) return true;
+    const ings = s.recipe.ingredients;
+    return [...(ings.core || []), ...(ings.supporting || [])].some(i => i.toLowerCase().includes(sq));
+  }) : allScored;
+
+  const scored = afterSearch.filter(s => {
     const r = s.recipe;
     if ((r.complexity ?? 1) > maxComplexity) return false;
     if (maxTotalMins > 0) {
@@ -447,7 +457,9 @@ function render() {
 
   const total = allScored.length;
   const shown = scored.length;
-  if (shown < total) {
+  if (sq) {
+    count.textContent = `${shown} result${shown !== 1 ? 's' : ''} for "${sq}"`;
+  } else if (shown < total) {
     count.textContent = `${shown} of ${total} recipe${total !== 1 ? 's' : ''} (filtered)`;
   } else {
     count.textContent = `${shown} recipe${shown !== 1 ? 's' : ''}`;
@@ -896,6 +908,15 @@ async function init() {
     });
   }
   if (unsyncBtn) unsyncBtn.addEventListener('click', disconnectHousehold);
+
+  // Search
+  const searchInput = document.getElementById('search-input');
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      searchQuery = searchInput.value;
+      render();
+    });
+  }
 
   // Auto-reconnect if previously paired
   if (householdCode && FIREBASE_CONFIG) connectHousehold(householdCode);
