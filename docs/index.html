@@ -17,6 +17,7 @@
     <header class="app-header">
       <h1>La Dispensa</h1>
       <span class="tagline">rank dishes by your fridge</span>
+      <button id="rail-toggle" class="rail-toggle-btn" aria-label="Toggle filters">Filters</button>
     </header>
 
     <aside class="left-rail">
@@ -38,22 +39,28 @@
         <div id="chips" class="chips" style="margin-top:10px;"></div>
       </section>
 
-      <section>
-        <div class="section-title">Pantry staples</div>
-        <div id="pantry-toggles" class="pantry-grid"></div>
-      </section>
+      <div id="collapsible-rail">
+        <section>
+          <div class="section-title">Pantry staples</div>
+          <div id="pantry-toggles" class="pantry-grid"></div>
+        </section>
 
-      <section>
-        <div class="section-title">Filters</div>
-        <div class="filter-row">
-          <span class="filter-label">Max complexity</span>
-          <div id="filter-complexity" class="filter-buttons"></div>
-        </div>
-        <div class="filter-row" style="margin-top:10px;">
-          <span class="filter-label">Max total time</span>
-          <select id="filter-time" class="filter-select"></select>
-        </div>
-      </section>
+        <section>
+          <div class="section-title">Filters</div>
+          <div class="filter-row">
+            <span class="filter-label">Max complexity</span>
+            <div id="filter-complexity" class="filter-buttons"></div>
+          </div>
+          <div class="filter-row" style="margin-top:10px;">
+            <span class="filter-label">Max total time</span>
+            <select id="filter-time" class="filter-select"></select>
+          </div>
+          <div class="filter-row" style="margin-top:10px;">
+            <span class="filter-label">Sort by</span>
+            <div id="filter-sort" class="filter-buttons"></div>
+          </div>
+        </section>
+      </div>
     </aside>
 
     <main class="right-col">

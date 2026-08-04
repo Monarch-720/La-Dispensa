@@ -105,6 +105,13 @@
       "id": "acquacotta",
       "name": "Acquacotta",
       "teaches": "Acquacotta (cooked water) teaches the Italian instinct to build something from almost nothing: the tomato and vegetable broth is enriched by an egg cracked directly into the hot liquid, which sets in the residual heat over the stale bread. The bread thickens the broth from below; the egg enriches it from above.\n",
+      "method": [
+        "Soften onion in olive oil over medium heat for 10 minutes. Add garlic and celery, cook 5 more minutes.",
+        "Add tomatoes, season generously with salt. Simmer 15 minutes. Add about 600ml water to make a broth. Bring to a steady simmer.",
+        "Slice stale bread and place in the base of wide bowls.",
+        "Crack one egg per person directly into the simmering broth. Cover with a lid for 3-4 minutes until the white is set but the yolk still runs.",
+        "Transfer one egg per bowl onto the bread. Ladle broth over. Scatter parsley and parmesan, finish with olive oil and black pepper."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 35,
       "complexity": 1,
@@ -132,6 +139,13 @@
       "id": "aglio_olio",
       "name": "Spaghetti Aglio e Olio",
       "teaches": "Teaches emulsification with pasta water: the starch bridges fat and water into a sauce that clings without cream or cheese. Timing matters — garlic burns in seconds.\n",
+      "method": [
+        "Bring a large pan of generously salted water to the boil. Add spaghetti and cook until al dente.",
+        "While pasta cooks, slice 4-5 garlic cloves very thin. Warm olive oil in a wide pan over the lowest heat. Add garlic and cook gently for 5-6 minutes until pale golden and fragrant — it must not brown. Add chilli flakes.",
+        "Before draining, scoop out a large mugful of pasta water.",
+        "Drain pasta and add to the garlic oil pan over medium heat. Add a big splash of pasta water and toss vigorously for 90 seconds. Keep adding water in splashes until the oil emulsifies into a sauce that clings rather than pools.",
+        "Add parsley and toss once. Serve immediately — this dish separates as it cools."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 15,
       "complexity": 3,
@@ -157,6 +171,13 @@
       "id": "arancini",
       "name": "Arancini al Ragù",
       "teaches": "Arancini teach the logic of breading in order: flour first (keys the surface), egg next (binder), breadcrumbs last. Skip the flour and the egg slides off; skip the egg and the breadcrumbs will not adhere. The filling must be cold and dry before shaping — warm or wet filling melts out during frying and the ball collapses. Oil temperature is equally critical: below 170°C and the arancini absorb oil; above 190°C the crust browns before the centre is hot.\n",
+      "method": [
+        "Cook the rice risotto-style, stirring into warm stock a ladleful at a time until absorbed. Beat in parmesan. Spread on a tray, cool completely, then refrigerate 1 hour.",
+        "Brown mince in olive oil, then add onion, garlic, tomatoes, peas and bay. Cook until very thick with no pooling liquid. Season and cool completely.",
+        "Wet hands. Take a handful of rice, flatten, place a cube of mozzarella and a spoonful of ragù in the centre. Close the rice around it and shape into a ball or cone. Refrigerate 30 minutes.",
+        "Set up a breading station — flour, beaten egg, breadcrumbs in three separate bowls. Coat each arancino in flour, then egg, then breadcrumbs. Press firmly.",
+        "Fry at 180°C in deep oil for 4-5 minutes, turning, until golden all over. Drain and rest 2 minutes before serving."
+      ],
       "prep_minutes": 60,
       "cook_minutes": 45,
       "complexity": 3,
@@ -189,6 +210,13 @@
       "id": "arrabbiata",
       "name": "Spaghetti all'Arrabbiata",
       "teaches": "Arrabbiata teaches how dried chilli blooms in oil before liquid arrives: the longer it fries in the fat the deeper the heat penetrates the sauce. Done carelessly it is just spicy; given time it is warm all the way through.\n",
+      "method": [
+        "Warm olive oil in a wide pan over medium heat. Add garlic and chilli flakes and cook gently 2 minutes until fragrant — the garlic must not brown.",
+        "Add tinned tomatoes and crush them. Season with salt. Simmer uncovered for 20-25 minutes until thick and the oil has risen to the surface.",
+        "Bring well-salted water to the boil and cook pasta until al dente. Reserve a cup of pasta water before draining.",
+        "Drain pasta and add to the sauce. Toss over medium heat for 1 minute, adding pasta water to loosen if needed. The sauce should cling rather than pool.",
+        "Serve at once. No parmesan — the dish stands on its heat and acidity alone."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 25,
       "complexity": 1,
@@ -214,6 +242,13 @@
       "id": "cacio_e_pepe",
       "name": "Cacio e Pepe",
       "teaches": "Cacio e pepe teaches cheese emulsification: finely grated hard cheese, pasta water, and vigorous tossing must form a sauce without heat. Too much heat and the proteins seize into clumps; too little starch water and nothing binds. It is a balance of temperature and hydration, not recipe steps.\n",
+      "method": [
+        "Toast whole black peppercorns in a dry pan until fragrant, then coarsely grind. Toast the ground pepper briefly in a wide pan for 30 seconds to release its oils. Remove and set aside.",
+        "Cook spaghetti in well-salted water (use slightly less water than usual to concentrate the starch). Cook until 2 minutes before al dente.",
+        "Grate parmesan and pecorino very finely. Combine with a small amount of cold pasta water to form a thick, smooth paste.",
+        "Transfer pasta to the pepper pan with tongs, bringing plenty of pasta water with it. Toss over medium heat, adding water in small amounts.",
+        "Remove from heat. Add the cheese paste and toss rapidly, adding more pasta water if the sauce looks dry or grainy. The sauce should be creamy and cling to every strand. Work quickly — the margin between perfect and seizing is narrow."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 15,
       "complexity": 3,
@@ -234,6 +269,13 @@
       "id": "caponata",
       "name": "Caponata",
       "teaches": "Caponata teaches the Sicilian agrodolce method at scale: the aubergine must first be fried separately until golden to drive off its bitterness, then folded into the sweet-sour base. Added raw, it would absorb the vinegar and dilute the sauce rather than concentrating it.\n",
+      "method": [
+        "Cut aubergine into 2cm cubes. Salt generously, toss and leave 20 minutes. Pat very dry.",
+        "Fry aubergine in batches in plenty of olive oil until deep golden and cooked through, about 5 minutes per batch. Drain on kitchen paper.",
+        "In a wide pan, cook onion and celery in olive oil over medium heat for 10 minutes until soft. Add tinned tomatoes and cook 10 minutes.",
+        "Add capers, olives, raisins and pine nuts. Add a generous splash of white wine vinegar and a pinch of sugar. Stir to combine. Season.",
+        "Fold in the fried aubergine. Taste — the dish should be pungently sweet-sour. Serve at room temperature; it improves overnight in the fridge. Scatter parsley before serving."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 35,
       "complexity": 2,
@@ -263,6 +305,13 @@
       "id": "carbonara",
       "name": "Spaghetti alla Carbonara",
       "teaches": "Carbonara teaches tempering: the eggs must not scramble, which means the pan must come off the heat and pasta water must control the temperature. The margin between silky and curdled is a matter of seconds and is entirely a function of heat management — not recipe knowledge.\n",
+      "method": [
+        "Cut guanciale into lardons. Place in a cold pan and bring to medium heat slowly — the fat should render gradually, not fry. Cook until the edges are slightly crisp. Turn off heat but leave in pan.",
+        "Beat eggs and extra yolks together with very finely grated pecorino and parmesan. Add a generous amount of black pepper. The mixture should be thick and glossy.",
+        "Cook spaghetti in well-salted water until al dente. Reserve at least 200ml pasta water before draining.",
+        "Drain pasta and immediately add to the guanciale pan (off the heat). Toss for 30 seconds to coat in the fat.",
+        "Add the egg mixture and toss vigorously, adding pasta water a splash at a time until the sauce is silky and coats every strand. The moment it looks thick enough, stop — it continues to set on the plate. If it scrambles, you were over the heat. Serve at once."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 20,
       "complexity": 3,
@@ -286,6 +335,13 @@
       "id": "cavolo_agrodolce",
       "name": "Cavolo Nero Agrodolce",
       "teaches": "Agrodolce (sweet-sour) is Italy's answer to the universal principle that bitter greens need an acid and a sweet to bring them into balance. The technique transfers to any robust leaf.\n",
+      "method": [
+        "Strip cavolo nero leaves from their tough central stems and tear into large pieces. Wash and shake dry.",
+        "Warm olive oil in a wide pan over medium heat. If using anchovies, add them now and mash with a spoon until they dissolve into the oil. Add garlic and cook 1 minute.",
+        "Add cavolo nero with a splash of water. Cover and cook 5 minutes until wilted. Uncover and cook until any remaining water evaporates.",
+        "Add pine nuts and toss 1 minute until lightly toasted. Add raisins and capers. Season.",
+        "Add a splash of white wine vinegar — enough to make the dish tart but not sour. Toss over high heat for 30 seconds. Taste and balance the sweet (raisins) against the sour (vinegar)."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 15,
       "complexity": 2,
@@ -313,6 +369,13 @@
       "id": "fagioli_al_tonno",
       "name": "Fagioli al Tonno",
       "teaches": "A no-cook assembly that teaches composition by contrast: creamy beans, flaky tuna, sharp acid from the lemon, grassy oil. Everything already carries salt, so seasoning goes in last and with restraint — taste before you add anything.\n",
+      "method": [
+        "Drain and rinse the cannellini beans. Drain and roughly flake the tuna — keep some chunks large.",
+        "Slice red onion very thin. Soak in cold water for 10 minutes to mellow its sharpness, then drain.",
+        "Combine beans, tuna and drained onion in a bowl. Add capers and roughly chopped parsley.",
+        "Dress generously with olive oil and a good squeeze of lemon juice. Season with salt and pepper.",
+        "Taste — it needs more of everything than you expect. Let rest 10 minutes before serving so the beans absorb the dressing."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 0,
       "complexity": 1,
@@ -338,6 +401,13 @@
       "id": "frittata",
       "name": "Frittata di Verdure",
       "teaches": "A frittata teaches heat management: the egg sets from the bottom up under medium heat, finished under the grill. Too high and the base burns before the top cooks.\n",
+      "method": [
+        "Slice courgette into thin rounds. Cook in olive oil in a wide oven-safe frying pan over medium-high heat until golden, about 5 minutes. Add spring onions and red pepper, cook 3 more minutes. Season.",
+        "Beat eggs with parmesan, parsley, salt and pepper. Pour over the vegetables in the pan.",
+        "Cook over medium heat without stirring until the edges set and the base is golden, 4-5 minutes. Shake the pan to check the base is free.",
+        "Place under a hot grill for 3-4 minutes until the top is just set — there should be the faintest wobble at the very centre. It will firm as it cools.",
+        "Rest 3 minutes before sliding onto a board. Serve warm or at room temperature."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 12,
       "complexity": 2,
@@ -364,6 +434,13 @@
       "id": "frittata_di_funghi",
       "name": "Frittata di Funghi",
       "teaches": "A frittata differs from an omelette in structure: where an omelette is folded around soft curds, a frittata is set throughout and inverted or finished under the grill. The eggs must be partially set on the stovetop before the heat transfers to the grill — if they are still completely liquid when the grill starts, the top will colour before the inside is cooked. Judge doneness by a gentle jiggle: the centre should have just the faintest wobble.\n",
+      "method": [
+        "Heat grill to high. Slice mushrooms and cook in olive oil in an ovenproof frying pan over high heat until golden and dry, 8 minutes. Add garlic and onion, cook 3 more minutes. Season.",
+        "Beat eggs with parmesan, parsley, thyme, salt and pepper.",
+        "Reduce heat to medium. Add a little more oil if the pan is dry. Pour in egg mixture and shake the pan to settle it.",
+        "Cook without touching for 4 minutes until the edges are set and the base is firm but the top is still liquid.",
+        "Transfer pan to the grill. Cook 2-3 minutes until the surface is just set. The centre should have the faintest wobble. Slide onto a board and serve in wedges."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 20,
       "complexity": 2,
@@ -390,6 +467,12 @@
       "id": "funghi_trifolati",
       "name": "Funghi Trifolati",
       "teaches": "Trifolati means cooked in the Piedmontese style with garlic, parsley and olive oil — the same technique works on courgettes, artichokes, and most vegetables. The sequence matters: garlic and oil first over moderate heat until fragrant but not coloured, mushrooms in next, parsley only at the end to preserve its freshness.\n",
+      "method": [
+        "Slice mushrooms. Warm olive oil in a wide pan over medium heat. Add garlic and cook gently 2 minutes until fragrant but not coloured.",
+        "Turn heat to high. Add mushrooms and do not stir for 2 minutes — let them sear. Then toss and cook until all liquid has evaporated and mushrooms are golden, 8-10 minutes.",
+        "Splash in white wine if using. Let it evaporate. Season generously.",
+        "Remove from heat. Add parsley and a squeeze of lemon. Serve immediately as a side or on bruschetta."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 18,
       "complexity": 1,
@@ -414,6 +497,13 @@
       "id": "gnocchi",
       "name": "Gnocchi di Patate al Burro",
       "teaches": "Gnocchi teaches that potatoes have a moisture problem: too much water in the dough forces in more flour, making the gnocchi heavy and gluey. Bake the potatoes rather than boiling them, and pass them through a ricer while still hot so the steam escapes. Add only as much flour as the dough requires to stop sticking — the less flour, the lighter the gnocchi. Test one in boiling water before rolling the rest; if it falls apart, add a little more flour.\n",
+      "method": [
+        "Bake potatoes at 200°C until completely tender, about 1 hour. Cut open immediately and scoop out flesh while hot. Pass through a ricer onto a clean surface and spread to let steam escape.",
+        "Make a well in the centre. Add egg, a handful of parmesan and a pinch of salt. Scatter about 150g flour around the edges.",
+        "Work together gently with a bench scraper and your hands until it just comes together. Roll a small test piece; boil it — if it holds, stop adding flour. If it falls apart, knead in a little more.",
+        "Roll into 2cm-thick ropes and cut into 2cm pillows. Cook in batches in well-salted boiling water. Lift out 30 seconds after they float to the surface.",
+        "Fry butter with sage until the butter turns nutty and golden. Toss gnocchi in the butter with parmesan and serve immediately."
+      ],
       "prep_minutes": 45,
       "cook_minutes": 30,
       "complexity": 3,
@@ -437,6 +527,13 @@
       "id": "lasagne",
       "name": "Lasagne al Forno",
       "teaches": "Lasagne teaches the white sauce (besciamella) as a binding agent, not just a topping. The ratio of butter to flour to milk must be exact: too little flour and the sauce runs; too much and it turns to paste. Cook the roux for two full minutes after the butter melts before adding the milk, or the finished sauce will taste of raw flour. Let the assembled dish rest ten minutes after the oven before cutting — the layers need time to firm up.\n",
+      "method": [
+        "Brown mince in batches in olive oil. Set aside. Soften onion, celery and carrot in the same pan. Add garlic, return mince, deglaze with wine. Add tomatoes, bay and oregano. Simmer 45 minutes until thick.",
+        "Melt butter in a saucepan, add flour and cook 2 minutes stirring constantly. Gradually whisk in warm milk. Cook, stirring, until thick and smooth, 8-10 minutes. Season.",
+        "Preheat oven to 180°C. Layer in a deep dish — ragù first, then lasagne sheets, besciamella and parmesan. Repeat layers, finishing with besciamella and a generous layer of parmesan.",
+        "Cover with foil and bake 30 minutes. Uncover and bake 20 more minutes until golden and bubbling.",
+        "Rest 10-15 minutes before cutting. The layers must firm up or they will slide."
+      ],
       "prep_minutes": 40,
       "cook_minutes": 90,
       "complexity": 2,
@@ -470,6 +567,12 @@
       "id": "minestrone",
       "name": "Minestrone",
       "teaches": "Minestrone teaches sequential layering: vegetables go in order of cooking time so nothing is raw and nothing is mush. The beans and any pasta or starch added near the end release enough starch to naturally thicken the broth without any flour or roux.\n",
+      "method": [
+        "Dice onion, celery and carrot. Cook in olive oil over medium heat for 10 minutes until soft. Add garlic, bay and oregano.",
+        "Add courgette and stir to coat. Add tomatoes and enough water to cover by 5cm. Season with salt.",
+        "Simmer 20 minutes. Add drained beans and ditalini if using. Cook until pasta is just al dente — it will keep cooking.",
+        "Adjust salt and pepper. Finish with a generous pour of olive oil and parmesan at the table."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 40,
       "complexity": 1,
@@ -501,6 +604,14 @@
       "id": "osso_buco",
       "name": "Osso Buco alla Milanese",
       "teaches": "Braising in a sealed pot converts collagen to gelatin, producing a glossy sauce that self-bastes the meat. The gremolata added at the end demonstrates how raw aromatics brighten a long-cooked dish.\n",
+      "method": [
+        "Tie butcher's twine around each veal shin to hold its shape. Season well and dust lightly with flour, shaking off excess.",
+        "Brown shanks in olive oil in a wide, deep oven-safe pan, 4 minutes per side, until deeply coloured. Remove and set aside.",
+        "In the same pan, soften onion, celery and carrot for 10 minutes. Add garlic. Deglaze with white wine, scraping up all the fond. Add tomatoes and stock.",
+        "Return shanks — the liquid should reach halfway up the sides. Cover and braise in a 160°C oven for 2 hours until meat is very tender but still on the bone.",
+        "Meanwhile finely chop parsley with lemon zest and a small amount of raw garlic to make the gremolata.",
+        "Lift shanks onto plates. Reduce braising liquid briefly if too thin, pour over the meat. Scatter gremolata at the very last moment."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 150,
       "complexity": 2,
@@ -534,6 +645,13 @@
       "id": "parmigiana",
       "name": "Parmigiana di Melanzane",
       "teaches": "Parmigiana is a lesson in layering and patience: each layer of aubergine must be shallow-fried until fully cooked before it goes in the dish, not half-done in the hope the oven will finish the job. Undercooked aubergine never softens further; overcooked is forgiving. Rest the finished dish for at least twenty minutes before cutting so the layers compress and slice cleanly.\n",
+      "method": [
+        "Slice aubergine lengthways 5mm thick. Salt generously, layer in a colander, leave 20 minutes, then pat very dry.",
+        "Beat eggs. Dip each aubergine slice in egg, then shallow-fry in olive oil in batches over medium-high heat until golden on both sides. Drain on paper.",
+        "Soften onion in olive oil, add garlic and tomatoes, season and simmer 15 minutes to make a simple tomato sauce.",
+        "Preheat oven to 200°C. Layer in a baking dish — sauce first, then aubergine, sliced mozzarella, parmesan and basil. Repeat, finishing with sauce and parmesan.",
+        "Bake 35-40 minutes until bubbling and golden. Rest 20 minutes before serving."
+      ],
       "prep_minutes": 30,
       "cook_minutes": 60,
       "complexity": 2,
@@ -562,6 +680,13 @@
       "id": "pasta_agli_spinaci",
       "name": "Pasta agli Spinaci e Ricotta",
       "teaches": "This dish teaches how to build a pan sauce from dairy without splitting it. The ricotta goes in off the heat after the pasta is transferred to the pan — direct high heat causes the whey to separate from the curds and the sauce breaks into grainy lumps. A ladleful of starchy pasta water loosens the mixture into a cohesive coating while the residual heat warms it through.\n",
+      "method": [
+        "Bring a large pan of well-salted water to the boil. Cook pasta until al dente. Reserve 300ml pasta water before draining.",
+        "Meanwhile soften onion in olive oil over medium heat 8 minutes. Add garlic 1 minute. Add spinach in batches and wilt down.",
+        "Season spinach with nutmeg, salt and pepper.",
+        "Drain pasta. Remove pan from heat. Add pasta to the spinach pan. Add ricotta, half the parmesan and a ladleful of pasta water. Toss gently off the heat until a creamy coating forms, adding more water if needed.",
+        "Taste and adjust. Serve with lemon zest, remaining parmesan and black pepper."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 20,
       "complexity": 2,
@@ -589,6 +714,12 @@
       "id": "pasta_ai_funghi",
       "name": "Pasta ai Funghi",
       "teaches": "Mushrooms release a large volume of water before they can brown. Crowding the pan traps the steam and the mushrooms stew instead of sauté, producing a watery result. Cook in batches and season only once all the liquid has fully evaporated and the mushrooms have started to colour.\n",
+      "method": [
+        "Bring well-salted water to the boil. Cook pasta until al dente.",
+        "Slice mushrooms. Heat a wide pan over high heat — it must be very hot before anything goes in. Add olive oil and mushrooms in batches without crowding. Cook without stirring for 3-4 minutes until golden. Season each batch only after it colours.",
+        "Return all mushrooms to the pan. Add garlic and cook 1 minute. Deglaze with white wine and reduce by half.",
+        "Drain pasta, add to the pan with a splash of pasta water. Toss over medium heat until coated. Finish with lemon zest, parsley and parmesan."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 22,
       "complexity": 1,
@@ -615,6 +746,12 @@
       "id": "pasta_al_burro",
       "name": "Pasta al Burro e Salvia",
       "teaches": "Butter becomes a sauce when emulsified with a little pasta water: the starch bridges the fat and water into something that coats the pasta rather than pooling at the bottom. The sage must be fried in the butter until it just crisps — added too late it stays flat and grassy, added too early it burns.\n",
+      "method": [
+        "Bring a large pan of well-salted water to the boil. Cook pasta until al dente. Reserve 200ml pasta water before draining.",
+        "Meanwhile melt butter in a wide pan over medium heat until it foams. Add sage leaves and fry for 1-2 minutes until they just crisp. Remove sage and set aside.",
+        "Drain pasta and add to the butter pan over low heat. Add a splash of pasta water and toss vigorously for 1 minute until the butter emulsifies and clings to each strand.",
+        "Add half the parmesan and toss again. Plate immediately, top with crisped sage and remaining parmesan. Grind over black pepper."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 12,
       "complexity": 1,
@@ -637,6 +774,13 @@
       "id": "pasta_al_tonno",
       "name": "Pasta al Tonno",
       "teaches": "A pantry pasta that teaches the discipline of not overcomplicating: tuna breaks up and disperses through the sauce, adding body and savour. Adding too many other things obscures it. Restraint is the technique.\n",
+      "method": [
+        "Drain the tuna and break into rough flakes. Warm olive oil in a wide pan over medium heat. Add garlic and cook 1 minute until fragrant.",
+        "Add tinned tomatoes and crush them. Season with salt. Simmer 15 minutes until the sauce has thickened. Add chilli flakes and capers if using.",
+        "Bring well-salted water to the boil and cook pasta until al dente. Reserve some pasta water.",
+        "Drain pasta and add to the sauce over low heat. Add tuna and toss gently for 1 minute — do not break up the tuna further. Add a splash of pasta water to loosen.",
+        "Finish with lemon juice and parsley. Taste carefully before salting — the tuna and capers already carry salt."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 20,
       "complexity": 1,
@@ -663,6 +807,13 @@
       "id": "pasta_alla_gricia",
       "name": "Pasta alla Gricia",
       "teaches": "Gricia is the ancestor of carbonara and cacio e pepe — no tomato, no egg, just guanciale, pecorino and pasta water. The lesson is identical to carbonara: the sauce forms only when enough starch from the pasta water is present to emulsify the rendered fat with the cheese. Too little pasta water and the pecorino seizes into a grainy paste. Add the pasta water in stages and toss vigorously off the heat until the sauce moves like a wave around the pan.\n",
+      "method": [
+        "Cut guanciale into lardons. Cook in a cold pan over medium heat, rendering slowly, until the fat is translucent and the edges crisp, 8-10 minutes. Deglaze with white wine if using; reduce completely. Remove guanciale but keep all the fat in the pan.",
+        "Cook pasta in well-salted water until very al dente — it will finish cooking in the sauce. Reserve at least 400ml pasta water.",
+        "Grate pecorino finely. Combine with a few tablespoons of pasta water and mix to a paste.",
+        "Drain pasta, add to the guanciale fat pan off the heat. Add pasta water gradually, tossing constantly. Add pecorino paste and toss vigorously until the sauce emulsifies and coats every strand.",
+        "Return guanciale. Grind over an aggressive amount of black pepper. Serve immediately."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 18,
       "complexity": 3,
@@ -684,6 +835,13 @@
       "id": "pasta_alla_norma",
       "name": "Pasta alla Norma",
       "teaches": "The aubergine must be fried separately until deeply golden, not steamed into softness — it is a textural centrepiece, not a supporting ingredient. Salting the aubergine beforehand draws out moisture that would otherwise cause it to absorb an enormous amount of oil. The ricotta salata crumbled on top is not decorative: its sharp, salty bite is what pulls the sweet tomato sauce and rich aubergine together.\n",
+      "method": [
+        "Cut aubergine into 2cm cubes, toss with salt, leave in a colander 15 minutes, then pat dry.",
+        "Fry aubergine in generous olive oil over high heat in batches until deeply golden. Drain on paper and set aside.",
+        "In the same pan soften onion in olive oil. Add garlic, cook 1 minute. Add tomatoes and oregano, simmer 15 minutes.",
+        "Cook pasta until al dente. Add fried aubergine to the sauce.",
+        "Drain pasta, toss through the sauce. Plate and crumble ricotta salata over the top with fresh basil and black pepper."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 30,
       "complexity": 2,
@@ -711,6 +869,13 @@
       "id": "pasta_con_cozze",
       "name": "Pasta con le Cozze",
       "teaches": "Mussels in pasta teach the principle of carryover: the shellfish continue cooking in the residual heat of the sauce and pasta after the pan is off the heat. The moment to stop is when the last shell opens — wait any longer and they toughen into rubber.\n",
+      "method": [
+        "Scrub mussels and pull off any beards. Discard any that won't close when tapped.",
+        "Bring well-salted water to the boil and cook pasta until 2 minutes before al dente.",
+        "Meanwhile, warm olive oil in a wide pan over high heat. Add garlic and chilli. Add mussels and white wine, cover immediately, and steam for 3-4 minutes shaking the pan once. Discard any that haven't opened.",
+        "Remove most mussels from their shells (leave some for presentation). Return the cooking liquor to the pan.",
+        "Drain pasta and add to the mussel pan. Toss over medium heat for 2 minutes — the pasta will finish cooking in the sauce. Add mussels and parsley. A squeeze of lemon at the end, and serve immediately."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 15,
       "complexity": 2,
@@ -737,6 +902,13 @@
       "id": "pasta_con_salsiccia",
       "name": "Pasta con Salsiccia e Pomodoro",
       "teaches": "Squeezing sausage meat from its casing and browning it in rough pieces creates more surface area and therefore more flavour than leaving it whole. Deglaze with wine immediately after the meat is browned — the acidic liquid lifts the fond stuck to the pan, which is where most of the flavour lives.\n",
+      "method": [
+        "Squeeze sausage meat from casings into rough chunks. Brown in olive oil over high heat without stirring, 4-5 minutes, until a deep crust forms. Break up and continue browning.",
+        "Add onion and cook 5 minutes. Add garlic, rosemary and bay. Deglaze with red wine and scrape the pan. Reduce by half.",
+        "Add tomatoes, season, and simmer 15 minutes. Taste and adjust.",
+        "Cook pasta until al dente. Drain and toss through the sauce.",
+        "Serve with parmesan and black pepper."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 28,
       "complexity": 2,
@@ -765,6 +937,13 @@
       "id": "pasta_e_ceci",
       "name": "Pasta e Ceci",
       "teaches": "Pasta e ceci teaches pasta cooked in the stew itself rather than boiled separately: the pasta releases starch that thickens the soup while it absorbs the cooking liquid, so texture and seasoning converge as it finishes. The timing window between al dente and soggy is narrow.\n",
+      "method": [
+        "Soften onion, celery and carrot in olive oil for 10 minutes. Add garlic, rosemary, bay and chilli flakes. Cook 1 minute.",
+        "Add tinned chickpeas (half roughly mashed) and tomatoes. Cover with stock or water to about 4cm above the chickpeas. Season. Simmer 15 minutes.",
+        "Add ditalini directly to the soup. Stir often and add more water if the soup becomes too thick before the pasta is cooked.",
+        "The window between al dente and soggy is narrow — start tasting 2 minutes before the packet time. Remove from heat the moment the pasta is just tender.",
+        "Finish with olive oil and black pepper. Let rest 5 minutes — it thickens quickly. Serve while still scoopable."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 40,
       "complexity": 2,
@@ -794,6 +973,13 @@
       "id": "pasta_e_fagioli",
       "name": "Pasta e Fagioli",
       "teaches": "A legume soup where starch from the beans and pasta naturally thickens the broth — no roux needed. Teaches building body through ingredient choice rather than technique.\n",
+      "method": [
+        "Dice celery and carrot and cook in olive oil over medium-low heat for 10 minutes until soft and sweet.",
+        "Add garlic and cook 1 minute. Add drained borlotti beans — mash roughly half against the side of the pot. Add tomatoes, rosemary sprig, bay leaf and stock. Season.",
+        "Simmer 20 minutes until the broth is thick. Taste and adjust seasoning.",
+        "Add ditalini directly to the pot. Stir often and add water if needed. Cook until pasta is just tender — it will carry on cooking in the residual heat.",
+        "Remove bay and rosemary. Finish with a generous pour of olive oil and plenty of black pepper. Let sit 5 minutes before serving — the dish thickens as it stands."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 50,
       "complexity": 1,
@@ -825,6 +1011,13 @@
       "id": "pasta_e_lenticchie",
       "name": "Pasta e Lenticchie",
       "teaches": "Lentil pasta teaches building a base: the soffritto of celery, carrot and onion must be cooked until nearly a paste before anything else goes in — it is the foundation that the lentils absorb as they slowly simmer. The dish rewards patience and punishes nothing.\n",
+      "method": [
+        "Dice onion, celery and carrot finely. Cook in olive oil over medium-low heat for 12 minutes until very soft and sweet.",
+        "Add garlic, rosemary and bay. Add lentils and stir to coat. Add tomatoes and enough water or stock to cover by 4cm.",
+        "Simmer 25-30 minutes until lentils are tender. Season with salt only now — salting too early toughens lentil skins.",
+        "Break spaghetti into thirds and add directly to the pot. Stir often, adding more water if needed. Cook until pasta is just tender.",
+        "Remove rosemary and bay. Finish with olive oil, parmesan and black pepper."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 45,
       "complexity": 1,
@@ -854,6 +1047,13 @@
       "id": "pasta_fresca",
       "name": "Pasta Fresca all'Uovo",
       "teaches": "Fresh pasta teaches gluten development by hand. The dough must be kneaded for a full ten minutes until it is smooth and springs back when poked — under-kneaded dough tears when rolled. Then it must rest wrapped for thirty minutes: the gluten relaxes and the dough rolls out without fighting back. Humidity and flour type change the amount of flour needed; the dough's feel is the guide, not the recipe weight.\n",
+      "method": [
+        "Mound flour on a clean surface. Make a well in the centre. Crack eggs and yolks into the well with a pinch of salt.",
+        "With a fork, beat the eggs gradually drawing in flour from the inside of the well. When too thick for the fork, switch to your hands.",
+        "Knead for 10 full minutes until the dough is smooth, elastic and springs back when poked. Wrap tightly in cling film. Rest 30 minutes at room temperature.",
+        "Flatten and roll through a pasta machine, progressing from the widest to the thinnest setting. Dust with flour between each pass. Cut into ribbons.",
+        "Cook in well-salted boiling water for 1-2 minutes only. Finish with browned butter, sage and parmesan."
+      ],
       "prep_minutes": 60,
       "cook_minutes": 5,
       "complexity": 3,
@@ -878,6 +1078,13 @@
       "id": "peperonata",
       "name": "Peperonata",
       "teaches": "Peperonata teaches long pepper cookery: the capsicums must be allowed to fully collapse and release their water, concentrating their natural sweetness. The dish should not be rushed — the soft, almost jammy result is entirely different from quickly sautéed peppers.\n",
+      "method": [
+        "Halve and deseed the red peppers. Cut into strips about 1cm wide. Slice onion and celery.",
+        "Warm olive oil in a wide pan over medium heat. Add onion, celery and garlic. Cook 8 minutes until softened.",
+        "Add the peppers and stir to coat. Season generously. Cover and cook over medium-low heat for 25 minutes, stirring occasionally, until the peppers have completely collapsed.",
+        "Uncover and add tinned tomatoes. Add a splash of white wine vinegar, the olives and capers if using. Cook 10 more minutes uncovered until jammy.",
+        "Taste and adjust the balance of salt, sweet and acid. Serve warm, at room temperature, or cold — this dish improves considerably overnight."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 40,
       "complexity": 1,
@@ -905,6 +1112,13 @@
       "id": "pesce_acqua_pazza",
       "name": "Pesce all'Acqua Pazza",
       "teaches": "Acqua pazza teaches how fish poaches in its own released gelatin: as the liquid reduces around the fillet, the fish gives up its juices into the broth, which then bastes it back. The dish is ready when the flesh just flakes under gentle pressure — a minute past that and the texture is gone.\n",
+      "method": [
+        "Warm olive oil in a wide, shallow pan over medium heat. Add garlic and cook gently 2 minutes until fragrant. Add tinned tomatoes and crush them. Add white wine and a splash of water to make a shallow broth.",
+        "Simmer 5 minutes until the broth is lightly seasoned with the tomato. Add olives and capers if using.",
+        "Season the cod fillets and place in the broth in a single layer. Spoon some broth over the top.",
+        "Cover and cook over medium-low heat for 8-10 minutes. Check doneness by pressing gently — the flesh should just begin to flake. Do not let it cook past this point.",
+        "Scatter parsley and lemon over. Serve directly from the pan with bread to soak up the broth."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 20,
       "complexity": 2,
@@ -932,6 +1146,13 @@
       "id": "polenta_con_ragu",
       "name": "Polenta con Ragù",
       "teaches": "Polenta teaches constant attention: unlike rice it cannot be left unstirred, as it sinks to the bottom of the pan and scorches in under a minute. Use a wide, heavy-bottomed pan and stir in long strokes that reach the edges. It is ready when it pulls away cleanly from the sides. The ragù meanwhile rewards neglect — it needs minimum three hours at a low simmer to develop its depth, which is why both cook simultaneously rather than sequentially.\n",
+      "method": [
+        "Brown mince in olive oil in batches over high heat. Set aside. Soften onion, celery and carrot in the same pan 10 minutes.",
+        "Return mince, add garlic, rosemary and bay. Deglaze with wine. Add tomatoes, season, and simmer covered on the lowest heat for at least 60 minutes.",
+        "When the ragù is nearly done, bring 1 litre well-salted water to the boil. Pour in polenta in a steady stream, whisking constantly.",
+        "Switch to a wooden spoon. Stir every minute for 30-40 minutes over low heat until polenta pulls from the sides. Beat in butter and parmesan.",
+        "Pour polenta onto plates or a board. Spoon ragù over the top."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 90,
       "complexity": 2,
@@ -963,6 +1184,13 @@
       "id": "pollo_al_limone",
       "name": "Pollo al Limone",
       "teaches": "Chicken breasts cook evenly only when they are an even thickness. Bash them gently between sheets of baking paper before cooking. The pan sauce is built in the same pan: deglaze with lemon juice and a little stock, scrape up the fond, reduce to a coating consistency, then swirl in cold butter at the end to give it body and gloss.\n",
+      "method": [
+        "Place chicken breasts between two sheets of baking paper and bat to an even 1.5cm thickness. Season both sides.",
+        "Heat olive oil in a pan over medium-high. Sear chicken 4-5 minutes per side until golden and just cooked through. Rest on a board.",
+        "Pour off excess fat. Add garlic and cook 30 seconds. Deglaze with white wine and lemon juice, scraping the pan. Add stock.",
+        "Simmer 3-4 minutes until reduced by half. Add capers. Remove from heat and swirl in cold butter until the sauce glosses.",
+        "Slice chicken and serve in the pan sauce. Scatter parsley over the top."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 30,
       "complexity": 2,
@@ -990,6 +1218,14 @@
       "id": "pollo_cacciatora",
       "name": "Pollo alla Cacciatora",
       "teaches": "Cacciatore teaches that browning before braising is not decoration — the Maillard crust on the chicken contributes colour and body to the final sauce. The quality of the result depends entirely on the quality of the initial sear.\n",
+      "method": [
+        "Season chicken thighs well. Brown in olive oil over high heat, skin-side down first, without moving for 4-5 minutes until the skin is deep golden. Turn and cook 3 more minutes on the flesh side. Remove.",
+        "Lower heat. Add onion, celery, carrot and garlic to the same pan. Cook 8 minutes until softened.",
+        "Add rosemary, bay and white wine. Scrape up all the fond from the base. Let the wine reduce by half.",
+        "Add tomatoes and return the chicken. The liquid should reach halfway up the thighs. Cover and simmer gently for 40 minutes.",
+        "Uncover, add olives and capers. Cook 10 more minutes until the sauce is thick and clings to the chicken.",
+        "Taste and adjust seasoning. Scatter parsley and serve."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 55,
       "complexity": 2,
@@ -1021,6 +1257,13 @@
       "id": "polpette_al_sugo",
       "name": "Polpette al Sugo",
       "teaches": "Meatballs teach that fat and egg bind differently: the egg sets the structure while the fat keeps it moist. Overworking the mixture develops the protein and makes them dense; the correct texture comes from mixing until just combined.\n",
+      "method": [
+        "Mix minced beef with egg, parmesan, breadcrumbs, garlic, parsley, salt and pepper. Mix until just combined — do not overwork. Roll into balls the size of a large walnut. Refrigerate 20 minutes.",
+        "Brown meatballs in olive oil in batches over medium-high heat, turning, until coloured all over. Remove and set aside.",
+        "In the same pan, soften onion and garlic. Add chilli flakes if using. Add tinned tomatoes and season.",
+        "Return meatballs to the sauce. Cover and simmer gently for 25 minutes. Uncover for the final 10 minutes to thicken the sauce.",
+        "Taste and adjust seasoning. Serve with torn basil and parmesan."
+      ],
       "prep_minutes": 25,
       "cook_minutes": 35,
       "complexity": 2,
@@ -1049,6 +1292,13 @@
       "id": "puttanesca",
       "name": "Pasta alla Puttanesca",
       "teaches": "Puttanesca teaches how anchovies function as a seasoning rather than a flavour: they dissolve completely in the oil, leaving only umami depth without fishiness. The dish is about managing salt — anchovies, capers, and olives all carry it, so taste before adding any from the shaker.\n",
+      "method": [
+        "Warm olive oil in a wide pan over medium heat. Add garlic, chilli flakes, capers and anchovies. Cook for 2 minutes, mashing the anchovies with a spoon until they dissolve completely into the oil.",
+        "Add olives and tinned tomatoes. Crush the tomatoes. Simmer 15-20 minutes until the sauce is thick and intensely savoury.",
+        "Meanwhile cook pasta until al dente in well-salted water. Reserve a cup of pasta water.",
+        "Drain pasta and toss with the sauce over medium heat. Add pasta water as needed to loosen. Finish with chopped parsley.",
+        "Taste before adding any salt — the anchovies, capers and olives already carry it heavily. Serve without cheese."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 20,
       "complexity": 1,
@@ -1076,6 +1326,13 @@
       "id": "ribollita",
       "name": "Ribollita",
       "teaches": "Ribollita (\"reboiled\") teaches the Italian principle that stale bread is an ingredient, not waste — it thickens the soup and absorbs fat, a technique called pane raffermo.\n",
+      "method": [
+        "If using dried cannellini beans, soak overnight and cook until completely tender. Drain and reserve the cooking liquid.",
+        "Cook onion, celery and carrot in olive oil over medium-low heat for 15 minutes until very soft. Add garlic, then cavolo nero (tough central stems removed). Cook 5 minutes.",
+        "Add tomatoes, rosemary, bay and the cooked beans — mash roughly a third against the pot. Cover with the bean cooking liquid or water. Season and simmer 30 minutes.",
+        "Tear in the stale bread and stir vigorously. Simmer 15 more minutes, stirring often, until the bread dissolves into the soup and the texture is very thick.",
+        "This dish is always better the next day — reheat gently (ribollita means \"reboiled\"). Finish each bowl with a very generous pour of olive oil."
+      ],
       "prep_minutes": 25,
       "cook_minutes": 75,
       "complexity": 1,
@@ -1107,6 +1364,13 @@
       "id": "risotto_ai_funghi",
       "name": "Risotto ai Funghi",
       "teaches": "Mushroom risotto teaches the interplay between liquid addition and starch release. The stock must be warm when added — cold stock shocks the rice and interrupts the cooking. Add one ladle at a time and stir constantly until each is absorbed before adding the next; the friction coaxes the starch out of the rice and into the liquid to form the characteristic creamy wave.\n",
+      "method": [
+        "Warm stock in a small saucepan; keep it at a bare simmer throughout. Finely dice onion.",
+        "Slice mushrooms and fry in olive oil over high heat until golden. Season and set aside.",
+        "In a wide, heavy pan soften onion in butter and oil over medium heat, 8 minutes. Add garlic 1 minute. Add rice, stir to coat in fat for 2 minutes.",
+        "Add wine, stir until absorbed. Add warm stock a ladleful at a time, stirring constantly, adding the next only when the previous is absorbed. This takes 18-20 minutes.",
+        "Off heat, beat in cold butter and parmesan vigorously. Fold in mushrooms. Rest 2 minutes, scatter parsley and serve."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 35,
       "complexity": 2,
@@ -1135,6 +1399,13 @@
       "id": "risotto_al_limone",
       "name": "Risotto al Limone",
       "teaches": "Lemon risotto reveals mantecatura in its purest form: the enrichment with cold butter and parmesan off the heat. Remove the pan from the flame entirely, add cold butter in pieces and parmesan together, then beat vigorously. The sudden temperature drop causes the emulsion to form cleanly. Acid from the lemon zest brightens the richness without masking it.\n",
+      "method": [
+        "Warm stock in a small saucepan; keep it simmering gently throughout. Finely dice onion.",
+        "Soften onion in butter and oil in a heavy pan over medium heat, 8 minutes. Add rice and stir for 2 minutes until translucent at the edges.",
+        "Add wine, stir until absorbed. Add stock a ladleful at a time, stirring steadily, for 18-20 minutes until rice is al dente and the mixture moves in a slow wave.",
+        "Remove from heat entirely. Add cold butter pieces, parmesan and lemon zest. Beat vigorously for 90 seconds.",
+        "Taste and adjust salt. Plate immediately, finish with lemon juice, parsley and black pepper."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 30,
       "complexity": 2,
@@ -1162,6 +1433,14 @@
       "id": "risotto_milanese",
       "name": "Risotto alla Milanese",
       "teaches": "Risotto teaches the absorption method: liquid added ladle by ladle so starch releases slowly and the grains stay separate inside a creamy sauce.\n",
+      "method": [
+        "Keep stock warm in a separate pan throughout. Steep the saffron threads in 2 tbsp warm stock for 10 minutes.",
+        "Melt butter in a wide heavy pan over medium-low heat. Add shallot and cook for 10 minutes until translucent, not coloured.",
+        "Add rice and stir for 2 minutes until each grain is coated and the edges turn translucent. Pour in the wine and stir until fully absorbed.",
+        "Add the saffron with its soaking liquid. Begin adding warm stock one ladle at a time, stirring constantly — each ladle must be fully absorbed before adding the next. This takes 18-20 minutes.",
+        "When the rice is al dente with a little resistance at the centre, remove from heat entirely. Add cold butter in pieces and parmesan. Beat vigorously for 90 seconds (mantecatura) until the risotto is creamy and loose.",
+        "Rest 2 minutes. Serve on warm, flat plates — the risotto should move in a wave when the plate is tilted."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 30,
       "complexity": 2,
@@ -1189,6 +1468,12 @@
       "id": "salmone_in_padella",
       "name": "Salmone in Padella",
       "teaches": "Pan-frying salmon teaches the importance of a dry surface: any moisture steams the fish rather than searing it, so pat the fillets completely dry before they touch the pan. Place skin-side down in a cold pan, then bring the heat up — the skin renders and crisps before the flesh overcooks.\n",
+      "method": [
+        "Pat salmon fillets completely dry with kitchen paper. Season with salt and pepper on all sides.",
+        "Place skin-side down in a cold pan. Add a thin film of olive oil. Bring heat to medium-high. Cook without moving for 5-6 minutes until skin is deeply golden and fish is 80% cooked through.",
+        "Flip and cook flesh-side for 60-90 seconds. Remove to a plate.",
+        "In the same pan melt butter, add capers and cook 1 minute until butter is lightly browned. Squeeze over lemon, scatter parsley. Pour over salmon."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 10,
       "complexity": 1,
@@ -1213,6 +1498,13 @@
       "id": "salsicce_e_lenticchie",
       "name": "Salsicce e Lenticchie",
       "teaches": "This dish is the Italian equivalent of sausage and beans: the lentils absorb the fat and seasoning from the sausages during the long braise without needing any other stock. Brown the sausages first in the dry pan to render their fat, then everything else cooks in that fat. Nothing is wasted.\n",
+      "method": [
+        "Brown sausages in a dry pan over medium-high heat, turning, until golden all over, about 8 minutes. Remove and set aside.",
+        "In the sausage fat soften diced onion, celery and carrot for 8 minutes. Add garlic, rosemary and bay.",
+        "Add rinsed lentils, tomatoes and 400ml water. Nestle sausages back in. Bring to the boil.",
+        "Cover and simmer 30 minutes until lentils are completely tender. Season with salt only now.",
+        "Remove rosemary and bay. Serve sausages whole on top of lentils with black pepper."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 45,
       "complexity": 1,
@@ -1241,6 +1533,13 @@
       "id": "saltimbocca",
       "name": "Saltimbocca alla Romana",
       "teaches": "Saltimbocca teaches the fast sauté: the escalope must be pounded thin so it cooks in under two minutes at high heat. Timing is the only skill — thirty seconds over and the prosciutto crisps too far and the meat dries out; the window where everything is right is not wide.\n",
+      "method": [
+        "Place chicken breasts between sheets of baking paper and bash to an even 5mm thickness. Season lightly (prosciutto is salty).",
+        "Lay a sage leaf on each escalope and wrap a slice of prosciutto around it. Secure with a toothpick. Dust the flesh side only with flour.",
+        "Heat oil in a wide frying pan over high heat until shimmering. Add the escalopes prosciutto-side down. Cook without touching for 2 minutes until the prosciutto is crisp. Flip and cook 1 minute on the flesh side. Remove immediately.",
+        "Deglaze the pan with white wine, scraping up the fond. Add butter and swirl the pan until it melts into the wine.",
+        "Return the escalopes to the pan for 30 seconds to coat. Serve at once — this dish does not wait."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 10,
       "complexity": 3,
@@ -1266,6 +1565,13 @@
       "id": "spezzatino",
       "name": "Spezzatino di Manzo",
       "teaches": "Braised beef teaches the counterintuitive rule that tough cuts beat tender ones here: the collagen in braising steak slowly converts to gelatin during the long, low braise, giving the sauce its body and the meat its yielding texture. Lean cuts have no collagen and turn dry. Brown the meat in batches in very hot oil — a crowded pan drops the temperature and the meat steams grey instead of forming a crust.\n",
+      "method": [
+        "Cut beef into 5cm chunks. Pat dry and season. Brown in very hot olive oil in batches — do not crowd — until a deep crust forms on each side. Set aside.",
+        "In the same pan soften onion, celery and carrot over medium heat for 10 minutes. Add garlic, rosemary and bay, cook 1 minute.",
+        "Deglaze with red wine, scraping every bit from the pan. Reduce by half. Add tomatoes, return beef, and stir.",
+        "Cover and braise over the lowest possible heat for 90-120 minutes until beef yields to pressure. Check occasionally; add a splash of water if it dries.",
+        "Taste and adjust salt. Scatter parsley. Serve with polenta, mashed potato or crusty bread to catch the sauce."
+      ],
       "prep_minutes": 20,
       "cook_minutes": 120,
       "complexity": 2,
@@ -1295,6 +1601,12 @@
       "id": "spinaci_aglio",
       "name": "Spinaci all'Aglio",
       "teaches": "Spinach wilts to roughly a tenth of its raw volume — a bag that looks implausibly large goes into the pan and is ready in two minutes. The key is high heat so the moisture evaporates rather than pools; low heat stews the spinach and makes it slimy.\n",
+      "method": [
+        "Wash spinach if needed. Pat dry — any excess water will make the pan spit.",
+        "Heat olive oil in a wide pan over high heat. Add garlic and sizzle for 30 seconds until fragrant.",
+        "Add spinach in large handfuls. It will seem too much — keep adding as each batch wilts down, turning with tongs.",
+        "Once all spinach is wilted, 2-3 minutes total, season with salt and a squeeze of lemon. Serve immediately."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 10,
       "complexity": 1,
@@ -1318,6 +1630,13 @@
       "id": "stracciatella",
       "name": "Stracciatella",
       "teaches": "Stracciatella teaches egg emulsification in reverse: the egg and cheese mixture is beaten together off the heat, then drizzled into simmering stock while stirring. The agitation breaks the egg into fine rags (stracci) rather than a solid omelette. Stop stirring and it sets in one piece.\n",
+      "method": [
+        "Bring stock to a steady simmer in a saucepan. Taste and season if needed — it is the base of the soup.",
+        "Beat eggs with finely grated parmesan, a pinch of salt and a squeeze of lemon juice.",
+        "While stirring the stock in a continuous circular motion, drizzle the egg mixture in a thin, steady stream.",
+        "Keep stirring for 30-60 seconds as the egg cooks into fine ribbons. The moment strands form, remove from heat.",
+        "Serve immediately with more parmesan, parsley and plenty of black pepper."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 10,
       "complexity": 1,
@@ -1341,6 +1660,13 @@
       "id": "sugo_al_pomodoro",
       "name": "Sugo al Pomodoro",
       "teaches": "The mother tomato sauce teaches how acidity, sweetness and fat balance each other — a pinch of sugar and a knob of butter at the end are adjustments, not cheating.\n",
+      "method": [
+        "Warm olive oil in a wide, heavy saucepan over medium heat. Add onion and cook gently for 10 minutes until soft. Add garlic and cook 1 minute until fragrant but not coloured.",
+        "Add tinned tomatoes. Crush them with a spoon against the side of the pan. Add butter, a pinch of salt, and a basil sprig.",
+        "Simmer over low heat, uncovered, for 25-30 minutes, stirring occasionally. The sauce is ready when it has thickened, the raw tomato taste is completely gone, and oil has risen to the surface.",
+        "Remove the basil. Taste and adjust salt. If the sauce is sharp, a pinch of sugar corrects it — the real fix is longer cooking.",
+        "Use immediately or keep refrigerated for up to a week. The sauce freezes perfectly."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 40,
       "complexity": 1,
@@ -1367,6 +1693,13 @@
       "id": "tagliata",
       "name": "Tagliata di Manzo",
       "teaches": "Tagliata teaches resting: a steak cut immediately loses most of its juices to the plate because the muscle fibres are still contracted from the heat. Rested for half its cooking time, the fibres relax and reabsorb the juices. The internal temperature also continues rising during the rest — pull the steak from the heat a few degrees below target. The slice against the grain shortens the fibres in each mouthful, making even a well-done steak tender.\n",
+      "method": [
+        "Remove steak from the fridge 30 minutes before cooking. Pat dry and season aggressively with salt and pepper on both sides.",
+        "Heat a griddle or heavy pan until smoking. Add a thin film of oil. Lay the steak down and do not move it for 3-4 minutes until a deep crust forms. Flip once.",
+        "Cook 2-3 more minutes for medium-rare (internal 52-54°C). Rest the steak on a warm board for at least 5 minutes — half its cooking time.",
+        "Slice against the grain into 1cm strips. The grain of sirloin runs lengthways — cut across that to shorten the fibres.",
+        "Arrange rocket on plates, lay steak over the top, scatter shaved parmesan and halved cherry tomatoes. Squeeze lemon over everything. Finish with olive oil and black pepper."
+      ],
       "prep_minutes": 10,
       "cook_minutes": 12,
       "complexity": 3,
@@ -1393,6 +1726,13 @@
       "id": "uova_in_purgatorio",
       "name": "Uova in Purgatorio",
       "teaches": "Eggs poached in tomato sauce teach the relationship between albumen set and residual heat: the sauce continues cooking the egg after you remove it from the heat. Remove it when the white is barely set and the yolk still trembles — it will finish on the way to the table.\n",
+      "method": [
+        "Warm olive oil in a wide frying pan over medium heat. Add onion if using and cook 5 minutes. Add garlic and cook 1 minute.",
+        "Add tinned tomatoes, chilli flakes and a pinch of salt. Crush the tomatoes. Simmer 10-12 minutes until the sauce thickens slightly.",
+        "Make 3-4 wells in the sauce with the back of a spoon. Crack an egg into each well carefully.",
+        "Cover the pan and cook over medium-low heat for 4-5 minutes until the whites are just set but the yolks still run.",
+        "Scatter parsley or basil and parmesan over. Serve directly from the pan with bread to soak up the sauce."
+      ],
       "prep_minutes": 5,
       "cook_minutes": 18,
       "complexity": 1,
@@ -1419,6 +1759,13 @@
       "id": "zuppa_di_lenticchie",
       "name": "Zuppa di Lenticchie",
       "teaches": "Lentil soup teaches patience with legumes: they only absorb seasoning once the outer skin has fully softened. Salting too early keeps them firm indefinitely. Hold back the salt until the last fifteen minutes, taste, then correct.\n",
+      "method": [
+        "Dice onion, celery and carrot. Cook in olive oil over medium heat for 10 minutes until soft.",
+        "Add garlic, rosemary and bay. Add rinsed lentils. Pour in tomatoes and enough water to cover by 4cm.",
+        "Bring to the boil, reduce heat, cover and simmer 30 minutes until lentils are completely soft.",
+        "Season with salt now — not before. Taste and adjust. Remove rosemary and bay.",
+        "Serve drizzled with olive oil and scattered with parsley. A squeeze of lemon brightens the whole bowl."
+      ],
       "prep_minutes": 15,
       "cook_minutes": 45,
       "complexity": 1,

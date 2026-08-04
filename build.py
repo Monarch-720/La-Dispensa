@@ -203,6 +203,24 @@ def validate_recipe(recipe: dict, pantry: list[str], errors: list[str]) -> None:
             f"  The real failure mode is everything drifting to 2 — be specific about which applies."
         )
 
+    # --- Method field ---
+    method = recipe.get("method")
+    if not method:
+        errors.append(
+            f"{path}: '{name}' is missing method (required: a YAML list of at least 2 steps)."
+        )
+    elif not isinstance(method, list) or len(method) < 2:
+        errors.append(
+            f"{path}: '{name}' — method must be a list of at least 2 steps, got "
+            f"{len(method) if isinstance(method, list) else type(method).__name__!r}."
+        )
+    else:
+        for i, step in enumerate(method, 1):
+            if not isinstance(step, str) or not step.strip():
+                errors.append(
+                    f"{path}: '{name}' — method step {i} must be a non-empty string."
+                )
+
     ings = recipe.get("ingredients", {})
     core = ings.get("core") or []
     supporting = ings.get("supporting") or []
@@ -336,6 +354,7 @@ def build() -> None:
                 "id": r["_id"],
                 "name": r["name"],
                 "teaches": r.get("teaches", ""),
+                "method": r.get("method", []),
                 "prep_minutes": r.get("prep_minutes"),
                 "cook_minutes": r.get("cook_minutes"),
                 "complexity": r.get("complexity"),

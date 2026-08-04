@@ -184,7 +184,8 @@ class TestPantryBreadth:
 # ---------------------------------------------------------------------------
 
 def _make_recipe(name="Test Dish", core=None, supporting=None, pantry_ings=None,
-                 recipe_id="test", prep_minutes=15, cook_minutes=30, complexity=2):
+                 recipe_id="test", prep_minutes=15, cook_minutes=30, complexity=2,
+                 method=None):
     return {
         "name": name,
         "_id": recipe_id,
@@ -192,6 +193,7 @@ def _make_recipe(name="Test Dish", core=None, supporting=None, pantry_ings=None,
         "prep_minutes": prep_minutes,
         "cook_minutes": cook_minutes,
         "complexity": complexity,
+        "method": method if method is not None else ["Step one.", "Step two."],
         "ingredients": {
             "core": core if core is not None else ["spaghetti", "eggs"],
             "supporting": supporting if supporting is not None else [],
@@ -341,6 +343,37 @@ class TestTimeFields:
 
 
 # ---------------------------------------------------------------------------
+# Validation: method field
+# ---------------------------------------------------------------------------
+
+class TestMethodField:
+    def test_method_missing_is_error(self):
+        recipe = _make_recipe()
+        del recipe["method"]
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("method" in e for e in errors)
+
+    def test_method_single_step_rejected(self):
+        recipe = _make_recipe(method=["Only one step."])
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("method" in e for e in errors)
+
+    def test_method_empty_step_rejected(self):
+        recipe = _make_recipe(method=["Step one.", ""])
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("method" in e and "step" in e.lower() for e in errors)
+
+    def test_method_valid_passes(self):
+        recipe = _make_recipe(method=["Step one.", "Step two.", "Step three."])
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert not any("method" in e for e in errors)
+
+
+# ---------------------------------------------------------------------------
 # Validation: substitution groups
 # ---------------------------------------------------------------------------
 
@@ -448,6 +481,9 @@ class TestIntegrationBuild:
             assert r["complexity"] in (1, 2, 3), f"{r['name']} complexity out of range"
             assert r["prep_minutes"] > 0, f"{r['name']} prep_minutes must be > 0"
             assert r["cook_minutes"] >= 0, f"{r['name']} cook_minutes must be >= 0"
+            assert "method" in r, f"{r['name']} missing method"
+            assert isinstance(r["method"], list), f"{r['name']} method must be a list"
+            assert len(r["method"]) >= 2, f"{r['name']} method must have >= 2 steps"
             ings = r["ingredients"]
             assert "core" in ings
             assert len(ings["core"]) >= 1

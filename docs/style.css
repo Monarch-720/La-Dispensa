@@ -529,6 +529,235 @@ body {
   font-size: 0.8em;
 }
 
+/* ── Card tap hint ── */
+
+.recipe-card { cursor: pointer; }
+
+.card-hint {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  color: var(--limestone-3);
+  letter-spacing: 0.06em;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+/* ── Mobile rail toggle ── */
+
+.rail-toggle-btn {
+  display: none;
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid rgba(240,236,227,0.4);
+  color: var(--limestone);
+  border-radius: var(--radius);
+  padding: 6px 16px;
+  font-family: var(--condensed);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.rail-toggle-btn:hover { background: rgba(255,255,255,0.08); }
+
+/* ── Modal ── */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 35, 24, 0.65);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-box {
+  background: var(--limestone);
+  border-radius: var(--radius-card);
+  width: 100%;
+  max-width: 560px;
+  max-height: 88vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--green);
+  box-shadow: 0 24px 64px rgba(0,0,0,0.35);
+}
+
+.modal-hdr {
+  background: var(--green);
+  color: var(--limestone);
+  padding: 18px 20px 14px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.modal-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.modal-title {
+  font-family: var(--condensed);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--limestone);
+  line-height: 1.15;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: rgba(240,236,227,0.6);
+  font-size: 1.8rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  flex-shrink: 0;
+  margin-top: -3px;
+}
+.modal-close:hover { color: var(--limestone); }
+
+.modal-sub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.modal-time {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: rgba(240,236,227,0.75);
+  letter-spacing: 0.04em;
+}
+
+.modal-section {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--limestone-3);
+}
+.modal-section:last-child { border-bottom: none; }
+
+.modal-section-title {
+  font-family: var(--condensed);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green-mid);
+  margin-bottom: 12px;
+}
+
+/* Ingredient list in modal */
+.modal-ings {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.modal-ing {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.modal-ing-supp {
+  font-size: 0.78rem;
+  color: var(--ink-mid);
+}
+
+.modal-ing-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+  position: relative;
+  top: -1px;
+}
+
+.modal-ing-have    .modal-ing-dot { background: var(--green); }
+.modal-ing-swap    .modal-ing-dot { background: var(--swap-fill); }
+.modal-ing-missing .modal-ing-dot { background: var(--missing-fill); border: 1px solid var(--limestone-3); }
+.modal-ing-pantry-off .modal-ing-dot { background: var(--limestone-3); }
+
+.modal-ing-missing { opacity: 0.65; }
+
+.modal-ing-note {
+  color: var(--swap-fill);
+  font-size: 0.72rem;
+  margin-left: 2px;
+}
+
+.modal-ing-tier-label {
+  font-family: var(--condensed);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--limestone-3);
+  padding-top: 4px;
+}
+
+/* Method steps */
+.modal-method {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+
+.modal-method li {
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+/* Teaches section */
+.modal-teaches { background: var(--limestone-2); }
+
+/* Modal footer */
+.modal-footer {
+  padding: 16px 20px;
+  background: var(--limestone-2);
+  border-top: 2px solid var(--limestone-3);
+  flex-shrink: 0;
+}
+
+.cook-btn {
+  width: 100%;
+  background: var(--green);
+  color: var(--limestone);
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  font-family: var(--condensed);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.1s;
+}
+.cook-btn:hover { background: var(--green-mid); }
+
 /* ── Responsive ── */
 
 @media (max-width: 720px) {
@@ -537,15 +766,40 @@ body {
     grid-template-rows: auto auto 1fr;
   }
 
+  .app-header { gap: 10px; }
+  .app-header h1 { font-size: 1.4rem; }
+  .app-header .tagline { display: none; }
+
+  .rail-toggle-btn { display: block; }
+
   .left-rail {
     border-right: none;
     border-bottom: 1px solid var(--limestone-3);
-    padding: 16px;
+    padding: 14px 16px;
   }
 
-  .right-col { padding: 16px; }
+  /* Pantry + filters collapse on mobile; cupboard stays visible */
+  #collapsible-rail { display: none; }
+  body.rail-open #collapsible-rail { display: block; }
+
+  .right-col { padding: 14px 16px; }
 
   .recipe-grid { grid-template-columns: 1fr; }
 
-  .app-header h1 { font-size: 1.5rem; }
+  /* Bigger tap targets on mobile */
+  .filter-btn { padding: 6px 14px; font-size: 0.82rem; }
+  .pantry-toggle { font-size: 0.85rem; padding: 2px 0; }
+
+  /* Modal as bottom sheet on mobile */
+  .modal-overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+  .modal-box {
+    max-height: 90vh;
+    border-radius: 14px 14px 0 0;
+    border-bottom: none;
+  }
+  .modal-method li { font-size: 0.95rem; line-height: 1.7; }
+  .modal-ing { font-size: 0.9rem; }
 }
