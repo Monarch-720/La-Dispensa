@@ -1,0 +1,23 @@
+name: Pasta ai Funghi
+prep_minutes: 10
+cook_minutes: 22
+complexity: 1
+teaches: >
+  Mushrooms release a large volume of water before they can brown. Crowding the
+  pan traps the steam and the mushrooms stew instead of sauté, producing a watery
+  result. Cook in batches and season only once all the liquid has fully evaporated
+  and the mushrooms have started to colour.
+ingredients:
+  core:
+    - spaghetti
+    - mushrooms
+    - parmesan
+  supporting:
+    - flat leaf parsley
+    - dry white wine
+    - lemon
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

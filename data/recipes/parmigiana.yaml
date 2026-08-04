@@ -1,0 +1,26 @@
+name: Parmigiana di Melanzane
+prep_minutes: 30
+cook_minutes: 60
+complexity: 2
+teaches: >
+  Parmigiana is a lesson in layering and patience: each layer of aubergine must
+  be shallow-fried until fully cooked before it goes in the dish, not half-done
+  in the hope the oven will finish the job. Undercooked aubergine never softens
+  further; overcooked is forgiving. Rest the finished dish for at least twenty
+  minutes before cutting so the layers compress and slice cleanly.
+ingredients:
+  core:
+    - aubergine
+    - tinned tomatoes
+    - mozzarella
+    - parmesan
+    - eggs
+  supporting:
+    - basil
+    - onion
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried oregano

@@ -1,0 +1,25 @@
+name: Pollo al Limone
+prep_minutes: 10
+cook_minutes: 30
+complexity: 2
+teaches: >
+  Chicken breasts cook evenly only when they are an even thickness. Bash them
+  gently between sheets of baking paper before cooking. The pan sauce is built
+  in the same pan: deglaze with lemon juice and a little stock, scrape up the
+  fond, reduce to a coating consistency, then swirl in cold butter at the end
+  to give it body and gloss.
+ingredients:
+  core:
+    - chicken breasts
+    - lemon
+    - chicken stock
+    - butter
+  supporting:
+    - flat leaf parsley
+    - capers
+    - dry white wine
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

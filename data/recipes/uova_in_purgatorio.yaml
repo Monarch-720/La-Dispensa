@@ -1,0 +1,23 @@
+name: Uova in Purgatorio
+prep_minutes: 5
+cook_minutes: 18
+complexity: 1
+teaches: >
+  Eggs poached in tomato sauce teach the relationship between albumen set and
+  residual heat: the sauce continues cooking the egg after you remove it from
+  the heat. Remove it when the white is barely set and the yolk still trembles
+  — it will finish on the way to the table.
+ingredients:
+  core:
+    - eggs
+    - tinned tomatoes
+  supporting:
+    - dried chilli flakes
+    - flat leaf parsley
+    - parmesan
+    - onion
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

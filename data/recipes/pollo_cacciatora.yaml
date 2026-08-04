@@ -1,0 +1,27 @@
+name: Pollo alla Cacciatora
+prep_minutes: 20
+cook_minutes: 55
+complexity: 2
+teaches: >
+  Cacciatore teaches that browning before braising is not decoration — the
+  Maillard crust on the chicken contributes colour and body to the final sauce.
+  The quality of the result depends entirely on the quality of the initial sear.
+ingredients:
+  core:
+    - chicken thighs
+    - tinned tomatoes
+    - dry white wine
+    - celery
+    - carrot
+  supporting:
+    - flat leaf parsley
+    - capers
+    - black olives
+    - onion
+    - rosemary
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

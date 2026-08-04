@@ -1,0 +1,626 @@
+/* La Dispensa — client-side matching engine */
+'use strict';
+
+// ---------------------------------------------------------------------------
+// Normalisation — must stay in sync with build.py normalise() / _singularise()
+// ---------------------------------------------------------------------------
+
+const QUALIFIERS = new Set([
+  'fresh', 'large', 'small', 'medium', 'good', 'quality', 'ripe', 'freerange'
+]);
+const QUALIFIERS_HYPHENATED = ['free-range'];
+
+function normalise(text) {
+  let s = text.toLowerCase();
+  for (const hq of QUALIFIERS_HYPHENATED) {
+    s = s.replace(new RegExp('\\b' + hq.replace('-', '\\-') + '\\b', 'g'), ' ');
+  }
+  s = s.replace(/['''\-]/g, ' ');
+  s = s.replace(/[^a-z0-9 ]/g, '');
+  const tokens = s.split(/\s+/).filter(t => t.length > 0);
+  const filtered = tokens.filter(t => !QUALIFIERS.has(t));
+  const singularised = filtered.map(singularise);
+  return new Set(singularised);
+}
+
+function singularise(word) {
+  if (word.endsWith('ies') && word.length > 4) return word.slice(0, -3) + 'y';
+  if (word.endsWith('oes') && word.length > 4) return word.slice(0, -2);
+  if (word.endsWith('es') && word.length > 4 && 'sxz'.includes(word[word.length - 3]))
+    return word.slice(0, -2);
+  if (word.endsWith('s') && !word.endsWith('ss') && word.length > 3)
+    return word.slice(0, -1);
+  return word;
+}
+
+function looseEqual(a, b) {
+  const ta = normalise(a);
+  const tb = normalise(b);
+  const aInB = [...ta].every(t => tb.has(t));
+  const bInA = [...tb].every(t => ta.has(t));
+  return aInB || bInA;
+}
+
+// ---------------------------------------------------------------------------
+// State
+// ---------------------------------------------------------------------------
+
+const LS_CUPBOARD = 'dispensa_cupboard';
+const LS_PANTRY   = 'dispensa_pantry_off';
+const LS_FILTERS  = 'dispensa_filters';
+
+let DATA          = null;
+let cupboard      = [];
+let pantryOff     = new Set();
+let maxComplexity = 3;   // 1-3, default = no filter
+let maxTotalMins  = 0;   // 0 = no limit
+
+const TIME_BUCKETS = [
+  { label: 'No limit', value: 0 },
+  { label: '< 30m',    value: 30 },
+  { label: '< 45m',    value: 45 },
+  { label: '< 1h',     value: 60 },
+  { label: '< 90m',    value: 90 },
+];
+
+function loadState() {
+  try {
+    const c = localStorage.getItem(LS_CUPBOARD);
+    if (c) cupboard = JSON.parse(c);
+    const p = localStorage.getItem(LS_PANTRY);
+    if (p) pantryOff = new Set(JSON.parse(p));
+    const f = localStorage.getItem(LS_FILTERS);
+    if (f) {
+      const fv = JSON.parse(f);
+      maxComplexity = fv.maxComplexity ?? 3;
+      maxTotalMins  = fv.maxTotalMins  ?? 0;
+    }
+  } catch (_) { /* fresh start */ }
+}
+
+function saveState() {
+  localStorage.setItem(LS_CUPBOARD, JSON.stringify(cupboard));
+  localStorage.setItem(LS_PANTRY, JSON.stringify([...pantryOff]));
+  localStorage.setItem(LS_FILTERS, JSON.stringify({ maxComplexity, maxTotalMins }));
+}
+
+// ---------------------------------------------------------------------------
+// Matching
+// ---------------------------------------------------------------------------
+
+// Returns substitution group name for an ingredient, or null.
+function findSubGroup(ingredient, substitutions) {
+  for (const g of substitutions) {
+    for (const m of g.members) {
+      if (looseEqual(ingredient, m)) return g;
+    }
+  }
+  return null;
+}
+
+// Returns { exact: bool, swap: string|null } or null if not matched.
+function matchIngredient(recipeIng, cupboardItems, activePantry, substitutions) {
+  // Check cupboard exact
+  for (const c of cupboardItems) {
+    if (looseEqual(recipeIng, c)) return { exact: true, swap: null };
+  }
+  // Check active pantry exact
+  for (const p of activePantry) {
+    if (looseEqual(recipeIng, p)) return { exact: true, swap: null };
+  }
+  // Check substitution via cupboard
+  const group = findSubGroup(recipeIng, substitutions);
+  if (group) {
+    for (const m of group.members) {
+      if (looseEqual(recipeIng, m)) continue; // skip self
+      for (const c of cupboardItems) {
+        if (looseEqual(c, m)) return { exact: false, swap: `${c} in place of ${recipeIng}` };
+      }
+      // Check pantry members too
+      for (const p of activePantry) {
+        if (looseEqual(p, m)) return { exact: false, swap: `${p} in place of ${recipeIng}` };
+      }
+    }
+  }
+  return null;
+}
+
+function scoreRecipe(recipe, cupboard, pantryOff, substitutions) {
+  const activePantry = DATA.pantry.filter(p => !pantryOff.has(p));
+  const ings = recipe.ingredients;
+  const core       = ings.core       || [];
+  const supporting = ings.supporting || [];
+
+  let coreHave = 0, coreSwap = 0, coreMissing = [];
+  let suppHave = 0, suppSwap = 0;
+  const swapNotes = [];
+  const coreResults = [];
+
+  for (const ing of core) {
+    const m = matchIngredient(ing, cupboard, activePantry, substitutions);
+    if (m) {
+      if (m.exact) { coreHave++; coreResults.push({ ing, state: 'have' }); }
+      else { coreSwap++; coreResults.push({ ing, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
+    } else {
+      coreMissing.push(ing);
+      coreResults.push({ ing, state: 'missing' });
+    }
+  }
+
+  const suppResults = [];
+  for (const ing of supporting) {
+    const m = matchIngredient(ing, cupboard, activePantry, substitutions);
+    if (m) {
+      if (m.exact) { suppHave++; suppResults.push({ ing, state: 'have' }); }
+      else { suppSwap++; suppResults.push({ ing, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
+    } else {
+      suppResults.push({ ing, state: 'missing' });
+    }
+  }
+
+  // Pantry results (just for display)
+  const pantryResults = (ings.pantry || []).map(ing => {
+    const isOff = pantryOff.has(ing);
+    if (isOff) return { ing, state: 'pantry-off' };
+    return { ing, state: 'have' };
+  });
+
+  const coreTotal = core.length;
+  const corePresent = coreHave + coreSwap;  // swaps still count as present
+
+  // Status
+  let status;
+  if (corePresent === coreTotal && coreSwap === 0) {
+    status = 'tonight';
+  } else if (corePresent === coreTotal && coreSwap > 0) {
+    status = 'swaps';
+  } else if (coreMissing.length === 1) {
+    status = 'one-away';
+  } else {
+    status = 'short';
+  }
+
+  // Score: core ratio (0-1) weighted heavily, supporting tiebreak (0-1) small
+  const coreRatio = coreTotal > 0 ? corePresent / coreTotal : 0;
+  const suppTotal = supporting.length;
+  const suppRatio = suppTotal > 0 ? (suppHave + suppSwap) / suppTotal : 1;
+  // Exact matches > swaps in the same tier
+  const exactBonus = coreTotal > 0 ? coreHave / coreTotal * 0.05 : 0;
+  const score = coreRatio * 10 + suppRatio * 0.5 + exactBonus;
+
+  return {
+    recipe, status, score, coreResults, suppResults, pantryResults,
+    coreMissing, swapNotes,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Rendering
+// ---------------------------------------------------------------------------
+
+const STATUS_LABELS = {
+  'tonight':  'Cook it tonight',
+  'swaps':    'Cook it — with swaps',
+  'one-away': 'One ingredient away',
+  'short':    null,  // dynamic: "N short"
+};
+
+const STATUS_CLASSES = {
+  'tonight':  'status-tonight',
+  'swaps':    'status-swaps',
+  'one-away': 'status-one-away',
+  'short':    'status-short',
+};
+
+function statusLabel(s, nMissing) {
+  if (s === 'short') return `${nMissing} short`;
+  return STATUS_LABELS[s];
+}
+
+function renderSquare(result, tier) {
+  const sq = document.createElement('span');
+  sq.className = `sq sq-${tier}`;
+  const state = result.state;
+  if (state === 'have')      sq.classList.add('sq-have');
+  else if (state === 'swap') sq.classList.add('sq-swap');
+  else if (state === 'pantry-off') sq.classList.add('sq-pantry-off');
+  else                       { sq.classList.add('sq-missing'); }
+  let tip = result.ing;
+  if (state === 'swap') tip += ` (swap: ${result.note})`;
+  else if (state === 'missing') tip += ' (missing)';
+  else if (state === 'pantry-off') tip += ' (pantry off)';
+  sq.title = tip;
+  return sq;
+}
+
+function renderCard(scored) {
+  const { recipe, status, coreResults, suppResults, pantryResults, coreMissing, swapNotes } = scored;
+
+  const card = document.createElement('article');
+  card.className = 'recipe-card';
+
+  // Header
+  const header = document.createElement('div');
+  header.className = 'card-header';
+
+  const title = document.createElement('div');
+  title.className = 'card-title';
+  title.textContent = recipe.name;
+
+  const badge = document.createElement('span');
+  badge.className = `status-badge ${STATUS_CLASSES[status]}`;
+  badge.textContent = statusLabel(status, coreMissing.length);
+
+  header.append(title, badge);
+  card.appendChild(header);
+
+  // Meta line — time + complexity pips
+  if (recipe.prep_minutes != null) {
+    const meta = document.createElement('div');
+    meta.className = 'card-meta';
+
+    const timeSpan = document.createElement('span');
+    timeSpan.textContent = `${recipe.prep_minutes}m prep · ${recipe.cook_minutes}m cook`;
+    meta.appendChild(timeSpan);
+
+    const sep = document.createElement('span');
+    sep.textContent = ' · ';
+    meta.appendChild(sep);
+
+    const pips = document.createElement('span');
+    pips.className = 'complexity-pips';
+    pips.setAttribute('title', `Complexity ${recipe.complexity} of 3`);
+    for (let i = 1; i <= 3; i++) {
+      const pip = document.createElement('span');
+      pip.className = 'pip' + (i <= recipe.complexity ? ' pip-earned' : '');
+      pips.appendChild(pip);
+    }
+    meta.appendChild(pips);
+
+    card.appendChild(meta);
+  }
+
+  // Tier ladder
+  const ladder = document.createElement('div');
+  ladder.className = 'tier-ladder';
+
+  const rows = [
+    { label: 'Core',       results: coreResults,   tier: 'core' },
+    { label: 'Supporting', results: suppResults,    tier: 'supporting' },
+    { label: 'Pantry',     results: pantryResults,  tier: 'pantry' },
+  ];
+
+  for (const { label, results, tier } of rows) {
+    if (results.length === 0) continue;
+    const row = document.createElement('div');
+    row.className = 'tier-row';
+
+    const lbl = document.createElement('span');
+    lbl.className = 'tier-label';
+    lbl.textContent = label;
+
+    const squares = document.createElement('div');
+    squares.className = 'tier-squares';
+    for (const r of results) squares.appendChild(renderSquare(r, tier));
+
+    row.append(lbl, squares);
+    ladder.appendChild(row);
+  }
+
+  card.appendChild(ladder);
+
+  // Footer lines
+  const lines = document.createElement('div');
+  lines.className = 'card-lines';
+
+  if (coreMissing.length > 0) {
+    const buyLine = document.createElement('div');
+    buyLine.className = 'card-line';
+    buyLine.innerHTML = `<span class="line-label">Buy</span><span class="buy-items">${coreMissing.join(', ')}</span>`;
+    lines.appendChild(buyLine);
+  }
+
+  if (swapNotes.length > 0) {
+    const swapLine = document.createElement('div');
+    swapLine.className = 'card-line';
+    swapLine.innerHTML = `<span class="line-label">Using</span><span class="swap-items">${swapNotes.join(' · ')}</span>`;
+    lines.appendChild(swapLine);
+  }
+
+  if (recipe.teaches) {
+    const teachLine = document.createElement('div');
+    teachLine.className = 'card-line';
+    teachLine.innerHTML = `<span class="line-label">Teaches</span><span class="teaches-text">${recipe.teaches.trim()}</span>`;
+    lines.appendChild(teachLine);
+  }
+
+  if (lines.children.length > 0) card.appendChild(lines);
+
+  return card;
+}
+
+function render() {
+  const grid = document.getElementById('recipe-grid');
+  const count = document.getElementById('recipe-count');
+  grid.innerHTML = '';
+
+  if (!DATA) return;
+
+  const allScored = DATA.recipes.map(r =>
+    scoreRecipe(r, cupboard, pantryOff, DATA.substitutions)
+  );
+
+  // Apply filters — filters the visible list; does not reorder
+  const scored = allScored.filter(s => {
+    const r = s.recipe;
+    if ((r.complexity ?? 1) > maxComplexity) return false;
+    if (maxTotalMins > 0) {
+      const total = (r.prep_minutes || 0) + (r.cook_minutes || 0);
+      if (total > maxTotalMins) return false;
+    }
+    return true;
+  });
+
+  // Sort: status tier first (tonight > swaps > one-away > short), then score desc
+  const ORDER = { tonight: 0, swaps: 1, 'one-away': 2, short: 3 };
+  scored.sort((a, b) => {
+    const od = ORDER[a.status] - ORDER[b.status];
+    if (od !== 0) return od;
+    return b.score - a.score;
+  });
+
+  const total = allScored.length;
+  const shown = scored.length;
+  if (shown < total) {
+    count.textContent = `${shown} of ${total} recipe${total !== 1 ? 's' : ''} (filtered)`;
+  } else {
+    count.textContent = `${shown} recipe${shown !== 1 ? 's' : ''}`;
+  }
+
+  if (scored.length === 0) {
+    grid.innerHTML = '<div class="empty-state"><strong>No recipes loaded</strong>Run the build script to generate recipes.json</div>';
+    return;
+  }
+
+  for (const s of scored) grid.appendChild(renderCard(s));
+}
+
+// ---------------------------------------------------------------------------
+// Cupboard chips
+// ---------------------------------------------------------------------------
+
+function addIngredient(raw) {
+  const val = raw.trim();
+  if (!val) return;
+  // Deduplicate via loose match
+  if (cupboard.some(c => looseEqual(c, val))) return;
+  cupboard.push(val);
+  saveState();
+  renderChips();
+  render();
+}
+
+function removeIngredient(val) {
+  cupboard = cupboard.filter(c => c !== val);
+  saveState();
+  renderChips();
+  render();
+}
+
+function renderChips() {
+  const container = document.getElementById('chips');
+  container.innerHTML = '';
+  for (const item of cupboard) {
+    const chip = document.createElement('span');
+    chip.className = 'chip';
+    const lbl = document.createElement('span');
+    lbl.textContent = item;
+    const btn = document.createElement('button');
+    btn.className = 'chip-remove';
+    btn.textContent = '×';
+    btn.setAttribute('aria-label', `Remove ${item}`);
+    btn.addEventListener('click', () => removeIngredient(item));
+    chip.append(lbl, btn);
+    container.appendChild(chip);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Autocomplete
+// ---------------------------------------------------------------------------
+
+function buildSuggestions() {
+  if (!DATA) return [];
+  const seen = new Set();
+  const out = [];
+  for (const r of DATA.recipes) {
+    const ings = r.ingredients;
+    for (const tier of ['core', 'supporting']) {
+      for (const ing of (ings[tier] || [])) {
+        const key = normalise(ing);
+        const keyStr = [...key].sort().join('|');
+        if (!seen.has(keyStr)) { seen.add(keyStr); out.push(ing); }
+      }
+    }
+  }
+  return out.sort((a, b) => a.localeCompare(b));
+}
+
+function initAutocomplete(suggestions) {
+  const input  = document.getElementById('ingredient-input');
+  const list   = document.getElementById('autocomplete-list');
+  let activeIdx = -1;
+  let visible  = [];
+
+  function showList(items) {
+    list.innerHTML = '';
+    visible = items;
+    activeIdx = -1;
+    if (items.length === 0) { list.classList.remove('open'); return; }
+    for (let i = 0; i < items.length; i++) {
+      const li = document.createElement('li');
+      li.textContent = items[i];
+      li.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+        input.value = items[i];
+        list.classList.remove('open');
+        addIngredient(items[i]);
+        input.value = '';
+      });
+      list.appendChild(li);
+    }
+    list.classList.add('open');
+  }
+
+  function highlight(idx) {
+    const items = list.querySelectorAll('li');
+    items.forEach((li, i) => li.classList.toggle('active', i === idx));
+    activeIdx = idx;
+  }
+
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    if (q.length < 1) { list.classList.remove('open'); return; }
+    const matches = suggestions.filter(s => s.toLowerCase().includes(q)).slice(0, 8);
+    showList(matches);
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); highlight(Math.min(activeIdx + 1, visible.length - 1)); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(Math.max(activeIdx - 1, 0)); }
+    else if (e.key === 'Enter') {
+      e.preventDefault();
+      const val = activeIdx >= 0 ? visible[activeIdx] : input.value;
+      addIngredient(val);
+      input.value = '';
+      list.classList.remove('open');
+    }
+    else if (e.key === 'Escape') { list.classList.remove('open'); }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!input.contains(e.target) && !list.contains(e.target))
+      list.classList.remove('open');
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Pantry toggles
+// ---------------------------------------------------------------------------
+
+function renderPantryToggles() {
+  const container = document.getElementById('pantry-toggles');
+  container.innerHTML = '';
+  if (!DATA) return;
+  for (const item of DATA.pantry) {
+    const label = document.createElement('label');
+    label.className = 'pantry-toggle' + (pantryOff.has(item) ? ' off' : '');
+
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = !pantryOff.has(item);
+    cb.addEventListener('change', () => {
+      if (cb.checked) pantryOff.delete(item);
+      else pantryOff.add(item);
+      label.className = 'pantry-toggle' + (pantryOff.has(item) ? ' off' : '');
+      saveState();
+      render();
+    });
+
+    const span = document.createElement('span');
+    span.textContent = item;
+
+    label.append(cb, span);
+    container.appendChild(label);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Filters
+// ---------------------------------------------------------------------------
+
+function renderFilters() {
+  const compContainer = document.getElementById('filter-complexity');
+  const timeContainer = document.getElementById('filter-time');
+  if (!compContainer || !timeContainer) return;
+
+  // Complexity buttons: 1 / 2 / 3
+  compContainer.innerHTML = '';
+  for (const v of [1, 2, 3]) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'filter-btn' + (v === maxComplexity ? ' active' : '');
+    btn.textContent = v;
+    btn.addEventListener('click', () => {
+      maxComplexity = v;
+      saveState();
+      renderFilters();
+      render();
+    });
+    compContainer.appendChild(btn);
+  }
+
+  // Time select — rebuild options; attach handler once via onchange
+  timeContainer.innerHTML = '';
+  for (const { label, value } of TIME_BUCKETS) {
+    const opt = document.createElement('option');
+    opt.value = value;
+    opt.textContent = label;
+    opt.selected = value === maxTotalMins;
+    timeContainer.appendChild(opt);
+  }
+  timeContainer.onchange = () => {
+    maxTotalMins = Number(timeContainer.value);
+    saveState();
+    render();
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Bootstrap
+// ---------------------------------------------------------------------------
+
+function showError(msg) {
+  const grid = document.getElementById('recipe-grid');
+  grid.innerHTML = `<div class="error-box"><strong>Could not load recipes.json</strong><br>${msg}</div>`;
+}
+
+async function init() {
+  loadState();
+
+  const addBtn = document.getElementById('add-btn');
+  const input  = document.getElementById('ingredient-input');
+
+  addBtn.addEventListener('click', () => {
+    addIngredient(input.value);
+    input.value = '';
+  });
+
+  try {
+    const res = await fetch('./recipes.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    DATA = await res.json();
+  } catch (err) {
+    const isFile = location.protocol === 'file:';
+    showError(
+      isFile
+        ? `You opened this page directly from disk. <code>fetch()</code> is blocked on <code>file://</code>. ` +
+          `Serve it with: <code>python -m http.server 8000 --bind 127.0.0.1 --directory docs</code> ` +
+          `then open <code>http://127.0.0.1:8000</code>.`
+        : `${err.message} — make sure <code>recipes.json</code> is present in the <code>docs/</code> directory ` +
+          `and run <code>python build.py</code> to regenerate it.`
+    );
+    return;
+  }
+
+  renderChips();
+  renderPantryToggles();
+  renderFilters();
+
+  const suggestions = buildSuggestions();
+  initAutocomplete(suggestions);
+
+  render();
+}
+
+document.addEventListener('DOMContentLoaded', init);

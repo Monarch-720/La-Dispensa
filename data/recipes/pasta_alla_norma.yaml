@@ -1,0 +1,26 @@
+name: Pasta alla Norma
+prep_minutes: 15
+cook_minutes: 30
+complexity: 2
+teaches: >
+  The aubergine must be fried separately until deeply golden, not steamed into
+  softness — it is a textural centrepiece, not a supporting ingredient. Salting
+  the aubergine beforehand draws out moisture that would otherwise cause it to
+  absorb an enormous amount of oil. The ricotta salata crumbled on top is not
+  decorative: its sharp, salty bite is what pulls the sweet tomato sauce and
+  rich aubergine together.
+ingredients:
+  core:
+    - spaghetti
+    - aubergine
+    - tinned tomatoes
+    - ricotta salata
+  supporting:
+    - basil
+    - onion
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried oregano

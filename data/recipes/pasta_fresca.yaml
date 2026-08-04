@@ -1,0 +1,23 @@
+name: Pasta Fresca all'Uovo
+prep_minutes: 60
+cook_minutes: 5
+complexity: 3
+teaches: >
+  Fresh pasta teaches gluten development by hand. The dough must be kneaded for
+  a full ten minutes until it is smooth and springs back when poked — under-kneaded
+  dough tears when rolled. Then it must rest wrapped for thirty minutes: the gluten
+  relaxes and the dough rolls out without fighting back. Humidity and flour type
+  change the amount of flour needed; the dough's feel is the guide, not the recipe
+  weight.
+ingredients:
+  core:
+    - plain flour
+    - eggs
+    - egg yolks
+  supporting:
+    - butter
+    - parmesan
+    - sage
+  pantry:
+    - table salt
+    - olive oil

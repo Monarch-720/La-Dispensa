@@ -1,0 +1,25 @@
+name: Salsicce e Lenticchie
+prep_minutes: 10
+cook_minutes: 45
+complexity: 1
+teaches: >
+  This dish is the Italian equivalent of sausage and beans: the lentils absorb
+  the fat and seasoning from the sausages during the long braise without needing
+  any other stock. Brown the sausages first in the dry pan to render their fat,
+  then everything else cooks in that fat. Nothing is wasted.
+ingredients:
+  core:
+    - pork sausages
+    - dried green lentils
+    - tinned tomatoes
+  supporting:
+    - onion
+    - celery
+    - carrot
+    - rosemary
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

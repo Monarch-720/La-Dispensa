@@ -1,0 +1,24 @@
+name: Pesce all'Acqua Pazza
+prep_minutes: 10
+cook_minutes: 20
+complexity: 2
+teaches: >
+  Acqua pazza teaches how fish poaches in its own released gelatin: as the liquid
+  reduces around the fillet, the fish gives up its juices into the broth, which
+  then bastes it back. The dish is ready when the flesh just flakes under gentle
+  pressure — a minute past that and the texture is gone.
+ingredients:
+  core:
+    - cod fillets
+    - tinned tomatoes
+    - dry white wine
+  supporting:
+    - capers
+    - flat leaf parsley
+    - lemon
+    - black olives
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

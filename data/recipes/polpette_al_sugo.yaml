@@ -1,0 +1,24 @@
+name: Polpette al Sugo
+prep_minutes: 25
+cook_minutes: 35
+complexity: 2
+teaches: >
+  Meatballs teach that fat and egg bind differently: the egg sets the structure
+  while the fat keeps it moist. Overworking the mixture develops the protein and
+  makes them dense; the correct texture comes from mixing until just combined.
+ingredients:
+  core:
+    - minced beef
+    - eggs
+    - tinned tomatoes
+    - parmesan
+  supporting:
+    - flat leaf parsley
+    - breadcrumbs
+    - onion
+    - dried chilli flakes
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

@@ -1,0 +1,25 @@
+name: Risotto al Limone
+prep_minutes: 10
+cook_minutes: 30
+complexity: 2
+teaches: >
+  Lemon risotto reveals mantecatura in its purest form: the enrichment with cold
+  butter and parmesan off the heat. Remove the pan from the flame entirely, add
+  cold butter in pieces and parmesan together, then beat vigorously. The sudden
+  temperature drop causes the emulsion to form cleanly. Acid from the lemon
+  zest brightens the richness without masking it.
+ingredients:
+  core:
+    - arborio rice
+    - lemon
+    - parmesan
+    - butter
+    - vegetable stock
+  supporting:
+    - dry white wine
+    - onion
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - table salt
+    - black pepper

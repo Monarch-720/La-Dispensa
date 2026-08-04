@@ -1,0 +1,26 @@
+name: Caponata
+prep_minutes: 20
+cook_minutes: 35
+complexity: 2
+teaches: >
+  Caponata teaches the Sicilian agrodolce method at scale: the aubergine must
+  first be fried separately until golden to drive off its bitterness, then
+  folded into the sweet-sour base. Added raw, it would absorb the vinegar and
+  dilute the sauce rather than concentrating it.
+ingredients:
+  core:
+    - aubergine
+    - tinned tomatoes
+    - celery
+  supporting:
+    - capers
+    - black olives
+    - pine nuts
+    - raisins
+    - onion
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - white wine vinegar
+    - table salt
+    - black pepper

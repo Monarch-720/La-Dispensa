@@ -1,0 +1,22 @@
+name: Saltimbocca alla Romana
+prep_minutes: 15
+cook_minutes: 10
+complexity: 3
+teaches: >
+  Saltimbocca teaches the fast sauté: the escalope must be pounded thin so it
+  cooks in under two minutes at high heat. Timing is the only skill — thirty
+  seconds over and the prosciutto crisps too far and the meat dries out; the
+  window where everything is right is not wide.
+ingredients:
+  core:
+    - chicken breast
+    - prosciutto
+    - dry white wine
+  supporting:
+    - sage
+    - butter
+  pantry:
+    - olive oil
+    - plain flour
+    - table salt
+    - black pepper

@@ -1,0 +1,28 @@
+name: Minestrone
+prep_minutes: 20
+cook_minutes: 40
+complexity: 1
+teaches: >
+  Minestrone teaches sequential layering: vegetables go in order of cooking time
+  so nothing is raw and nothing is mush. The beans and any pasta or starch added
+  near the end release enough starch to naturally thicken the broth without any
+  flour or roux.
+ingredients:
+  core:
+    - tinned cannellini beans
+    - celery
+    - carrot
+    - courgette
+    - tinned tomatoes
+  supporting:
+    - ditalini pasta
+    - onion
+    - flat leaf parsley
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves
+    - dried oregano

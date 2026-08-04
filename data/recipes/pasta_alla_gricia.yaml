@@ -1,0 +1,20 @@
+name: Pasta alla Gricia
+prep_minutes: 5
+cook_minutes: 18
+complexity: 3
+teaches: >
+  Gricia is the ancestor of carbonara and cacio e pepe — no tomato, no egg,
+  just guanciale, pecorino and pasta water. The lesson is identical to carbonara:
+  the sauce forms only when enough starch from the pasta water is present to
+  emulsify the rendered fat with the cheese. Too little pasta water and the
+  pecorino seizes into a grainy paste. Add the pasta water in stages and toss
+  vigorously off the heat until the sauce moves like a wave around the pan.
+ingredients:
+  core:
+    - spaghetti
+    - guanciale
+    - pecorino romano
+  supporting:
+    - dry white wine
+  pantry:
+    - black pepper

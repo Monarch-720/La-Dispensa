@@ -1,0 +1,20 @@
+name: Spaghetti Aglio e Olio
+prep_minutes: 5
+cook_minutes: 15
+complexity: 3
+teaches: >
+  Teaches emulsification with pasta water: the starch bridges fat and water into
+  a sauce that clings without cream or cheese. Timing matters — garlic burns in seconds.
+ingredients:
+  core:
+    - spaghetti
+    - dried chilli flakes
+    - flat leaf parsley
+  supporting:
+    - pecorino romano
+    - lemon zest
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

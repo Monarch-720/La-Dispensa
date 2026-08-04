@@ -1,0 +1,22 @@
+name: Funghi Trifolati
+prep_minutes: 10
+cook_minutes: 18
+complexity: 1
+teaches: >
+  Trifolati means cooked in the Piedmontese style with garlic, parsley and
+  olive oil — the same technique works on courgettes, artichokes, and most
+  vegetables. The sequence matters: garlic and oil first over moderate heat
+  until fragrant but not coloured, mushrooms in next, parsley only at the end
+  to preserve its freshness.
+ingredients:
+  core:
+    - mushrooms
+    - flat leaf parsley
+  supporting:
+    - lemon
+    - dry white wine
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

@@ -1,0 +1,32 @@
+name: Lasagne al Forno
+prep_minutes: 40
+cook_minutes: 90
+complexity: 2
+teaches: >
+  Lasagne teaches the white sauce (besciamella) as a binding agent, not just a
+  topping. The ratio of butter to flour to milk must be exact: too little flour
+  and the sauce runs; too much and it turns to paste. Cook the roux for two full
+  minutes after the butter melts before adding the milk, or the finished sauce
+  will taste of raw flour. Let the assembled dish rest ten minutes after the oven
+  before cutting — the layers need time to firm up.
+ingredients:
+  core:
+    - minced beef
+    - lasagne sheets
+    - tinned tomatoes
+    - milk
+    - butter
+    - plain flour
+    - parmesan
+  supporting:
+    - onion
+    - celery
+    - carrot
+    - dry red wine
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves
+    - dried oregano

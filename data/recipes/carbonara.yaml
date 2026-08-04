@@ -1,0 +1,20 @@
+name: Spaghetti alla Carbonara
+prep_minutes: 10
+cook_minutes: 20
+complexity: 3
+teaches: >
+  Carbonara teaches tempering: the eggs must not scramble, which means the pan
+  must come off the heat and pasta water must control the temperature. The margin
+  between silky and curdled is a matter of seconds and is entirely a function of
+  heat management — not recipe knowledge.
+ingredients:
+  core:
+    - spaghetti
+    - eggs
+    - parmesan
+  supporting:
+    - guanciale
+    - pecorino romano
+  pantry:
+    - black pepper
+    - table salt

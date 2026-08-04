@@ -1,0 +1,24 @@
+name: Pasta alla Puttanesca
+prep_minutes: 5
+cook_minutes: 20
+complexity: 1
+teaches: >
+  Puttanesca teaches how anchovies function as a seasoning rather than a flavour:
+  they dissolve completely in the oil, leaving only umami depth without fishiness.
+  The dish is about managing salt — anchovies, capers, and olives all carry it,
+  so taste before adding any from the shaker.
+ingredients:
+  core:
+    - spaghetti
+    - tinned tomatoes
+    - anchovies
+    - capers
+    - black olives
+  supporting:
+    - dried chilli flakes
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

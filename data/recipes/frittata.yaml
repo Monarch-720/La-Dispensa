@@ -1,0 +1,21 @@
+name: Frittata di Verdure
+prep_minutes: 15
+cook_minutes: 12
+complexity: 2
+teaches: >
+  A frittata teaches heat management: the egg sets from the bottom up under medium
+  heat, finished under the grill. Too high and the base burns before the top cooks.
+ingredients:
+  core:
+    - eggs
+    - courgette
+    - parmesan
+  supporting:
+    - red pepper
+    - spring onions
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

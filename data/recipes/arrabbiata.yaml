@@ -1,0 +1,21 @@
+name: Spaghetti all'Arrabbiata
+prep_minutes: 5
+cook_minutes: 25
+complexity: 1
+teaches: >
+  Arrabbiata teaches how dried chilli blooms in oil before liquid arrives: the
+  longer it fries in the fat the deeper the heat penetrates the sauce. Done
+  carelessly it is just spicy; given time it is warm all the way through.
+ingredients:
+  core:
+    - spaghetti
+    - tinned tomatoes
+    - dried chilli flakes
+  supporting:
+    - flat leaf parsley
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

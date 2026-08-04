@@ -1,0 +1,23 @@
+name: Cavolo Nero Agrodolce
+prep_minutes: 10
+cook_minutes: 15
+complexity: 2
+teaches: >
+  Agrodolce (sweet-sour) is Italy's answer to the universal principle that bitter
+  greens need an acid and a sweet to bring them into balance. The technique
+  transfers to any robust leaf.
+ingredients:
+  core:
+    - cavolo nero
+    - pine nuts
+    - raisins
+  supporting:
+    - dried chilli flakes
+    - capers
+    - anchovies
+  pantry:
+    - olive oil
+    - garlic
+    - white wine vinegar
+    - table salt
+    - black pepper

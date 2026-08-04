@@ -1,0 +1,25 @@
+name: Frittata di Funghi
+prep_minutes: 10
+cook_minutes: 20
+complexity: 2
+teaches: >
+  A frittata differs from an omelette in structure: where an omelette is folded
+  around soft curds, a frittata is set throughout and inverted or finished under
+  the grill. The eggs must be partially set on the stovetop before the heat
+  transfers to the grill — if they are still completely liquid when the grill
+  starts, the top will colour before the inside is cooked. Judge doneness by
+  a gentle jiggle: the centre should have just the faintest wobble.
+ingredients:
+  core:
+    - eggs
+    - mushrooms
+    - parmesan
+  supporting:
+    - onion
+    - flat leaf parsley
+    - thyme
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

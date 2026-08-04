@@ -1,0 +1,26 @@
+name: Risotto ai Funghi
+prep_minutes: 15
+cook_minutes: 35
+complexity: 2
+teaches: >
+  Mushroom risotto teaches the interplay between liquid addition and starch
+  release. The stock must be warm when added — cold stock shocks the rice and
+  interrupts the cooking. Add one ladle at a time and stir constantly until
+  each is absorbed before adding the next; the friction coaxes the starch out
+  of the rice and into the liquid to form the characteristic creamy wave.
+ingredients:
+  core:
+    - arborio rice
+    - mushrooms
+    - chicken stock
+    - parmesan
+    - butter
+  supporting:
+    - dry white wine
+    - onion
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

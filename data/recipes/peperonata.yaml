@@ -1,0 +1,24 @@
+name: Peperonata
+prep_minutes: 10
+cook_minutes: 40
+complexity: 1
+teaches: >
+  Peperonata teaches long pepper cookery: the capsicums must be allowed to fully
+  collapse and release their water, concentrating their natural sweetness. The
+  dish should not be rushed — the soft, almost jammy result is entirely different
+  from quickly sautéed peppers.
+ingredients:
+  core:
+    - red peppers
+    - tinned tomatoes
+  supporting:
+    - onion
+    - celery
+    - black olives
+    - capers
+  pantry:
+    - olive oil
+    - garlic
+    - white wine vinegar
+    - table salt
+    - black pepper

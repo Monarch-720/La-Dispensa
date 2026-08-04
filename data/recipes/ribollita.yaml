@@ -1,0 +1,27 @@
+name: Ribollita
+prep_minutes: 25
+cook_minutes: 75
+complexity: 1
+teaches: >
+  Ribollita ("reboiled") teaches the Italian principle that stale bread is an
+  ingredient, not waste — it thickens the soup and absorbs fat, a technique called
+  pane raffermo.
+ingredients:
+  core:
+    - dried cannellini beans
+    - cavolo nero
+    - stale crusty bread
+    - tinned tomatoes
+    - celery
+    - carrot
+  supporting:
+    - pancetta
+    - parmesan rind
+    - rosemary
+  pantry:
+    - olive oil
+    - onion
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

@@ -1,0 +1,21 @@
+name: Salmone in Padella
+prep_minutes: 5
+cook_minutes: 10
+complexity: 1
+teaches: >
+  Pan-frying salmon teaches the importance of a dry surface: any moisture
+  steams the fish rather than searing it, so pat the fillets completely dry
+  before they touch the pan. Place skin-side down in a cold pan, then bring
+  the heat up — the skin renders and crisps before the flesh overcooks.
+ingredients:
+  core:
+    - salmon fillets
+    - lemon
+  supporting:
+    - capers
+    - flat leaf parsley
+    - butter
+  pantry:
+    - olive oil
+    - table salt
+    - black pepper

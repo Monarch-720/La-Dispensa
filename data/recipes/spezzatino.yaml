@@ -1,0 +1,28 @@
+name: Spezzatino di Manzo
+prep_minutes: 20
+cook_minutes: 120
+complexity: 2
+teaches: >
+  Braised beef teaches the counterintuitive rule that tough cuts beat tender
+  ones here: the collagen in braising steak slowly converts to gelatin during
+  the long, low braise, giving the sauce its body and the meat its yielding
+  texture. Lean cuts have no collagen and turn dry. Brown the meat in batches
+  in very hot oil — a crowded pan drops the temperature and the meat steams
+  grey instead of forming a crust.
+ingredients:
+  core:
+    - braising steak
+    - tinned tomatoes
+    - celery
+    - carrot
+  supporting:
+    - onion
+    - dry red wine
+    - rosemary
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

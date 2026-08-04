@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1d4a32">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="La Dispensa">
+  <meta name="description" content="Rank Italian dishes by what's actually in your kitchen.">
+  <title>La Dispensa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>La Dispensa</h1>
+      <span class="tagline">rank dishes by your fridge</span>
+    </header>
+
+    <aside class="left-rail">
+      <section>
+        <div class="section-title">Your cupboard</div>
+        <div class="cupboard-input-row">
+          <div class="autocomplete-wrap">
+            <input
+              id="ingredient-input"
+              type="text"
+              placeholder="add an ingredient…"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <ul id="autocomplete-list" class="autocomplete-list" role="listbox"></ul>
+          </div>
+          <button id="add-btn" type="button">Add</button>
+        </div>
+        <div id="chips" class="chips" style="margin-top:10px;"></div>
+      </section>
+
+      <section>
+        <div class="section-title">Pantry staples</div>
+        <div id="pantry-toggles" class="pantry-grid"></div>
+      </section>
+
+      <section>
+        <div class="section-title">Filters</div>
+        <div class="filter-row">
+          <span class="filter-label">Max complexity</span>
+          <div id="filter-complexity" class="filter-buttons"></div>
+        </div>
+        <div class="filter-row" style="margin-top:10px;">
+          <span class="filter-label">Max total time</span>
+          <select id="filter-time" class="filter-select"></select>
+        </div>
+      </section>
+    </aside>
+
+    <main class="right-col">
+      <div id="recipe-count" class="recipe-count"></div>
+      <div id="recipe-grid" class="recipe-grid">
+        <div class="empty-state">
+          <strong>Loading…</strong>
+          Add ingredients from your fridge to see ranked recipes.
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

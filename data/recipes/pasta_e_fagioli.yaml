@@ -1,0 +1,26 @@
+name: Pasta e Fagioli
+prep_minutes: 20
+cook_minutes: 50
+complexity: 1
+teaches: >
+  A legume soup where starch from the beans and pasta naturally thickens the broth —
+  no roux needed. Teaches building body through ingredient choice rather than technique.
+ingredients:
+  core:
+    - tinned tomatoes
+    - dried borlotti beans
+    - ditalini pasta
+    - chicken stock
+    - celery
+    - carrot
+  supporting:
+    - guanciale
+    - rosemary
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - onion
+    - table salt
+    - black pepper
+    - dried bay leaves

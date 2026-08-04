@@ -1,0 +1,24 @@
+name: Acquacotta
+prep_minutes: 10
+cook_minutes: 35
+complexity: 1
+teaches: >
+  Acquacotta (cooked water) teaches the Italian instinct to build something from
+  almost nothing: the tomato and vegetable broth is enriched by an egg cracked
+  directly into the hot liquid, which sets in the residual heat over the stale
+  bread. The bread thickens the broth from below; the egg enriches it from above.
+ingredients:
+  core:
+    - eggs
+    - tinned tomatoes
+    - celery
+    - stale crusty bread
+  supporting:
+    - onion
+    - flat leaf parsley
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

@@ -1,0 +1,26 @@
+name: Pasta e Lenticchie
+prep_minutes: 15
+cook_minutes: 45
+complexity: 1
+teaches: >
+  Lentil pasta teaches building a base: the soffritto of celery, carrot and onion
+  must be cooked until nearly a paste before anything else goes in — it is the
+  foundation that the lentils absorb as they slowly simmer. The dish rewards
+  patience and punishes nothing.
+ingredients:
+  core:
+    - spaghetti
+    - dried green lentils
+    - tinned tomatoes
+    - celery
+    - carrot
+  supporting:
+    - rosemary
+    - onion
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

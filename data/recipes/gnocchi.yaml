@@ -1,0 +1,22 @@
+name: Gnocchi di Patate al Burro
+prep_minutes: 45
+cook_minutes: 30
+complexity: 3
+teaches: >
+  Gnocchi teaches that potatoes have a moisture problem: too much water in the
+  dough forces in more flour, making the gnocchi heavy and gluey. Bake the
+  potatoes rather than boiling them, and pass them through a ricer while still
+  hot so the steam escapes. Add only as much flour as the dough requires to
+  stop sticking — the less flour, the lighter the gnocchi. Test one in boiling
+  water before rolling the rest; if it falls apart, add a little more flour.
+ingredients:
+  core:
+    - floury potatoes
+    - plain flour
+    - eggs
+    - parmesan
+    - butter
+  supporting:
+    - sage
+  pantry:
+    - table salt

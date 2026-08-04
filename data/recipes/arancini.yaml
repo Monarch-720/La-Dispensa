@@ -1,0 +1,32 @@
+name: Arancini al Ragù
+prep_minutes: 60
+cook_minutes: 45
+complexity: 3
+teaches: >
+  Arancini teach the logic of breading in order: flour first (keys the surface),
+  egg next (binder), breadcrumbs last. Skip the flour and the egg slides off;
+  skip the egg and the breadcrumbs will not adhere. The filling must be cold
+  and dry before shaping — warm or wet filling melts out during frying and
+  the ball collapses. Oil temperature is equally critical: below 170°C and
+  the arancini absorb oil; above 190°C the crust browns before the centre
+  is hot.
+ingredients:
+  core:
+    - arborio rice
+    - minced beef
+    - tinned tomatoes
+    - mozzarella
+    - eggs
+    - plain flour
+    - breadcrumbs
+    - parmesan
+  supporting:
+    - onion
+    - dry red wine
+    - frozen peas
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

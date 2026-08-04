@@ -1,0 +1,19 @@
+name: Pasta al Burro e Salvia
+prep_minutes: 5
+cook_minutes: 12
+complexity: 1
+teaches: >
+  Butter becomes a sauce when emulsified with a little pasta water: the starch
+  bridges the fat and water into something that coats the pasta rather than
+  pooling at the bottom. The sage must be fried in the butter until it just crisps
+  — added too late it stays flat and grassy, added too early it burns.
+ingredients:
+  core:
+    - spaghetti
+    - butter
+    - sage
+  supporting:
+    - parmesan
+  pantry:
+    - table salt
+    - black pepper

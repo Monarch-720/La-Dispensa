@@ -1,0 +1,85 @@
+# Pantry staples — assumed present unless toggled off.
+# Be specific: "olive oil" not "oil", "table salt" not "salt".
+# A pantry entry must NOT be broader than any recipe ingredient it would match.
+# E.g. "tomatoes" is banned because it would silently satisfy "tinned tomatoes",
+# "chopped tomatoes", "plum tomatoes" etc.
+
+pantry:
+  - olive oil
+  - table salt
+  - black pepper
+  - dried oregano
+  - dried bay leaves
+  - white wine vinegar
+  - garlic
+  - water
+
+# Substitution groups — interchangeable products.
+# A match via substitution scores slightly below an exact match and is surfaced on the card.
+# An ingredient may appear in at most one group.
+
+substitutions:
+  - group: hard aged cheese
+    members:
+      - parmesan
+      - pecorino romano
+      - grana padano
+
+  - group: cured pork fat
+    members:
+      - guanciale
+      - pancetta
+      - smoked bacon lardons
+
+  - group: tinned tomatoes
+    members:
+      - tinned tomatoes
+      - chopped tomatoes
+      - passata
+
+  - group: white wine
+    members:
+      - dry white wine
+      - dry vermouth
+
+  - group: leafy greens
+    members:
+      - cavolo nero
+      - savoy cabbage
+      - curly kale
+
+  - group: stock
+    members:
+      - chicken stock
+      - vegetable stock
+
+  - group: shellfish
+    members:
+      - fresh mussels
+      - tinned clams
+
+  - group: tinned fish
+    members:
+      - tinned tuna
+      - tinned sardines
+
+  - group: white fish
+    members:
+      - cod fillets
+      - haddock fillets
+      - sea bass fillets
+
+  - group: prosciutto style
+    members:
+      - prosciutto
+      - smoked ham
+
+  - group: fatty fish
+    members:
+      - salmon fillets
+      - trout fillets
+
+  - group: braising beef
+    members:
+      - braising steak
+      - beef shin

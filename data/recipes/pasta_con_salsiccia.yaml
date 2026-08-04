@@ -1,0 +1,25 @@
+name: Pasta con Salsiccia e Pomodoro
+prep_minutes: 10
+cook_minutes: 28
+complexity: 2
+teaches: >
+  Squeezing sausage meat from its casing and browning it in rough pieces creates
+  more surface area and therefore more flavour than leaving it whole. Deglaze
+  with wine immediately after the meat is browned — the acidic liquid lifts the
+  fond stuck to the pan, which is where most of the flavour lives.
+ingredients:
+  core:
+    - spaghetti
+    - pork sausages
+    - tinned tomatoes
+  supporting:
+    - onion
+    - dry red wine
+    - rosemary
+    - parmesan
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

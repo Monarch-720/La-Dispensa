@@ -1,0 +1,25 @@
+name: Tagliata di Manzo
+prep_minutes: 10
+cook_minutes: 12
+complexity: 3
+teaches: >
+  Tagliata teaches resting: a steak cut immediately loses most of its juices
+  to the plate because the muscle fibres are still contracted from the heat.
+  Rested for half its cooking time, the fibres relax and reabsorb the juices.
+  The internal temperature also continues rising during the rest — pull the
+  steak from the heat a few degrees below target. The slice against the grain
+  shortens the fibres in each mouthful, making even a well-done steak tender.
+ingredients:
+  core:
+    - sirloin steak
+    - rocket
+    - parmesan
+    - lemon
+  supporting:
+    - cherry tomatoes
+    - rosemary
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

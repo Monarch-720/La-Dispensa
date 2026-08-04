@@ -1,0 +1,21 @@
+name: Fagioli al Tonno
+prep_minutes: 10
+cook_minutes: 0
+complexity: 1
+teaches: >
+  A no-cook assembly that teaches composition by contrast: creamy beans, flaky
+  tuna, sharp acid from the lemon, grassy oil. Everything already carries salt, so
+  seasoning goes in last and with restraint — taste before you add anything.
+ingredients:
+  core:
+    - tinned cannellini beans
+    - tinned tuna
+    - lemon
+  supporting:
+    - red onion
+    - flat leaf parsley
+    - capers
+  pantry:
+    - olive oil
+    - table salt
+    - black pepper

@@ -1,0 +1,24 @@
+name: Zuppa di Lenticchie
+prep_minutes: 15
+cook_minutes: 45
+complexity: 1
+teaches: >
+  Lentil soup teaches patience with legumes: they only absorb seasoning once the
+  outer skin has fully softened. Salting too early keeps them firm indefinitely.
+  Hold back the salt until the last fifteen minutes, taste, then correct.
+ingredients:
+  core:
+    - dried green lentils
+    - celery
+    - carrot
+    - tinned tomatoes
+  supporting:
+    - onion
+    - rosemary
+    - flat leaf parsley
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

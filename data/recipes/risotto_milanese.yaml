@@ -1,0 +1,22 @@
+name: Risotto alla Milanese
+prep_minutes: 15
+cook_minutes: 30
+complexity: 2
+teaches: >
+  Risotto teaches the absorption method: liquid added ladle by ladle so starch
+  releases slowly and the grains stay separate inside a creamy sauce.
+ingredients:
+  core:
+    - arborio rice
+    - saffron
+    - dry white wine
+    - chicken stock
+    - butter
+    - parmesan
+  supporting:
+    - shallot
+    - bone marrow
+  pantry:
+    - olive oil
+    - table salt
+    - black pepper

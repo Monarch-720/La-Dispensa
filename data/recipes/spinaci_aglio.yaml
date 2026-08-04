@@ -1,0 +1,20 @@
+name: Spinaci all'Aglio
+prep_minutes: 5
+cook_minutes: 10
+complexity: 1
+teaches: >
+  Spinach wilts to roughly a tenth of its raw volume — a bag that looks
+  implausibly large goes into the pan and is ready in two minutes. The key
+  is high heat so the moisture evaporates rather than pools; low heat
+  stews the spinach and makes it slimy.
+ingredients:
+  core:
+    - spinach
+  supporting:
+    - lemon
+    - chilli flakes
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

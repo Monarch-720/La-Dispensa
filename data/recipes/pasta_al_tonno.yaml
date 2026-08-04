@@ -1,0 +1,22 @@
+name: Pasta al Tonno
+prep_minutes: 5
+cook_minutes: 20
+complexity: 1
+teaches: >
+  A pantry pasta that teaches the discipline of not overcomplicating: tuna breaks
+  up and disperses through the sauce, adding body and savour. Adding too many
+  other things obscures it. Restraint is the technique.
+ingredients:
+  core:
+    - spaghetti
+    - tinned tuna
+    - tinned tomatoes
+  supporting:
+    - capers
+    - lemon
+    - dried chilli flakes
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

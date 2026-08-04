@@ -1,0 +1,1447 @@
+{
+  "pantry": [
+    "olive oil",
+    "table salt",
+    "black pepper",
+    "dried oregano",
+    "dried bay leaves",
+    "white wine vinegar",
+    "garlic",
+    "water"
+  ],
+  "substitutions": [
+    {
+      "group": "hard aged cheese",
+      "members": [
+        "parmesan",
+        "pecorino romano",
+        "grana padano"
+      ]
+    },
+    {
+      "group": "cured pork fat",
+      "members": [
+        "guanciale",
+        "pancetta",
+        "smoked bacon lardons"
+      ]
+    },
+    {
+      "group": "tinned tomatoes",
+      "members": [
+        "tinned tomatoes",
+        "chopped tomatoes",
+        "passata"
+      ]
+    },
+    {
+      "group": "white wine",
+      "members": [
+        "dry white wine",
+        "dry vermouth"
+      ]
+    },
+    {
+      "group": "leafy greens",
+      "members": [
+        "cavolo nero",
+        "savoy cabbage",
+        "curly kale"
+      ]
+    },
+    {
+      "group": "stock",
+      "members": [
+        "chicken stock",
+        "vegetable stock"
+      ]
+    },
+    {
+      "group": "shellfish",
+      "members": [
+        "fresh mussels",
+        "tinned clams"
+      ]
+    },
+    {
+      "group": "tinned fish",
+      "members": [
+        "tinned tuna",
+        "tinned sardines"
+      ]
+    },
+    {
+      "group": "white fish",
+      "members": [
+        "cod fillets",
+        "haddock fillets",
+        "sea bass fillets"
+      ]
+    },
+    {
+      "group": "prosciutto style",
+      "members": [
+        "prosciutto",
+        "smoked ham"
+      ]
+    },
+    {
+      "group": "fatty fish",
+      "members": [
+        "salmon fillets",
+        "trout fillets"
+      ]
+    },
+    {
+      "group": "braising beef",
+      "members": [
+        "braising steak",
+        "beef shin"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "acquacotta",
+      "name": "Acquacotta",
+      "teaches": "Acquacotta (cooked water) teaches the Italian instinct to build something from almost nothing: the tomato and vegetable broth is enriched by an egg cracked directly into the hot liquid, which sets in the residual heat over the stale bread. The bread thickens the broth from below; the egg enriches it from above.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 35,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "eggs",
+          "tinned tomatoes",
+          "celery",
+          "stale crusty bread"
+        ],
+        "supporting": [
+          "onion",
+          "flat leaf parsley",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "aglio_olio",
+      "name": "Spaghetti Aglio e Olio",
+      "teaches": "Teaches emulsification with pasta water: the starch bridges fat and water into a sauce that clings without cream or cheese. Timing matters — garlic burns in seconds.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 15,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "dried chilli flakes",
+          "flat leaf parsley"
+        ],
+        "supporting": [
+          "pecorino romano",
+          "lemon zest"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "arancini",
+      "name": "Arancini al Ragù",
+      "teaches": "Arancini teach the logic of breading in order: flour first (keys the surface), egg next (binder), breadcrumbs last. Skip the flour and the egg slides off; skip the egg and the breadcrumbs will not adhere. The filling must be cold and dry before shaping — warm or wet filling melts out during frying and the ball collapses. Oil temperature is equally critical: below 170°C and the arancini absorb oil; above 190°C the crust browns before the centre is hot.\n",
+      "prep_minutes": 60,
+      "cook_minutes": 45,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "arborio rice",
+          "minced beef",
+          "tinned tomatoes",
+          "mozzarella",
+          "eggs",
+          "plain flour",
+          "breadcrumbs",
+          "parmesan"
+        ],
+        "supporting": [
+          "onion",
+          "dry red wine",
+          "frozen peas"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "arrabbiata",
+      "name": "Spaghetti all'Arrabbiata",
+      "teaches": "Arrabbiata teaches how dried chilli blooms in oil before liquid arrives: the longer it fries in the fat the deeper the heat penetrates the sauce. Done carelessly it is just spicy; given time it is warm all the way through.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 25,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "tinned tomatoes",
+          "dried chilli flakes"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "cacio_e_pepe",
+      "name": "Cacio e Pepe",
+      "teaches": "Cacio e pepe teaches cheese emulsification: finely grated hard cheese, pasta water, and vigorous tossing must form a sauce without heat. Too much heat and the proteins seize into clumps; too little starch water and nothing binds. It is a balance of temperature and hydration, not recipe steps.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 15,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "parmesan",
+          "pecorino romano"
+        ],
+        "supporting": [],
+        "pantry": [
+          "black pepper",
+          "table salt"
+        ]
+      }
+    },
+    {
+      "id": "caponata",
+      "name": "Caponata",
+      "teaches": "Caponata teaches the Sicilian agrodolce method at scale: the aubergine must first be fried separately until golden to drive off its bitterness, then folded into the sweet-sour base. Added raw, it would absorb the vinegar and dilute the sauce rather than concentrating it.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "aubergine",
+          "tinned tomatoes",
+          "celery"
+        ],
+        "supporting": [
+          "capers",
+          "black olives",
+          "pine nuts",
+          "raisins",
+          "onion",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "white wine vinegar",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "carbonara",
+      "name": "Spaghetti alla Carbonara",
+      "teaches": "Carbonara teaches tempering: the eggs must not scramble, which means the pan must come off the heat and pasta water must control the temperature. The margin between silky and curdled is a matter of seconds and is entirely a function of heat management — not recipe knowledge.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "eggs",
+          "parmesan"
+        ],
+        "supporting": [
+          "guanciale",
+          "pecorino romano"
+        ],
+        "pantry": [
+          "black pepper",
+          "table salt"
+        ]
+      }
+    },
+    {
+      "id": "cavolo_agrodolce",
+      "name": "Cavolo Nero Agrodolce",
+      "teaches": "Agrodolce (sweet-sour) is Italy's answer to the universal principle that bitter greens need an acid and a sweet to bring them into balance. The technique transfers to any robust leaf.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "cavolo nero",
+          "pine nuts",
+          "raisins"
+        ],
+        "supporting": [
+          "dried chilli flakes",
+          "capers",
+          "anchovies"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "white wine vinegar",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "fagioli_al_tonno",
+      "name": "Fagioli al Tonno",
+      "teaches": "A no-cook assembly that teaches composition by contrast: creamy beans, flaky tuna, sharp acid from the lemon, grassy oil. Everything already carries salt, so seasoning goes in last and with restraint — taste before you add anything.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 0,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "tinned cannellini beans",
+          "tinned tuna",
+          "lemon"
+        ],
+        "supporting": [
+          "red onion",
+          "flat leaf parsley",
+          "capers"
+        ],
+        "pantry": [
+          "olive oil",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "frittata",
+      "name": "Frittata di Verdure",
+      "teaches": "A frittata teaches heat management: the egg sets from the bottom up under medium heat, finished under the grill. Too high and the base burns before the top cooks.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 12,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "eggs",
+          "courgette",
+          "parmesan"
+        ],
+        "supporting": [
+          "red pepper",
+          "spring onions",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "frittata_di_funghi",
+      "name": "Frittata di Funghi",
+      "teaches": "A frittata differs from an omelette in structure: where an omelette is folded around soft curds, a frittata is set throughout and inverted or finished under the grill. The eggs must be partially set on the stovetop before the heat transfers to the grill — if they are still completely liquid when the grill starts, the top will colour before the inside is cooked. Judge doneness by a gentle jiggle: the centre should have just the faintest wobble.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "eggs",
+          "mushrooms",
+          "parmesan"
+        ],
+        "supporting": [
+          "onion",
+          "flat leaf parsley",
+          "thyme"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "funghi_trifolati",
+      "name": "Funghi Trifolati",
+      "teaches": "Trifolati means cooked in the Piedmontese style with garlic, parsley and olive oil — the same technique works on courgettes, artichokes, and most vegetables. The sequence matters: garlic and oil first over moderate heat until fragrant but not coloured, mushrooms in next, parsley only at the end to preserve its freshness.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 18,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "mushrooms",
+          "flat leaf parsley"
+        ],
+        "supporting": [
+          "lemon",
+          "dry white wine"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "gnocchi",
+      "name": "Gnocchi di Patate al Burro",
+      "teaches": "Gnocchi teaches that potatoes have a moisture problem: too much water in the dough forces in more flour, making the gnocchi heavy and gluey. Bake the potatoes rather than boiling them, and pass them through a ricer while still hot so the steam escapes. Add only as much flour as the dough requires to stop sticking — the less flour, the lighter the gnocchi. Test one in boiling water before rolling the rest; if it falls apart, add a little more flour.\n",
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "floury potatoes",
+          "plain flour",
+          "eggs",
+          "parmesan",
+          "butter"
+        ],
+        "supporting": [
+          "sage"
+        ],
+        "pantry": [
+          "table salt"
+        ]
+      }
+    },
+    {
+      "id": "lasagne",
+      "name": "Lasagne al Forno",
+      "teaches": "Lasagne teaches the white sauce (besciamella) as a binding agent, not just a topping. The ratio of butter to flour to milk must be exact: too little flour and the sauce runs; too much and it turns to paste. Cook the roux for two full minutes after the butter melts before adding the milk, or the finished sauce will taste of raw flour. Let the assembled dish rest ten minutes after the oven before cutting — the layers need time to firm up.\n",
+      "prep_minutes": 40,
+      "cook_minutes": 90,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "minced beef",
+          "lasagne sheets",
+          "tinned tomatoes",
+          "milk",
+          "butter",
+          "plain flour",
+          "parmesan"
+        ],
+        "supporting": [
+          "onion",
+          "celery",
+          "carrot",
+          "dry red wine"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves",
+          "dried oregano"
+        ]
+      }
+    },
+    {
+      "id": "minestrone",
+      "name": "Minestrone",
+      "teaches": "Minestrone teaches sequential layering: vegetables go in order of cooking time so nothing is raw and nothing is mush. The beans and any pasta or starch added near the end release enough starch to naturally thicken the broth without any flour or roux.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "tinned cannellini beans",
+          "celery",
+          "carrot",
+          "courgette",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "ditalini pasta",
+          "onion",
+          "flat leaf parsley",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves",
+          "dried oregano"
+        ]
+      }
+    },
+    {
+      "id": "osso_buco",
+      "name": "Osso Buco alla Milanese",
+      "teaches": "Braising in a sealed pot converts collagen to gelatin, producing a glossy sauce that self-bastes the meat. The gremolata added at the end demonstrates how raw aromatics brighten a long-cooked dish.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 150,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "veal shin",
+          "dry white wine",
+          "tinned tomatoes",
+          "chicken stock",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "gremolata",
+          "lemon zest",
+          "flat leaf parsley",
+          "anchovy fillets"
+        ],
+        "pantry": [
+          "olive oil",
+          "onion",
+          "garlic",
+          "plain flour",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "parmigiana",
+      "name": "Parmigiana di Melanzane",
+      "teaches": "Parmigiana is a lesson in layering and patience: each layer of aubergine must be shallow-fried until fully cooked before it goes in the dish, not half-done in the hope the oven will finish the job. Undercooked aubergine never softens further; overcooked is forgiving. Rest the finished dish for at least twenty minutes before cutting so the layers compress and slice cleanly.\n",
+      "prep_minutes": 30,
+      "cook_minutes": 60,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "aubergine",
+          "tinned tomatoes",
+          "mozzarella",
+          "parmesan",
+          "eggs"
+        ],
+        "supporting": [
+          "basil",
+          "onion"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried oregano"
+        ]
+      }
+    },
+    {
+      "id": "pasta_agli_spinaci",
+      "name": "Pasta agli Spinaci e Ricotta",
+      "teaches": "This dish teaches how to build a pan sauce from dairy without splitting it. The ricotta goes in off the heat after the pasta is transferred to the pan — direct high heat causes the whey to separate from the curds and the sauce breaks into grainy lumps. A ladleful of starchy pasta water loosens the mixture into a cohesive coating while the residual heat warms it through.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "spinach",
+          "ricotta",
+          "parmesan"
+        ],
+        "supporting": [
+          "lemon",
+          "onion",
+          "nutmeg"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_ai_funghi",
+      "name": "Pasta ai Funghi",
+      "teaches": "Mushrooms release a large volume of water before they can brown. Crowding the pan traps the steam and the mushrooms stew instead of sauté, producing a watery result. Cook in batches and season only once all the liquid has fully evaporated and the mushrooms have started to colour.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 22,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "mushrooms",
+          "parmesan"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "dry white wine",
+          "lemon"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_al_burro",
+      "name": "Pasta al Burro e Salvia",
+      "teaches": "Butter becomes a sauce when emulsified with a little pasta water: the starch bridges the fat and water into something that coats the pasta rather than pooling at the bottom. The sage must be fried in the butter until it just crisps — added too late it stays flat and grassy, added too early it burns.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 12,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "butter",
+          "sage"
+        ],
+        "supporting": [
+          "parmesan"
+        ],
+        "pantry": [
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_al_tonno",
+      "name": "Pasta al Tonno",
+      "teaches": "A pantry pasta that teaches the discipline of not overcomplicating: tuna breaks up and disperses through the sauce, adding body and savour. Adding too many other things obscures it. Restraint is the technique.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "tinned tuna",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "capers",
+          "lemon",
+          "dried chilli flakes"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_alla_gricia",
+      "name": "Pasta alla Gricia",
+      "teaches": "Gricia is the ancestor of carbonara and cacio e pepe — no tomato, no egg, just guanciale, pecorino and pasta water. The lesson is identical to carbonara: the sauce forms only when enough starch from the pasta water is present to emulsify the rendered fat with the cheese. Too little pasta water and the pecorino seizes into a grainy paste. Add the pasta water in stages and toss vigorously off the heat until the sauce moves like a wave around the pan.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 18,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "guanciale",
+          "pecorino romano"
+        ],
+        "supporting": [
+          "dry white wine"
+        ],
+        "pantry": [
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_alla_norma",
+      "name": "Pasta alla Norma",
+      "teaches": "The aubergine must be fried separately until deeply golden, not steamed into softness — it is a textural centrepiece, not a supporting ingredient. Salting the aubergine beforehand draws out moisture that would otherwise cause it to absorb an enormous amount of oil. The ricotta salata crumbled on top is not decorative: its sharp, salty bite is what pulls the sweet tomato sauce and rich aubergine together.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "aubergine",
+          "tinned tomatoes",
+          "ricotta salata"
+        ],
+        "supporting": [
+          "basil",
+          "onion"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried oregano"
+        ]
+      }
+    },
+    {
+      "id": "pasta_con_cozze",
+      "name": "Pasta con le Cozze",
+      "teaches": "Mussels in pasta teach the principle of carryover: the shellfish continue cooking in the residual heat of the sauce and pasta after the pan is off the heat. The moment to stop is when the last shell opens — wait any longer and they toughen into rubber.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "fresh mussels",
+          "dry white wine"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "dried chilli flakes",
+          "lemon"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pasta_con_salsiccia",
+      "name": "Pasta con Salsiccia e Pomodoro",
+      "teaches": "Squeezing sausage meat from its casing and browning it in rough pieces creates more surface area and therefore more flavour than leaving it whole. Deglaze with wine immediately after the meat is browned — the acidic liquid lifts the fond stuck to the pan, which is where most of the flavour lives.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 28,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "pork sausages",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "onion",
+          "dry red wine",
+          "rosemary",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pasta_e_ceci",
+      "name": "Pasta e Ceci",
+      "teaches": "Pasta e ceci teaches pasta cooked in the stew itself rather than boiled separately: the pasta releases starch that thickens the soup while it absorbs the cooking liquid, so texture and seasoning converge as it finishes. The timing window between al dente and soggy is narrow.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 40,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "tinned chickpeas",
+          "ditalini pasta",
+          "tinned tomatoes",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "rosemary",
+          "dried chilli flakes",
+          "onion"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pasta_e_fagioli",
+      "name": "Pasta e Fagioli",
+      "teaches": "A legume soup where starch from the beans and pasta naturally thickens the broth — no roux needed. Teaches building body through ingredient choice rather than technique.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 50,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "tinned tomatoes",
+          "dried borlotti beans",
+          "ditalini pasta",
+          "chicken stock",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "guanciale",
+          "rosemary",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "onion",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pasta_e_lenticchie",
+      "name": "Pasta e Lenticchie",
+      "teaches": "Lentil pasta teaches building a base: the soffritto of celery, carrot and onion must be cooked until nearly a paste before anything else goes in — it is the foundation that the lentils absorb as they slowly simmer. The dish rewards patience and punishes nothing.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "dried green lentils",
+          "tinned tomatoes",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "rosemary",
+          "onion",
+          "parmesan"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pasta_fresca",
+      "name": "Pasta Fresca all'Uovo",
+      "teaches": "Fresh pasta teaches gluten development by hand. The dough must be kneaded for a full ten minutes until it is smooth and springs back when poked — under-kneaded dough tears when rolled. Then it must rest wrapped for thirty minutes: the gluten relaxes and the dough rolls out without fighting back. Humidity and flour type change the amount of flour needed; the dough's feel is the guide, not the recipe weight.\n",
+      "prep_minutes": 60,
+      "cook_minutes": 5,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "plain flour",
+          "eggs",
+          "egg yolks"
+        ],
+        "supporting": [
+          "butter",
+          "parmesan",
+          "sage"
+        ],
+        "pantry": [
+          "table salt",
+          "olive oil"
+        ]
+      }
+    },
+    {
+      "id": "peperonata",
+      "name": "Peperonata",
+      "teaches": "Peperonata teaches long pepper cookery: the capsicums must be allowed to fully collapse and release their water, concentrating their natural sweetness. The dish should not be rushed — the soft, almost jammy result is entirely different from quickly sautéed peppers.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "red peppers",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "onion",
+          "celery",
+          "black olives",
+          "capers"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "white wine vinegar",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pesce_acqua_pazza",
+      "name": "Pesce all'Acqua Pazza",
+      "teaches": "Acqua pazza teaches how fish poaches in its own released gelatin: as the liquid reduces around the fillet, the fish gives up its juices into the broth, which then bastes it back. The dish is ready when the flesh just flakes under gentle pressure — a minute past that and the texture is gone.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "cod fillets",
+          "tinned tomatoes",
+          "dry white wine"
+        ],
+        "supporting": [
+          "capers",
+          "flat leaf parsley",
+          "lemon",
+          "black olives"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "polenta_con_ragu",
+      "name": "Polenta con Ragù",
+      "teaches": "Polenta teaches constant attention: unlike rice it cannot be left unstirred, as it sinks to the bottom of the pan and scorches in under a minute. Use a wide, heavy-bottomed pan and stir in long strokes that reach the edges. It is ready when it pulls away cleanly from the sides. The ragù meanwhile rewards neglect — it needs minimum three hours at a low simmer to develop its depth, which is why both cook simultaneously rather than sequentially.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 90,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "polenta",
+          "minced beef",
+          "tinned tomatoes",
+          "parmesan",
+          "butter"
+        ],
+        "supporting": [
+          "onion",
+          "celery",
+          "carrot",
+          "dry red wine",
+          "rosemary"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "pollo_al_limone",
+      "name": "Pollo al Limone",
+      "teaches": "Chicken breasts cook evenly only when they are an even thickness. Bash them gently between sheets of baking paper before cooking. The pan sauce is built in the same pan: deglaze with lemon juice and a little stock, scrape up the fond, reduce to a coating consistency, then swirl in cold butter at the end to give it body and gloss.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "chicken breasts",
+          "lemon",
+          "chicken stock",
+          "butter"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "capers",
+          "dry white wine"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "pollo_cacciatora",
+      "name": "Pollo alla Cacciatora",
+      "teaches": "Cacciatore teaches that browning before braising is not decoration — the Maillard crust on the chicken contributes colour and body to the final sauce. The quality of the result depends entirely on the quality of the initial sear.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 55,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "chicken thighs",
+          "tinned tomatoes",
+          "dry white wine",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "capers",
+          "black olives",
+          "onion",
+          "rosemary"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "polpette_al_sugo",
+      "name": "Polpette al Sugo",
+      "teaches": "Meatballs teach that fat and egg bind differently: the egg sets the structure while the fat keeps it moist. Overworking the mixture develops the protein and makes them dense; the correct texture comes from mixing until just combined.\n",
+      "prep_minutes": 25,
+      "cook_minutes": 35,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "minced beef",
+          "eggs",
+          "tinned tomatoes",
+          "parmesan"
+        ],
+        "supporting": [
+          "flat leaf parsley",
+          "breadcrumbs",
+          "onion",
+          "dried chilli flakes"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "puttanesca",
+      "name": "Pasta alla Puttanesca",
+      "teaches": "Puttanesca teaches how anchovies function as a seasoning rather than a flavour: they dissolve completely in the oil, leaving only umami depth without fishiness. The dish is about managing salt — anchovies, capers, and olives all carry it, so taste before adding any from the shaker.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spaghetti",
+          "tinned tomatoes",
+          "anchovies",
+          "capers",
+          "black olives"
+        ],
+        "supporting": [
+          "dried chilli flakes",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "ribollita",
+      "name": "Ribollita",
+      "teaches": "Ribollita (\"reboiled\") teaches the Italian principle that stale bread is an ingredient, not waste — it thickens the soup and absorbs fat, a technique called pane raffermo.\n",
+      "prep_minutes": 25,
+      "cook_minutes": 75,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "dried cannellini beans",
+          "cavolo nero",
+          "stale crusty bread",
+          "tinned tomatoes",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "pancetta",
+          "parmesan rind",
+          "rosemary"
+        ],
+        "pantry": [
+          "olive oil",
+          "onion",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "risotto_ai_funghi",
+      "name": "Risotto ai Funghi",
+      "teaches": "Mushroom risotto teaches the interplay between liquid addition and starch release. The stock must be warm when added — cold stock shocks the rice and interrupts the cooking. Add one ladle at a time and stir constantly until each is absorbed before adding the next; the friction coaxes the starch out of the rice and into the liquid to form the characteristic creamy wave.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "arborio rice",
+          "mushrooms",
+          "chicken stock",
+          "parmesan",
+          "butter"
+        ],
+        "supporting": [
+          "dry white wine",
+          "onion",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "risotto_al_limone",
+      "name": "Risotto al Limone",
+      "teaches": "Lemon risotto reveals mantecatura in its purest form: the enrichment with cold butter and parmesan off the heat. Remove the pan from the flame entirely, add cold butter in pieces and parmesan together, then beat vigorously. The sudden temperature drop causes the emulsion to form cleanly. Acid from the lemon zest brightens the richness without masking it.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "arborio rice",
+          "lemon",
+          "parmesan",
+          "butter",
+          "vegetable stock"
+        ],
+        "supporting": [
+          "dry white wine",
+          "onion",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "risotto_milanese",
+      "name": "Risotto alla Milanese",
+      "teaches": "Risotto teaches the absorption method: liquid added ladle by ladle so starch releases slowly and the grains stay separate inside a creamy sauce.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "arborio rice",
+          "saffron",
+          "dry white wine",
+          "chicken stock",
+          "butter",
+          "parmesan"
+        ],
+        "supporting": [
+          "shallot",
+          "bone marrow"
+        ],
+        "pantry": [
+          "olive oil",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "salmone_in_padella",
+      "name": "Salmone in Padella",
+      "teaches": "Pan-frying salmon teaches the importance of a dry surface: any moisture steams the fish rather than searing it, so pat the fillets completely dry before they touch the pan. Place skin-side down in a cold pan, then bring the heat up — the skin renders and crisps before the flesh overcooks.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "salmon fillets",
+          "lemon"
+        ],
+        "supporting": [
+          "capers",
+          "flat leaf parsley",
+          "butter"
+        ],
+        "pantry": [
+          "olive oil",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "salsicce_e_lenticchie",
+      "name": "Salsicce e Lenticchie",
+      "teaches": "This dish is the Italian equivalent of sausage and beans: the lentils absorb the fat and seasoning from the sausages during the long braise without needing any other stock. Brown the sausages first in the dry pan to render their fat, then everything else cooks in that fat. Nothing is wasted.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 45,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "pork sausages",
+          "dried green lentils",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "onion",
+          "celery",
+          "carrot",
+          "rosemary"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "saltimbocca",
+      "name": "Saltimbocca alla Romana",
+      "teaches": "Saltimbocca teaches the fast sauté: the escalope must be pounded thin so it cooks in under two minutes at high heat. Timing is the only skill — thirty seconds over and the prosciutto crisps too far and the meat dries out; the window where everything is right is not wide.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "chicken breast",
+          "prosciutto",
+          "dry white wine"
+        ],
+        "supporting": [
+          "sage",
+          "butter"
+        ],
+        "pantry": [
+          "olive oil",
+          "plain flour",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "spezzatino",
+      "name": "Spezzatino di Manzo",
+      "teaches": "Braised beef teaches the counterintuitive rule that tough cuts beat tender ones here: the collagen in braising steak slowly converts to gelatin during the long, low braise, giving the sauce its body and the meat its yielding texture. Lean cuts have no collagen and turn dry. Brown the meat in batches in very hot oil — a crowded pan drops the temperature and the meat steams grey instead of forming a crust.\n",
+      "prep_minutes": 20,
+      "cook_minutes": 120,
+      "complexity": 2,
+      "ingredients": {
+        "core": [
+          "braising steak",
+          "tinned tomatoes",
+          "celery",
+          "carrot"
+        ],
+        "supporting": [
+          "onion",
+          "dry red wine",
+          "rosemary",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    },
+    {
+      "id": "spinaci_aglio",
+      "name": "Spinaci all'Aglio",
+      "teaches": "Spinach wilts to roughly a tenth of its raw volume — a bag that looks implausibly large goes into the pan and is ready in two minutes. The key is high heat so the moisture evaporates rather than pools; low heat stews the spinach and makes it slimy.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "spinach"
+        ],
+        "supporting": [
+          "lemon",
+          "chilli flakes"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "stracciatella",
+      "name": "Stracciatella",
+      "teaches": "Stracciatella teaches egg emulsification in reverse: the egg and cheese mixture is beaten together off the heat, then drizzled into simmering stock while stirring. The agitation breaks the egg into fine rags (stracci) rather than a solid omelette. Stop stirring and it sets in one piece.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 10,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "eggs",
+          "chicken stock",
+          "parmesan"
+        ],
+        "supporting": [
+          "lemon",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "sugo_al_pomodoro",
+      "name": "Sugo al Pomodoro",
+      "teaches": "The mother tomato sauce teaches how acidity, sweetness and fat balance each other — a pinch of sugar and a knob of butter at the end are adjustments, not cheating.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "tinned tomatoes",
+          "butter"
+        ],
+        "supporting": [
+          "carrot",
+          "celery",
+          "basil"
+        ],
+        "pantry": [
+          "olive oil",
+          "onion",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "tagliata",
+      "name": "Tagliata di Manzo",
+      "teaches": "Tagliata teaches resting: a steak cut immediately loses most of its juices to the plate because the muscle fibres are still contracted from the heat. Rested for half its cooking time, the fibres relax and reabsorb the juices. The internal temperature also continues rising during the rest — pull the steak from the heat a few degrees below target. The slice against the grain shortens the fibres in each mouthful, making even a well-done steak tender.\n",
+      "prep_minutes": 10,
+      "cook_minutes": 12,
+      "complexity": 3,
+      "ingredients": {
+        "core": [
+          "sirloin steak",
+          "rocket",
+          "parmesan",
+          "lemon"
+        ],
+        "supporting": [
+          "cherry tomatoes",
+          "rosemary"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "uova_in_purgatorio",
+      "name": "Uova in Purgatorio",
+      "teaches": "Eggs poached in tomato sauce teach the relationship between albumen set and residual heat: the sauce continues cooking the egg after you remove it from the heat. Remove it when the white is barely set and the yolk still trembles — it will finish on the way to the table.\n",
+      "prep_minutes": 5,
+      "cook_minutes": 18,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "eggs",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "dried chilli flakes",
+          "flat leaf parsley",
+          "parmesan",
+          "onion"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper"
+        ]
+      }
+    },
+    {
+      "id": "zuppa_di_lenticchie",
+      "name": "Zuppa di Lenticchie",
+      "teaches": "Lentil soup teaches patience with legumes: they only absorb seasoning once the outer skin has fully softened. Salting too early keeps them firm indefinitely. Hold back the salt until the last fifteen minutes, taste, then correct.\n",
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "complexity": 1,
+      "ingredients": {
+        "core": [
+          "dried green lentils",
+          "celery",
+          "carrot",
+          "tinned tomatoes"
+        ],
+        "supporting": [
+          "onion",
+          "rosemary",
+          "flat leaf parsley"
+        ],
+        "pantry": [
+          "olive oil",
+          "garlic",
+          "table salt",
+          "black pepper",
+          "dried bay leaves"
+        ]
+      }
+    }
+  ]
+}

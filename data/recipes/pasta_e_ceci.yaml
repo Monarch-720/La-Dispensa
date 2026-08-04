@@ -1,0 +1,26 @@
+name: Pasta e Ceci
+prep_minutes: 15
+cook_minutes: 40
+complexity: 2
+teaches: >
+  Pasta e ceci teaches pasta cooked in the stew itself rather than boiled
+  separately: the pasta releases starch that thickens the soup while it absorbs
+  the cooking liquid, so texture and seasoning converge as it finishes. The
+  timing window between al dente and soggy is narrow.
+ingredients:
+  core:
+    - tinned chickpeas
+    - ditalini pasta
+    - tinned tomatoes
+    - celery
+    - carrot
+  supporting:
+    - rosemary
+    - dried chilli flakes
+    - onion
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper
+    - dried bay leaves

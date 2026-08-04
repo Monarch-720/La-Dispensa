@@ -1,0 +1,25 @@
+name: Pasta agli Spinaci e Ricotta
+prep_minutes: 15
+cook_minutes: 20
+complexity: 2
+teaches: >
+  This dish teaches how to build a pan sauce from dairy without splitting it.
+  The ricotta goes in off the heat after the pasta is transferred to the pan —
+  direct high heat causes the whey to separate from the curds and the sauce
+  breaks into grainy lumps. A ladleful of starchy pasta water loosens the
+  mixture into a cohesive coating while the residual heat warms it through.
+ingredients:
+  core:
+    - spaghetti
+    - spinach
+    - ricotta
+    - parmesan
+  supporting:
+    - lemon
+    - onion
+    - nutmeg
+  pantry:
+    - olive oil
+    - garlic
+    - table salt
+    - black pepper

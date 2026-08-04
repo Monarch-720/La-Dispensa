@@ -1,0 +1,20 @@
+name: Stracciatella
+prep_minutes: 5
+cook_minutes: 10
+complexity: 1
+teaches: >
+  Stracciatella teaches egg emulsification in reverse: the egg and cheese mixture
+  is beaten together off the heat, then drizzled into simmering stock while
+  stirring. The agitation breaks the egg into fine rags (stracci) rather than
+  a solid omelette. Stop stirring and it sets in one piece.
+ingredients:
+  core:
+    - eggs
+    - chicken stock
+    - parmesan
+  supporting:
+    - lemon
+    - flat leaf parsley
+  pantry:
+    - table salt
+    - black pepper
