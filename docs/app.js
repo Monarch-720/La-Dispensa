@@ -2,6 +2,14 @@
 'use strict';
 
 // ---------------------------------------------------------------------------
+// Firebase config — paste your config object from the Firebase console here
+// ---------------------------------------------------------------------------
+// After pasting, commit and push. The database key is the household code —
+// only people who know the code can read or write it.
+// Keep test-mode rules or set rules to: { "rules": { ".read": true, ".write": true } }
+const FIREBASE_CONFIG = null; // <-- replace null with your config object
+
+// ---------------------------------------------------------------------------
 // Normalisation — must stay in sync with build.py normalise() / _singularise()
 // ---------------------------------------------------------------------------
 
@@ -45,9 +53,10 @@ function looseEqual(a, b) {
 // State
 // ---------------------------------------------------------------------------
 
-const LS_CUPBOARD = 'dispensa_cupboard';
-const LS_PANTRY   = 'dispensa_pantry_off';
-const LS_FILTERS  = 'dispensa_filters';
+const LS_CUPBOARD  = 'dispensa_cupboard';
+const LS_PANTRY    = 'dispensa_pantry_off';
+const LS_FILTERS   = 'dispensa_filters';
+const LS_HOUSEHOLD = 'dispensa_household';
 
 let DATA          = null;
 let cupboard      = [];
@@ -55,6 +64,11 @@ let pantryOff     = new Set();
 let maxComplexity = 3;
 let maxTotalMins  = 0;
 let sortBy        = 'match';  // 'match' | 'complexity' | 'time'
+
+// Household sync
+let householdCode = null;
+let fbRef         = null;
+let syncActive    = false;
 
 const TIME_BUCKETS = [
   { label: 'No limit', value: 0 },
@@ -83,6 +97,7 @@ function loadState() {
       maxTotalMins  = fv.maxTotalMins  ?? 0;
       sortBy        = fv.sortBy        ?? 'match';
     }
+    householdCode = localStorage.getItem(LS_HOUSEHOLD) || null;
   } catch (_) { /* fresh start */ }
 }
 
@@ -90,6 +105,64 @@ function saveState() {
   localStorage.setItem(LS_CUPBOARD, JSON.stringify(cupboard));
   localStorage.setItem(LS_PANTRY, JSON.stringify([...pantryOff]));
   localStorage.setItem(LS_FILTERS, JSON.stringify({ maxComplexity, maxTotalMins, sortBy }));
+  if (syncActive && fbRef) fbRef.set(cupboard);
+}
+
+// ---------------------------------------------------------------------------
+// Household sync
+// ---------------------------------------------------------------------------
+
+function connectHousehold(code) {
+  if (!FIREBASE_CONFIG) {
+    alert('Firebase config not set — paste your config into app.js first, then redeploy.');
+    return;
+  }
+  // Sanitise: lowercase, letters/digits/hyphens only
+  code = code.trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (!code) return;
+
+  if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+
+  if (fbRef) fbRef.off('value');
+
+  fbRef = firebase.database().ref('households/' + code + '/cupboard');
+  fbRef.on('value', (snap) => {
+    const remote = Array.isArray(snap.val()) ? snap.val() : [];
+    // Skip if data matches what we already have — avoids feedback loop on our own writes
+    if (JSON.stringify([...cupboard].sort()) === JSON.stringify([...remote].sort())) return;
+    cupboard = remote;
+    localStorage.setItem(LS_CUPBOARD, JSON.stringify(cupboard));
+    renderChips();
+    render();
+  });
+
+  syncActive = true;
+  householdCode = code;
+  localStorage.setItem(LS_HOUSEHOLD, code);
+  updateSyncUI();
+}
+
+function disconnectHousehold() {
+  if (fbRef) { fbRef.off('value'); fbRef = null; }
+  syncActive = false;
+  householdCode = null;
+  localStorage.removeItem(LS_HOUSEHOLD);
+  updateSyncUI();
+}
+
+function updateSyncUI() {
+  const disconnected = document.getElementById('sync-disconnected');
+  const connected    = document.getElementById('sync-connected');
+  const codeLabel    = document.getElementById('sync-code-label');
+  if (!disconnected || !connected) return;
+  if (syncActive && householdCode) {
+    disconnected.style.display = 'none';
+    connected.style.display    = 'flex';
+    if (codeLabel) codeLabel.textContent = householdCode;
+  } else {
+    disconnected.style.display = 'flex';
+    connected.style.display    = 'none';
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -804,6 +877,29 @@ async function init() {
       railToggle.textContent = open ? 'Close' : 'Filters';
     });
   }
+
+  // Household sync UI
+  const householdInput = document.getElementById('household-input');
+  const syncBtn        = document.getElementById('sync-btn');
+  const unsyncBtn      = document.getElementById('unsync-btn');
+
+  if (syncBtn && householdInput) {
+    syncBtn.addEventListener('click', () => {
+      connectHousehold(householdInput.value);
+      householdInput.value = '';
+    });
+    householdInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        connectHousehold(householdInput.value);
+        householdInput.value = '';
+      }
+    });
+  }
+  if (unsyncBtn) unsyncBtn.addEventListener('click', disconnectHousehold);
+
+  // Auto-reconnect if previously paired
+  if (householdCode && FIREBASE_CONFIG) connectHousehold(householdCode);
+  updateSyncUI();
 
   try {
     const res = await fetch('./recipes.json');

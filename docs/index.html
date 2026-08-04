@@ -21,6 +21,19 @@
     </header>
 
     <aside class="left-rail">
+      <section id="sync-section">
+        <div class="section-title">Household sync</div>
+        <div id="sync-disconnected" class="sync-row">
+          <input id="household-input" type="text" placeholder="e.g. our-kitchen" autocomplete="off" spellcheck="false">
+          <button id="sync-btn" type="button">Sync</button>
+        </div>
+        <div id="sync-connected" class="sync-status">
+          <span class="sync-dot"></span>
+          <span id="sync-code-label"></span>
+          <button id="unsync-btn" type="button" class="unsync-btn">Leave</button>
+        </div>
+      </section>
+
       <section>
         <div class="section-title">Your cupboard</div>
         <div class="cupboard-input-row">
@@ -74,6 +87,8 @@
     </main>
   </div>
 
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
