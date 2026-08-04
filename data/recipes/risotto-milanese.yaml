@@ -1,0 +1,16 @@
+name: Risotto alla Milanese
+family: Risotto
+region: Lombardy
+minutes: 35
+core:
+  - carnaroli rice
+  - chicken stock
+  - saffron
+  - parmesan
+  - onion
+supporting:
+  - white wine
+  - bone marrow
+teaches: >
+  Mantecatura. Off the heat, beat in cold butter and cheese until the rice
+  ripples when you shake the pan. Do it over heat and it splits.

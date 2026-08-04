@@ -1,0 +1,15 @@
+name: Pasta e Ceci
+family: Soup
+region: Lazio
+minutes: 40
+core:
+  - chickpeas
+  - small pasta
+  - rosemary
+supporting:
+  - passata
+  - parmesan rind
+  - anchovy
+teaches: >
+  Starch as thickener. Blend half the chickpeas, leave half whole. No cream,
+  no flour — the body comes from the pulses themselves.

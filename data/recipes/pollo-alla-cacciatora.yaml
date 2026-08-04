@@ -1,0 +1,17 @@
+name: Pollo alla Cacciatora
+family: Braise
+region: Tuscany
+minutes: 60
+core:
+  - chicken thighs
+  - onion
+  - passata
+supporting:
+  - white wine
+  - rosemary
+  - black olives
+  - celery
+  - carrot
+teaches: >
+  Everything a braise tastes of is made in the first ten minutes. Brown the
+  chicken hard and in batches; crowding the pan steams it and the dish is lost.

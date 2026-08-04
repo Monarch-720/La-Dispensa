@@ -1,0 +1,14 @@
+name: Frittata di Cipolle
+family: Eggs
+region: Nationwide
+minutes: 25
+core:
+  - eggs
+  - onion
+  - parmesan
+supporting:
+  - potato
+  - flat-leaf parsley
+teaches: >
+  Low and slow. A frittata set gently is custard; rushed on high heat it is
+  rubber. The best use for whatever is dying in the salad drawer.

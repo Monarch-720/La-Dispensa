@@ -1,0 +1,52 @@
+# Shared kitchen vocabulary.
+#
+# pantry:  assumed present unless the cook switches one off in the app.
+#          Never list these as `core` in a recipe — that's what pantry means.
+#
+# substitutions: each group is a set of things that stand in for one another.
+#          Matching is symmetric within a group. An ingredient may appear in
+#          exactly ONE group; build.py enforces that, because overlapping
+#          groups make substitution non-transitive and the ranking incoherent.
+
+pantry:
+  - olive oil
+  - vegetable oil
+  - chopped tomatoes
+  - tomato puree
+  - salt
+  - black pepper
+  - garlic
+  - chilli flakes
+  - bay leaf
+  - butter
+  - plain flour
+  - dried oregano
+  - red wine vinegar
+
+substitutions:
+  - name: hard sheep/cow cheese
+    items: [parmesan, pecorino, grana padano]
+
+  - name: risotto rice
+    items: [carnaroli rice, arborio rice, vialone nano]
+
+  - name: cured pork
+    items: [guanciale, pancetta, streaky bacon, lardons]
+
+  - name: tinned tomato
+    items: [passata, plum tomatoes, chopped tomatoes]
+
+  - name: light stock
+    items: [chicken stock, vegetable stock]
+
+  - name: white beans
+    items: [cannellini beans, borlotti beans, haricot beans]
+
+  - name: dry white
+    items: [white wine, dry vermouth]
+
+  - name: alliums for soffritto
+    items: [onion, shallot]
+
+  - name: soft herb
+    items: [flat-leaf parsley, basil]

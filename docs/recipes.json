@@ -1,0 +1,202 @@
+{
+  "pantry": [
+    "olive oil",
+    "vegetable oil",
+    "chopped tomatoes",
+    "tomato puree",
+    "salt",
+    "black pepper",
+    "garlic",
+    "chilli flakes",
+    "bay leaf",
+    "butter",
+    "plain flour",
+    "dried oregano",
+    "red wine vinegar"
+  ],
+  "substitutions": [
+    [
+      "parmesan",
+      "pecorino",
+      "grana padano"
+    ],
+    [
+      "carnaroli rice",
+      "arborio rice",
+      "vialone nano"
+    ],
+    [
+      "guanciale",
+      "pancetta",
+      "streaky bacon",
+      "lardons"
+    ],
+    [
+      "passata",
+      "plum tomatoes",
+      "chopped tomatoes"
+    ],
+    [
+      "chicken stock",
+      "vegetable stock"
+    ],
+    [
+      "cannellini beans",
+      "borlotti beans",
+      "haricot beans"
+    ],
+    [
+      "white wine",
+      "dry vermouth"
+    ],
+    [
+      "onion",
+      "shallot"
+    ],
+    [
+      "flat-leaf parsley",
+      "basil"
+    ]
+  ],
+  "recipes": [
+    {
+      "id": "fagioli-alluccelletto",
+      "name": "Fagioli all'Uccelletto",
+      "family": "Contorno",
+      "region": "Tuscany",
+      "minutes": 30,
+      "core": [
+        "cannellini beans",
+        "sage",
+        "passata"
+      ],
+      "supporting": [],
+      "teaches": "How little a side needs when the beans and the oil are good. If it tastes thin, the answer is salt and better oil, not more ingredients."
+    },
+    {
+      "id": "frittata-di-cipolle",
+      "name": "Frittata di Cipolle",
+      "family": "Eggs",
+      "region": "Nationwide",
+      "minutes": 25,
+      "core": [
+        "eggs",
+        "onion",
+        "parmesan"
+      ],
+      "supporting": [
+        "potato",
+        "flat-leaf parsley"
+      ],
+      "teaches": "Low and slow. A frittata set gently is custard; rushed on high heat it is rubber. The best use for whatever is dying in the salad drawer."
+    },
+    {
+      "id": "pasta-e-ceci",
+      "name": "Pasta e Ceci",
+      "family": "Soup",
+      "region": "Lazio",
+      "minutes": 40,
+      "core": [
+        "chickpeas",
+        "small pasta",
+        "rosemary"
+      ],
+      "supporting": [
+        "passata",
+        "parmesan rind",
+        "anchovy"
+      ],
+      "teaches": "Starch as thickener. Blend half the chickpeas, leave half whole. No cream, no flour — the body comes from the pulses themselves."
+    },
+    {
+      "id": "pollo-alla-cacciatora",
+      "name": "Pollo alla Cacciatora",
+      "family": "Braise",
+      "region": "Tuscany",
+      "minutes": 60,
+      "core": [
+        "chicken thighs",
+        "onion",
+        "passata"
+      ],
+      "supporting": [
+        "white wine",
+        "rosemary",
+        "black olives",
+        "celery",
+        "carrot"
+      ],
+      "teaches": "Everything a braise tastes of is made in the first ten minutes. Brown the chicken hard and in batches; crowding the pan steams it and the dish is lost."
+    },
+    {
+      "id": "ribollita",
+      "name": "Ribollita",
+      "family": "Soup",
+      "region": "Tuscany",
+      "minutes": 75,
+      "core": [
+        "cavolo nero",
+        "cannellini beans",
+        "stale bread",
+        "onion",
+        "carrot",
+        "celery"
+      ],
+      "supporting": [
+        "passata",
+        "parmesan rind"
+      ],
+      "teaches": "Soffritto discipline. Twenty minutes of onion, carrot and celery cooked down properly is not a step toward the dish — it is the dish."
+    },
+    {
+      "id": "risotto-milanese",
+      "name": "Risotto alla Milanese",
+      "family": "Risotto",
+      "region": "Lombardy",
+      "minutes": 35,
+      "core": [
+        "carnaroli rice",
+        "chicken stock",
+        "saffron",
+        "parmesan",
+        "onion"
+      ],
+      "supporting": [
+        "white wine",
+        "bone marrow"
+      ],
+      "teaches": "Mantecatura. Off the heat, beat in cold butter and cheese until the rice ripples when you shake the pan. Do it over heat and it splits."
+    },
+    {
+      "id": "salsa-di-pomodoro",
+      "name": "Salsa di Pomodoro",
+      "family": "Sauce base",
+      "region": "Nationwide",
+      "minutes": 45,
+      "core": [
+        "plum tomatoes",
+        "onion"
+      ],
+      "supporting": [
+        "basil"
+      ],
+      "teaches": "Restraint. Tomatoes, an onion halved, butter, salt. No browning, no garlic, no herbs. Forty-five minutes. Judge every other sauce you make against it."
+    },
+    {
+      "id": "saltimbocca-alla-romana",
+      "name": "Saltimbocca alla Romana",
+      "family": "Quick sauté",
+      "region": "Lazio",
+      "minutes": 20,
+      "core": [
+        "veal escalopes",
+        "prosciutto",
+        "sage"
+      ],
+      "supporting": [
+        "white wine"
+      ],
+      "teaches": "Pan sauce from fond. Meat out, wine in, scrape, reduce, butter off the heat. Three minutes, and it is the same move behind half of Italian secondi."
+    }
+  ]
+}

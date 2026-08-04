@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Dispensa — cook what's already here</title>
+<meta name="description" content="Rank Italian dishes by what's actually in your kitchen.">
+<meta name="theme-color" content="#E3E5DB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Public+Sans:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+
+  <header class="head">
+    <p class="eyebrow">La Dispensa &middot; Cucina Italiana</p>
+    <h1 class="title">Cook what's<br>already here</h1>
+    <p class="sub">Tell it what's in the kitchen once. It ranks dishes on whether the
+    load-bearing ingredients are present &mdash; not on keyword overlap.</p>
+  </header>
+
+  <div class="grid">
+    <aside class="rail">
+
+      <section>
+        <div class="label"><span>Cupboard</span><span class="count" id="cupboard-count">0 saved</span></div>
+        <div class="field">
+          <input id="entry" class="input" placeholder="e.g. cavolo nero" aria-label="Add an ingredient" autocomplete="off">
+          <button id="add" class="btn">Add</button>
+        </div>
+        <p class="empty" id="cupboard-empty">Empty. Add what you've actually got and the matches appear alongside.</p>
+        <div class="chips" id="chips"></div>
+        <div class="sugg" id="sugg"></div>
+        <button id="clear" class="btn btn-ghost btn-wide" hidden>Clear cupboard</button>
+      </section>
+
+      <section>
+        <div class="label"><span>Pantry</span><span class="count">assumed</span></div>
+        <p class="hint">Switch off anything you've run out of.</p>
+        <div class="pantry" id="pantry"></div>
+      </section>
+
+      <section>
+        <div class="label"><span>Repertoire</span><span class="count" id="recipe-count">&mdash;</span></div>
+        <p class="hint">Recipes live in <code>data/recipes/</code> as YAML.
+        Add a file, run <code>python build.py</code>, push.</p>
+      </section>
+
+    </aside>
+
+    <main>
+      <div class="label"><span>Tonight</span><span class="count" id="rank-count">waiting</span></div>
+      <div class="results" id="results"></div>
+      <p class="empty" id="results-empty">Nothing to match yet. Core ingredients decide whether a dish
+      is cookable; supporting ingredients only break ties.</p>
+      <button id="toggle-all" class="btn btn-ghost" hidden>Show everything, including a shop</button>
+      <p class="foot">Filled square: you have it. Brass: a substitution covers it. Hatched: missing.
+      Square size follows tier, because a core ingredient outweighs a pantry one.</p>
+    </main>
+  </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

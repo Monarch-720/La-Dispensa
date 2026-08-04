@@ -1,0 +1,17 @@
+name: Ribollita
+family: Soup
+region: Tuscany
+minutes: 75
+core:
+  - cavolo nero
+  - cannellini beans
+  - stale bread
+  - onion
+  - carrot
+  - celery
+supporting:
+  - passata
+  - parmesan rind
+teaches: >
+  Soffritto discipline. Twenty minutes of onion, carrot and celery cooked down
+  properly is not a step toward the dish — it is the dish.
