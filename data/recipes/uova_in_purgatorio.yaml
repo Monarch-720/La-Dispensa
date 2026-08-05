@@ -1,4 +1,5 @@
 name: Uova in Purgatorio
+servings: 4
 prep_minutes: 5
 cook_minutes: 18
 complexity: 1
@@ -9,21 +10,22 @@ teaches: >
   — it will finish on the way to the table.
 ingredients:
   core:
-    - eggs
-    - tinned tomatoes
+    - eggs: 4, at room temperature
+    - tinned tomatoes: 2 x 400g tins
   supporting:
-    - dried chilli flakes
-    - flat leaf parsley
-    - parmesan
-    - onion
+    - dried chilli flakes: 1/4 tsp
+    - flat leaf parsley: small handful, chopped
+    - parmesan: 30g, grated
+    - onion: 1/2, finely diced
+    - basil: a few leaves
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 2 tbsp
+    - garlic: 2 cloves, minced
+    - table salt: to taste
+    - black pepper: to taste
 method:
-  - Warm olive oil in a wide frying pan over medium heat. Add onion if using and cook 5 minutes. Add garlic and cook 1 minute.
-  - Add tinned tomatoes, chilli flakes and a pinch of salt. Crush the tomatoes. Simmer 10-12 minutes until the sauce thickens slightly.
-  - Make 3-4 wells in the sauce with the back of a spoon. Crack an egg into each well carefully.
-  - Cover the pan and cook over medium-low heat for 4-5 minutes until the whites are just set but the yolks still run.
-  - Scatter parsley or basil and parmesan over. Serve directly from the pan with bread to soak up the sauce.
+  - Warm a generous amount of olive oil in a wide frying pan over medium heat. Add the onion, if using, and cook for 5 minutes until softened and translucent. Add the garlic and cook for a further minute until fragrant but not coloured.
+  - Add the tinned tomatoes, chilli flakes, basil and a pinch of salt, breaking up the tomatoes with the back of a spoon (or pass them through a food mill first for a smoother sauce). Simmer gently for 10-15 minutes, stirring occasionally, until the sauce has cooked down and thickened and no longer tastes raw.
+  - Use the back of a spoon to make 3-4 wells in the sauce. Crack an egg into each well carefully, keeping the yolks intact.
+  - Cover the pan and cook over medium-low heat for 4-5 minutes, until the whites are just set and glazed over but the yolks still wobble when the pan is shaken gently — they will firm up further from residual heat once served.
+  - Scatter over the parsley and parmesan. Serve directly from the pan with plenty of bread to mop up the sauce.

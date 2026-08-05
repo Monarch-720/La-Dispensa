@@ -562,6 +562,29 @@ body {
 }
 .rail-toggle-btn:hover { background: rgba(255,255,255,0.08); }
 
+/* Shopping list toggle is always visible, unlike the mobile-only filter rail toggle */
+.shopping-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.shopping-badge {
+  background: var(--brass);
+  color: var(--green);
+  border-radius: 999px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
 /* ── Modal ── */
 
 .modal-overlay {
@@ -635,7 +658,8 @@ body {
   flex-wrap: wrap;
 }
 
-.modal-time {
+.modal-time,
+.modal-servings {
   font-family: var(--mono);
   font-size: 0.72rem;
   color: rgba(240,236,227,0.75);
@@ -674,6 +698,14 @@ body {
   font-size: 0.85rem;
   color: var(--ink);
   line-height: 1.4;
+}
+
+.modal-ing-name { flex: 1; }
+
+.modal-ing-amount {
+  color: var(--ink-mid);
+  font-size: 0.78rem;
+  white-space: nowrap;
 }
 
 .modal-ing-supp {
@@ -738,6 +770,9 @@ body {
   background: var(--limestone-2);
   border-top: 2px solid var(--limestone-3);
   flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .cook-btn {
@@ -758,6 +793,109 @@ body {
 }
 .cook-btn:hover { background: var(--green-mid); }
 
+.shopping-add-btn {
+  width: 100%;
+  background: transparent;
+  color: var(--green);
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-family: var(--condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.1s, color 0.1s;
+}
+.shopping-add-btn:hover { background: var(--green); color: var(--limestone); }
+.shopping-add-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+  background: transparent;
+  color: var(--green-mid);
+}
+
+/* ── Shopping list panel ── */
+
+.shopping-box { max-width: 480px; }
+
+.shopping-empty {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--ink-mid);
+  line-height: 1.5;
+}
+
+.shopping-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.shopping-clear-btn {
+  background: none;
+  border: 1px solid var(--limestone-3);
+  border-radius: var(--radius);
+  padding: 6px 12px;
+  font-family: var(--condensed);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-mid);
+  cursor: pointer;
+}
+.shopping-clear-btn:hover { border-color: var(--green-mid); color: var(--green-mid); }
+
+.shopping-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.shopping-group-label {
+  font-family: var(--condensed);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green-mid);
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+.shopping-group-label:first-child { margin-top: 0; }
+
+.shopping-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 4px;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--ink);
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.shopping-row:hover { background: rgba(29,74,50,0.06); }
+
+.shopping-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.shopping-row-text { flex: 1; }
+
+.shopping-row-checked .shopping-row-text {
+  text-decoration: line-through;
+  color: var(--ink-mid);
+  opacity: 0.65;
+}
+
 /* ── Responsive ── */
 
 @media (max-width: 720px) {
@@ -771,6 +909,9 @@ body {
   .app-header .tagline { display: none; }
 
   .rail-toggle-btn { display: block; }
+  /* Both header buttons visible on mobile — group them at the right edge
+     instead of letting two auto-margins split the free space between them. */
+  .shopping-toggle-btn + .rail-toggle-btn { margin-left: 0; }
 
   .left-rail {
     border-right: none;

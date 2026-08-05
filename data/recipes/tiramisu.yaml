@@ -1,31 +1,33 @@
 name: Tiramisù
+servings: 6
 prep_minutes: 30
 cook_minutes: 0
-complexity: 3
+complexity: 2
 teaches: >
-  Tiramisù teaches two things simultaneously — the zabaglione base and the
-  whipped mascarpone. The egg yolks must be beaten with sugar until they
-  triple in volume and the mixture holds a ribbon: this incorporates air that
-  lightens the otherwise dense mascarpone. The savoiardi must be dipped
-  briefly — one second per side — not soaked. Oversaturated biscuits collapse
-  the structure entirely. The dish must rest overnight in the fridge; the
-  flavours merge and the texture firms from a soft cream to something that
-  can be cut cleanly.
+  Tiramisù teaches two things simultaneously — an airy raw egg-and-sugar base,
+  and a stabilised whipped mascarpone. The traditional method never puts the
+  eggs over heat at all: the yolks are whisked with sugar until they triple in
+  volume and hold a ribbon, trapping air that would otherwise be lost once the
+  dense mascarpone goes in, and the whites are whipped separately and folded
+  through for the same reason. The savoiardi must be dipped briefly — one
+  second per side — not soaked. Oversaturated biscuits collapse the structure
+  entirely. The dish must rest overnight in the fridge; the flavours merge and
+  the texture firms from a soft cream to something that can be cut cleanly.
 ingredients:
   core:
-    - mascarpone
-    - eggs
-    - savoiardi
-    - espresso
-    - caster sugar
+    - mascarpone: 500g
+    - eggs: 4, separated, the freshest you can buy
+    - savoiardi: 24, about 200g
+    - espresso: 300ml, cooled
+    - caster sugar: 100g
   supporting:
-    - marsala wine
-    - cocoa powder
-  pantry:
-    - water
+    - marsala wine: 2 tbsp
+    - cocoa powder: 2 tbsp, for dusting
 method:
-  - Brew strong espresso and allow to cool. Add marsala if using. Pour into a shallow dish for dipping.
-  - Separate eggs. Beat yolks with sugar in a bowl set over a pan of barely simmering water, whisking continuously for 8-10 minutes until pale, thick and the mixture holds a ribbon when the whisk is lifted.
-  - Remove from heat. Beat in mascarpone until smooth — the mixture should be thick and moussey.
-  - In a clean bowl, whisk egg whites to stiff peaks. Fold gently into the mascarpone mixture in two additions, keeping as much air as possible.
-  - Dip each savoiardo briefly — one second per side — in the coffee. Layer in a dish, cover with cream, repeat. Dust cocoa powder over the top. Refrigerate overnight before serving.
+  - Brew the espresso and allow it to cool completely — hot coffee would soften the savoiardi too fast and melt the cream. Stir in the marsala if using, then pour into a shallow dish for dipping.
+  - Separate the eggs, whites into one large, clean, grease-free bowl and yolks into another. The traditional recipe uses both raw, with no cooking step, so use the freshest eggs available — in the UK, eggs stamped with the British Lion mark come from vaccinated hens and are considered safe for dishes like this; anyone pregnant, elderly, very young or immunocompromised should use pasteurised egg instead.
+  - Whisk the yolks with the sugar for several minutes, with no heat at all, until the mixture roughly triples in volume, turns pale and thick, and holds a ribbon on the surface for a few seconds when the whisk is lifted.
+  - Beat the mascarpone into the yolk mixture in two or three additions until fully smooth and thick — it should hold its shape on the whisk like a heavy mousse.
+  - Whisk the egg whites to stiff peaks. Fold them into the mascarpone mixture in two additions, cutting through gently with a spatula to keep as much air in as possible — this is what keeps the finished cream light rather than dense.
+  - Dip each savoiardo briefly into the coffee — about one second per side is enough, just to darken it through without soaking — and lay in a single layer in a serving dish. Spread over half the cream. Repeat with a second layer of dipped biscuits and the remaining cream.
+  - Dust the top generously with cocoa powder through a fine sieve. Cover and refrigerate for at least 8 hours, ideally overnight, until the layers have set firm enough to cut a clean slice.

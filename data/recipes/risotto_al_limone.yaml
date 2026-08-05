@@ -1,4 +1,5 @@
 name: Risotto al Limone
+servings: 4
 prep_minutes: 10
 cook_minutes: 30
 complexity: 2
@@ -10,22 +11,23 @@ teaches: >
   zest brightens the richness without masking it.
 ingredients:
   core:
-    - arborio rice
-    - lemon
-    - parmesan
-    - butter
-    - vegetable stock
+    - arborio rice: 320g
+    - lemon: 2, zested; juice of 1
+    - parmesan: 60g, finely grated
+    - butter: 60g, cold, cubed
+    - vegetable stock: 1.2 liters
   supporting:
-    - dry white wine
-    - onion
-    - flat leaf parsley
+    - dry white wine: 120ml
+    - onion: 1 small, finely diced
+    - flat leaf parsley: small handful, chopped
   pantry:
-    - olive oil
-    - table salt
-    - black pepper
+    - olive oil: 2 tbsp
+    - table salt: to taste
+    - black pepper: to taste
 method:
-  - Warm stock in a small saucepan; keep it simmering gently throughout. Finely dice onion.
-  - Soften onion in butter and oil in a heavy pan over medium heat, 8 minutes. Add rice and stir for 2 minutes until translucent at the edges.
-  - Add wine, stir until absorbed. Add stock a ladleful at a time, stirring steadily, for 18-20 minutes until rice is al dente and the mixture moves in a slow wave.
-  - Remove from heat entirely. Add cold butter pieces, parmesan and lemon zest. Beat vigorously for 90 seconds.
-  - Taste and adjust salt. Plate immediately, finish with lemon juice, parsley and black pepper.
+  - Warm the stock in a small saucepan and keep it simmering gently throughout — adding cold stock later would stall the rice's cooking. Finely dice the onion. Zest both lemons, then juice just one of them — ordinary lemons are noticeably sharper than the large, mild Amalfi lemons this dish is traditionally made with, so it's easier to start with less juice and add more at the end than to over-sour it.
+  - Soften the onion in the butter and olive oil in a heavy pan over medium heat for 8 minutes, until translucent but not coloured. Add the rice and stir constantly for 2 minutes until every grain is coated in fat and the edges look translucent.
+  - Add the wine and stir until fully absorbed, about 1-2 minutes, until the sharp smell of alcohol has cooked off.
+  - Add the warm stock a ladleful at a time, stirring steadily and letting each ladle nearly disappear before adding the next. This takes 18-20 minutes, until the rice is al dente and the mixture moves in a slow wave when the pan is tilted.
+  - Remove from the heat entirely. Add the cold butter pieces, parmesan and lemon zest. Beat vigorously for about 90 seconds until the risotto turns glossy, creamy and loose.
+  - Stir in the lemon juice a little at a time, tasting as you go — it should taste bright, not sour. Adjust the salt. Plate immediately on warm plates, finishing with the parsley and black pepper.

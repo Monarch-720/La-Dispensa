@@ -1,6 +1,7 @@
 name: Lasagne al Forno
+servings: 6
 prep_minutes: 40
-cook_minutes: 90
+cook_minutes: 150
 complexity: 2
 teaches: >
   Lasagne teaches the white sauce (besciamella) as a binding agent, not just a
@@ -11,28 +12,34 @@ teaches: >
   before cutting — the layers need time to firm up.
 ingredients:
   core:
-    - minced beef
-    - lasagne sheets
-    - tinned tomatoes
-    - milk
-    - butter
-    - plain flour
-    - parmesan
+    - minced beef: 500g
+    - lasagne sheets: 12 sheets (about 250g), fresh or dried
+    - passata: 400g
+    - milk: 800ml, warmed
+    - butter: 80g, plus extra for greasing
+    - plain flour: 80g
+    - parmesan: 150g, finely grated, for layering and topping
   supporting:
-    - onion
-    - celery
-    - carrot
-    - dry red wine
+    - pancetta: 150g, diced
+    - onion: 1 medium, finely diced
+    - celery: 1 stick, finely diced
+    - carrot: 1 medium, finely diced
+    - dry red wine: 150ml
+    - tomato puree: 1 tbsp
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried bay leaves
-    - dried oregano
+    - olive oil: 2 tbsp
+    - garlic: 2 cloves, minced
+    - table salt: 1 tsp, plus to taste
+    - black pepper: to taste
+    - dried bay leaves: 2 leaves
+    - dried oregano: 1 tsp
 method:
-  - Brown mince in batches in olive oil. Set aside. Soften onion, celery and carrot in the same pan. Add garlic, return mince, deglaze with wine. Add tomatoes, bay and oregano. Simmer 45 minutes until thick.
-  - Melt butter in a saucepan, add flour and cook 2 minutes stirring constantly. Gradually whisk in warm milk. Cook, stirring, until thick and smooth, 8-10 minutes. Season.
-  - Preheat oven to 180°C. Layer in a deep dish — ragù first, then lasagne sheets, besciamella and parmesan. Repeat layers, finishing with besciamella and a generous layer of parmesan.
-  - Cover with foil and bake 30 minutes. Uncover and bake 20 more minutes until golden and bubbling.
-  - Rest 10-15 minutes before cutting. The layers must firm up or they will slide.
+  - Heat the olive oil in a large, heavy pot over medium-high heat and render the pancetta for 3-4 minutes until it releases its fat. Add the mince in two or three batches, about 4 minutes per batch, until deeply coloured all over — crowding the pot steams the meat instead of browning it. Set the meat aside.
+  - In the same pot, soften the onion, celery and carrot over medium heat for 8-10 minutes, stirring occasionally, until softened but not coloured. Add the garlic and cook for 1 minute until fragrant.
+  - Return the meat to the pot and deglaze with the red wine, scraping up any browned bits from the base. Let it bubble for 2-3 minutes until the wine has mostly reduced and the raw alcohol smell is gone.
+  - Stir in the passata and tomato puree, bay leaves and oregano. Season with salt, part-cover and simmer very gently for at least 1.5-2 hours, stirring occasionally and topping up with a splash of water if it looks dry, until the ragù is thick, dark and holds its shape on a spoon — this slow reduction is what gives a proper bolognese its depth, not the tomato itself.
+  - Towards the end of the ragù's simmer, melt the butter in a saucepan over medium heat. Whisk in the flour all at once and cook for a full 1-2 minutes, stirring constantly, until the raw flour smell disappears and the roux turns pale gold — this step cannot be rushed or the finished sauce will taste floury.
+  - Gradually whisk in the warm milk, a splash at a time at first to avoid lumps, then in a steady stream. Cook, whisking, for 8-10 minutes until thick enough to coat the back of a spoon and hold a trail when you drag a finger through it. Season with salt, pepper and a scrape of nutmeg if you have it.
+  - Preheat the oven to 180°C and butter a deep baking dish. Spread a thin layer of ragù on the base, then a layer of lasagne sheets, then a layer of besciamella and a scattering of parmesan. Repeat the layering until the ingredients are used up, finishing with a generous layer of besciamella and the remaining parmesan on top.
+  - Bake for 35-40 minutes, until the top is golden and bubbling at the edges — cover loosely with foil for the first 20 minutes if using fresh sheets, to stop the top catching before the centre is hot through.
+  - Rest for 10-15 minutes before cutting — the layers need this time to firm up, or the slices will slide apart.

@@ -1,4 +1,5 @@
 name: Acquacotta
+servings: 4
 prep_minutes: 10
 cook_minutes: 35
 complexity: 1
@@ -9,22 +10,25 @@ teaches: >
   bread. The bread thickens the broth from below; the egg enriches it from above.
 ingredients:
   core:
-    - eggs
-    - tinned tomatoes
-    - celery
-    - stale crusty bread
+    - eggs: 4, one per person
+    - tinned tomatoes: 400g tin
+    - celery: 2 stalks, finely chopped
+    - stale crusty bread: 4 thick slices
   supporting:
-    - onion
-    - flat leaf parsley
-    - parmesan
+    - onion: 1 medium, finely chopped
+    - flat leaf parsley: small handful, chopped
+    - basil: small handful, leaves torn
+    - pecorino romano: 30g, grated
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 3 tbsp, plus extra to finish
+    - garlic: 2 cloves, sliced
+    - table salt: 1 tsp
+    - black pepper: to taste
 method:
-  - Soften onion in olive oil over medium heat for 10 minutes. Add garlic and celery, cook 5 more minutes.
-  - Add tomatoes, season generously with salt. Simmer 15 minutes. Add about 600ml water to make a broth. Bring to a steady simmer.
-  - Slice stale bread and place in the base of wide bowls.
-  - Crack one egg per person directly into the simmering broth. Cover with a lid for 3-4 minutes until the white is set but the yolk still runs.
-  - Transfer one egg per bowl onto the bread. Ladle broth over. Scatter parsley and parmesan, finish with olive oil and black pepper.
+  - Warm the olive oil in a large pot over medium heat. Add the onion and cook gently for 10 minutes, stirring occasionally, until soft and translucent but not coloured.
+  - Add the garlic and celery and cook for a further 5 minutes until the celery has softened slightly and the garlic turns fragrant.
+  - Add the tinned tomatoes, breaking them up with a spoon, and season generously with salt. Simmer for 15 minutes until the tomatoes collapse into a thick, jammy base.
+  - Pour in about 600ml water and add the basil to loosen the base into a broth. Bring back to a steady simmer.
+  - Meanwhile, place one or two slices of the stale bread in the base of each of four wide bowls.
+  - Crack one egg per person directly into the simmering broth, spacing them apart. Cover with a lid and cook for 3-4 minutes until the whites are fully set but the yolks still run when pressed.
+  - Lift one egg into each bowl on top of the bread, then ladle the hot broth over. Scatter with pecorino and parsley, finish with a drizzle of olive oil and a grind of black pepper, and serve immediately while the bread is still soaking it up.

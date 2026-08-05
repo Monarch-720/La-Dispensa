@@ -1,4 +1,5 @@
 name: Spinaci all'Aglio
+servings: 4
 prep_minutes: 5
 cook_minutes: 10
 complexity: 1
@@ -9,17 +10,18 @@ teaches: >
   stews the spinach and makes it slimy.
 ingredients:
   core:
-    - spinach
+    - spinach: 800g, fresh
   supporting:
-    - lemon
-    - chilli flakes
+    - lemon: 1/2, for juice
+    - chilli flakes: 1/4 tsp
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 2 tbsp
+    - garlic: 2 cloves, thinly sliced
+    - table salt: to taste
+    - black pepper: to taste
 method:
-  - Wash spinach if needed. Pat dry — any excess water will make the pan spit.
-  - Heat olive oil in a wide pan over high heat. Add garlic and sizzle for 30 seconds until fragrant.
-  - Add spinach in large handfuls. It will seem too much — keep adding as each batch wilts down, turning with tongs.
-  - Once all spinach is wilted, 2-3 minutes total, season with salt and a squeeze of lemon. Serve immediately.
+  - Wash the spinach if needed and pat it dry — any excess water clinging to the leaves will make the hot oil spit.
+  - Warm the olive oil in a wide pan over high heat. Add the sliced garlic and chilli flakes and let them sizzle for 20-30 seconds, just until the garlic turns golden at the edges — beyond that it turns bitter.
+  - Pile in the spinach a few handfuls at a time — it will look absurdly oversized for the pan at first. Turn constantly with tongs, folding the wilted leaves from the bottom up over the raw ones, and keep adding more as space appears.
+  - Keep the heat high throughout and do not cover the pan — a lid traps steam and stews the leaves into a slimy mass instead of letting the moisture flash off. The spinach is done in 2-3 minutes, the moment the last handful has collapsed and turned deep green.
+  - Season with salt, black pepper, and a squeeze of lemon juice. Serve straight away — spinach left standing in its own pan liquor turns limp and grey within minutes.

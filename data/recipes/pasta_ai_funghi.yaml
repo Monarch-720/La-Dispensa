@@ -1,4 +1,5 @@
 name: Pasta ai Funghi
+servings: 4
 prep_minutes: 10
 cook_minutes: 22
 complexity: 1
@@ -9,20 +10,21 @@ teaches: >
   and the mushrooms have started to colour.
 ingredients:
   core:
-    - spaghetti
-    - mushrooms
-    - parmesan
+    - spaghetti: 380g
+    - mushrooms: 500g, sliced
+    - parmesan: 50g, finely grated
   supporting:
-    - flat leaf parsley
-    - dry white wine
-    - lemon
+    - dried porcini: 10g, soaked
+    - flat leaf parsley: a small handful, chopped
+    - dry white wine: 100ml
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 3 tbsp
+    - garlic: 2 cloves, minced
+    - table salt: 1 tsp, plus to taste
+    - black pepper: to taste
 method:
-  - Bring well-salted water to the boil. Cook pasta until al dente.
-  - Slice mushrooms. Heat a wide pan over high heat — it must be very hot before anything goes in. Add olive oil and mushrooms in batches without crowding. Cook without stirring for 3-4 minutes until golden. Season each batch only after it colours.
-  - Return all mushrooms to the pan. Add garlic and cook 1 minute. Deglaze with white wine and reduce by half.
-  - Drain pasta, add to the pan with a splash of pasta water. Toss over medium heat until coated. Finish with lemon zest, parsley and parmesan.
+  - Soak the dried porcini in 150ml warm water for 15-20 minutes until pliable, then lift out and chop roughly, straining and reserving the soaking liquid — it carries most of the mushroom flavour.
+  - Bring a large pot of well-salted water to the boil and cook the pasta until al dente.
+  - Slice the fresh mushrooms evenly. Heat a wide pan over high heat until very hot, then add the olive oil and a batch of mushrooms — do not crowd the pan or they will steam instead of browning. Cook without stirring for 3-4 minutes until deeply golden on the underside, then toss and cook briefly more. Season each batch with salt only after it has coloured, then set aside and repeat with the remaining mushrooms.
+  - Return all the mushrooms to the pan with the chopped porcini and garlic, cooking for 1 minute until fragrant. Deglaze with the white wine and let it bubble until reduced by half, about 2 minutes, then stir in the reserved porcini liquid and simmer for 2-3 minutes until slightly thickened.
+  - Drain the pasta, reserving a little pasta water, and add it to the mushroom pan with a splash of the pasta water. Toss over medium heat for 1-2 minutes until well coated. Finish with the parsley and parmesan.

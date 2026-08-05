@@ -57,6 +57,7 @@ const LS_CUPBOARD  = 'dispensa_cupboard';
 const LS_PANTRY    = 'dispensa_pantry_off';
 const LS_FILTERS   = 'dispensa_filters';
 const LS_HOUSEHOLD = 'dispensa_household';
+const LS_SHOPPING  = 'dispensa_shopping';
 
 let DATA          = null;
 let cupboard      = [];
@@ -64,6 +65,9 @@ let pantryOff     = new Set();
 let maxComplexity = 3;
 let maxTotalMins  = 0;
 let sortBy        = 'match';  // 'match' | 'complexity' | 'time'
+
+// Shopping list — [{ id, name, amount, recipe, checked }]
+let shoppingList  = [];
 
 // Household sync
 let householdCode = null;
@@ -100,6 +104,8 @@ function loadState() {
       sortBy        = fv.sortBy        ?? 'match';
     }
     householdCode = localStorage.getItem(LS_HOUSEHOLD) || null;
+    const s = localStorage.getItem(LS_SHOPPING);
+    if (s) shoppingList = JSON.parse(s);
   } catch (_) { /* fresh start */ }
 }
 
@@ -107,6 +113,7 @@ function saveState() {
   localStorage.setItem(LS_CUPBOARD, JSON.stringify(cupboard));
   localStorage.setItem(LS_PANTRY, JSON.stringify([...pantryOff]));
   localStorage.setItem(LS_FILTERS, JSON.stringify({ maxComplexity, maxTotalMins, sortBy }));
+  localStorage.setItem(LS_SHOPPING, JSON.stringify(shoppingList));
   if (syncActive && fbRef) fbRef.set(cupboard);
 }
 
@@ -209,36 +216,37 @@ function scoreRecipe(recipe, cupboard, pantryOff, substitutions) {
   const supporting = ings.supporting || [];
 
   let coreHave = 0, coreSwap = 0, coreMissing = [];
-  let suppHave = 0, suppSwap = 0;
+  let suppHave = 0, suppSwap = 0, suppMissing = [];
   const swapNotes = [];
   const coreResults = [];
 
   for (const ing of core) {
-    const m = matchIngredient(ing, cupboard, activePantry, substitutions);
+    const m = matchIngredient(ing.name, cupboard, activePantry, substitutions);
     if (m) {
-      if (m.exact) { coreHave++; coreResults.push({ ing, state: 'have' }); }
-      else { coreSwap++; coreResults.push({ ing, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
+      if (m.exact) { coreHave++; coreResults.push({ ing: ing.name, amount: ing.amount, state: 'have' }); }
+      else { coreSwap++; coreResults.push({ ing: ing.name, amount: ing.amount, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
     } else {
-      coreMissing.push(ing);
-      coreResults.push({ ing, state: 'missing' });
+      coreMissing.push({ name: ing.name, amount: ing.amount });
+      coreResults.push({ ing: ing.name, amount: ing.amount, state: 'missing' });
     }
   }
 
   const suppResults = [];
   for (const ing of supporting) {
-    const m = matchIngredient(ing, cupboard, activePantry, substitutions);
+    const m = matchIngredient(ing.name, cupboard, activePantry, substitutions);
     if (m) {
-      if (m.exact) { suppHave++; suppResults.push({ ing, state: 'have' }); }
-      else { suppSwap++; suppResults.push({ ing, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
+      if (m.exact) { suppHave++; suppResults.push({ ing: ing.name, amount: ing.amount, state: 'have' }); }
+      else { suppSwap++; suppResults.push({ ing: ing.name, amount: ing.amount, state: 'swap', note: m.swap }); swapNotes.push(m.swap); }
     } else {
-      suppResults.push({ ing, state: 'missing' });
+      suppMissing.push({ name: ing.name, amount: ing.amount });
+      suppResults.push({ ing: ing.name, amount: ing.amount, state: 'missing' });
     }
   }
 
   const pantryResults = (ings.pantry || []).map(ing => {
-    const isOff = pantryOff.has(ing);
-    if (isOff) return { ing, state: 'pantry-off' };
-    return { ing, state: 'have' };
+    const isOff = pantryOff.has(ing.name);
+    if (isOff) return { ing: ing.name, amount: ing.amount, state: 'pantry-off' };
+    return { ing: ing.name, amount: ing.amount, state: 'have' };
   });
 
   const coreTotal = core.length;
@@ -263,7 +271,7 @@ function scoreRecipe(recipe, cupboard, pantryOff, substitutions) {
 
   return {
     recipe, status, score, coreResults, suppResults, pantryResults,
-    coreMissing, swapNotes,
+    coreMissing, suppMissing, swapNotes,
   };
 }
 
@@ -333,6 +341,16 @@ function renderCard(scored) {
     const meta = document.createElement('div');
     meta.className = 'card-meta';
 
+    if (recipe.servings != null) {
+      const servingsSpan = document.createElement('span');
+      servingsSpan.textContent = `Serves ${recipe.servings}`;
+      meta.appendChild(servingsSpan);
+
+      const servSep = document.createElement('span');
+      servSep.textContent = ' · ';
+      meta.appendChild(servSep);
+    }
+
     const timeSpan = document.createElement('span');
     timeSpan.textContent = `${recipe.prep_minutes}m prep · ${recipe.cook_minutes}m cook`;
     meta.appendChild(timeSpan);
@@ -392,7 +410,8 @@ function renderCard(scored) {
   if (coreMissing.length > 0) {
     const buyLine = document.createElement('div');
     buyLine.className = 'card-line';
-    buyLine.innerHTML = `<span class="line-label">Buy</span><span class="buy-items">${coreMissing.join(', ')}</span>`;
+    const buyText = coreMissing.map(m => m.amount ? `${m.name} (${m.amount})` : m.name).join(', ');
+    buyLine.innerHTML = `<span class="line-label">Buy</span><span class="buy-items">${buyText}</span>`;
     lines.appendChild(buyLine);
   }
 
@@ -524,9 +543,9 @@ function buildSuggestions() {
     const ings = r.ingredients;
     for (const tier of ['core', 'supporting']) {
       for (const ing of (ings[tier] || [])) {
-        const key = normalise(ing);
+        const key = normalise(ing.name);
         const keyStr = [...key].sort().join('|');
-        if (!seen.has(keyStr)) { seen.add(keyStr); out.push(ing); }
+        if (!seen.has(keyStr)) { seen.add(keyStr); out.push(ing.name); }
       }
     }
   }
@@ -685,7 +704,7 @@ function renderFilters() {
 
 function openModal(scored) {
   closeModal();
-  const { recipe, status, coreResults, suppResults, coreMissing, swapNotes } = scored;
+  const { recipe, status, coreResults, suppResults, coreMissing, suppMissing, swapNotes } = scored;
 
   const overlay = document.createElement('div');
   overlay.id = 'recipe-modal';
@@ -722,6 +741,13 @@ function openModal(scored) {
   badgeEl.className = `status-badge ${STATUS_CLASSES[status]}`;
   badgeEl.textContent = statusLabel(status, coreMissing.length);
 
+  let servingsEl = null;
+  if (recipe.servings != null) {
+    servingsEl = document.createElement('span');
+    servingsEl.className = 'modal-servings';
+    servingsEl.textContent = `Serves ${recipe.servings}`;
+  }
+
   const timeEl = document.createElement('span');
   timeEl.className = 'modal-time';
   timeEl.textContent = `${recipe.prep_minutes}m prep + ${recipe.cook_minutes}m cook`;
@@ -734,7 +760,8 @@ function openModal(scored) {
     pipsEl.appendChild(pip);
   }
 
-  sub.append(badgeEl, timeEl, pipsEl);
+  if (servingsEl) sub.append(badgeEl, servingsEl, timeEl, pipsEl);
+  else sub.append(badgeEl, timeEl, pipsEl);
   hdr.append(titleRow, sub);
   box.appendChild(hdr);
 
@@ -799,15 +826,32 @@ function openModal(scored) {
     box.appendChild(teachSection);
   }
 
-  // ── Footer: Cook it button ──
-  if (status === 'tonight' || status === 'swaps') {
+  // ── Footer: Add to shopping list / Cook it buttons ──
+  const hasMissing = coreMissing.length > 0 || suppMissing.length > 0;
+  if (hasMissing || status === 'tonight' || status === 'swaps') {
     const footer = document.createElement('div');
     footer.className = 'modal-footer';
-    const cookBtn = document.createElement('button');
-    cookBtn.className = 'cook-btn';
-    cookBtn.textContent = 'Cooked this — clear from cupboard';
-    cookBtn.addEventListener('click', () => cookIt(recipe, coreResults));
-    footer.appendChild(cookBtn);
+
+    if (hasMissing) {
+      const addBtn = document.createElement('button');
+      addBtn.className = 'shopping-add-btn';
+      addBtn.textContent = 'Add missing to shopping list';
+      addBtn.addEventListener('click', () => {
+        addMissingToShoppingList(scored);
+        addBtn.textContent = 'Added';
+        addBtn.disabled = true;
+      });
+      footer.appendChild(addBtn);
+    }
+
+    if (status === 'tonight' || status === 'swaps') {
+      const cookBtn = document.createElement('button');
+      cookBtn.className = 'cook-btn';
+      cookBtn.textContent = 'Cooked this — clear from cupboard';
+      cookBtn.addEventListener('click', () => cookIt(recipe, coreResults));
+      footer.appendChild(cookBtn);
+    }
+
     box.appendChild(footer);
   }
 
@@ -830,8 +874,15 @@ function makeIngRow(result, isSupp) {
   const dot = document.createElement('span');
   dot.className = 'modal-ing-dot';
   const nameEl = document.createElement('span');
+  nameEl.className = 'modal-ing-name';
   nameEl.textContent = result.ing;
   li.append(dot, nameEl);
+  if (result.amount) {
+    const amountEl = document.createElement('span');
+    amountEl.className = 'modal-ing-amount';
+    amountEl.textContent = result.amount;
+    li.appendChild(amountEl);
+  }
   if (result.state === 'swap' && result.note) {
     const note = document.createElement('span');
     note.className = 'modal-ing-note';
@@ -861,6 +912,202 @@ function cookIt(recipe, coreResults) {
 }
 
 // ---------------------------------------------------------------------------
+// Shopping list
+// ---------------------------------------------------------------------------
+
+function makeShoppingId() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+}
+
+function addMissingToShoppingList(scored) {
+  const { recipe, coreMissing, suppMissing } = scored;
+  const items = [...coreMissing, ...suppMissing];
+  if (items.length === 0) return;
+
+  for (const item of items) {
+    const alreadyListed = shoppingList.some(s =>
+      !s.checked && s.recipe === recipe.name && looseEqual(s.name, item.name)
+    );
+    if (alreadyListed) continue;
+    shoppingList.push({
+      id: makeShoppingId(),
+      name: item.name,
+      amount: item.amount,
+      recipe: recipe.name,
+      checked: false,
+    });
+  }
+
+  saveState();
+  renderShoppingBadge();
+  renderShoppingPanelContent();
+}
+
+function toggleShoppingItem(id) {
+  const item = shoppingList.find(s => s.id === id);
+  if (!item) return;
+  item.checked = !item.checked;
+  if (item.checked) addIngredient(item.name); // flows straight into the cupboard
+  saveState();
+  renderShoppingBadge();
+  renderShoppingPanelContent();
+}
+
+function clearCheckedShoppingItems() {
+  shoppingList = shoppingList.filter(s => !s.checked);
+  saveState();
+  renderShoppingBadge();
+  renderShoppingPanelContent();
+}
+
+function clearAllShoppingItems() {
+  if (shoppingList.length === 0) return;
+  if (!confirm('Clear the entire shopping list?')) return;
+  shoppingList = [];
+  saveState();
+  renderShoppingBadge();
+  renderShoppingPanelContent();
+}
+
+function renderShoppingBadge() {
+  const badge = document.getElementById('shopping-badge');
+  if (!badge) return;
+  const count = shoppingList.filter(s => !s.checked).length;
+  badge.textContent = String(count);
+  badge.hidden = count === 0;
+}
+
+function openShoppingPanel() {
+  closeModal();
+  closeShoppingPanel();
+
+  const overlay = document.createElement('div');
+  overlay.id = 'shopping-panel';
+  overlay.className = 'modal-overlay';
+
+  const box = document.createElement('div');
+  box.className = 'modal-box shopping-box';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+
+  const hdr = document.createElement('div');
+  hdr.className = 'modal-hdr';
+
+  const titleRow = document.createElement('div');
+  titleRow.className = 'modal-title-row';
+
+  const titleEl = document.createElement('h2');
+  titleEl.className = 'modal-title';
+  titleEl.textContent = 'Shopping list';
+
+  const closeBtn = document.createElement('button');
+  closeBtn.className = 'modal-close';
+  closeBtn.textContent = '×';
+  closeBtn.setAttribute('aria-label', 'Close');
+  closeBtn.addEventListener('click', closeShoppingPanel);
+
+  titleRow.append(titleEl, closeBtn);
+  hdr.appendChild(titleRow);
+  box.appendChild(hdr);
+
+  const content = document.createElement('div');
+  content.id = 'shopping-panel-content';
+  content.className = 'modal-section';
+  box.appendChild(content);
+
+  overlay.appendChild(box);
+  document.body.appendChild(overlay);
+  document.body.style.overflow = 'hidden';
+
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) closeShoppingPanel();
+  });
+
+  const handleEsc = (e) => { if (e.key === 'Escape') closeShoppingPanel(); };
+  document.addEventListener('keydown', handleEsc);
+  overlay._escHandler = handleEsc;
+
+  renderShoppingPanelContent();
+}
+
+function closeShoppingPanel() {
+  const panel = document.getElementById('shopping-panel');
+  if (panel) {
+    if (panel._escHandler) document.removeEventListener('keydown', panel._escHandler);
+    panel.remove();
+    document.body.style.overflow = '';
+  }
+}
+
+function renderShoppingPanelContent() {
+  const content = document.getElementById('shopping-panel-content');
+  if (!content) return;
+  content.innerHTML = '';
+
+  if (shoppingList.length === 0) {
+    const empty = document.createElement('p');
+    empty.className = 'shopping-empty';
+    empty.textContent = 'Nothing on your list yet — open a recipe and add its missing ingredients.';
+    content.appendChild(empty);
+    return;
+  }
+
+  const controls = document.createElement('div');
+  controls.className = 'shopping-controls';
+
+  const clearCheckedBtn = document.createElement('button');
+  clearCheckedBtn.type = 'button';
+  clearCheckedBtn.className = 'shopping-clear-btn';
+  clearCheckedBtn.textContent = 'Clear checked';
+  clearCheckedBtn.addEventListener('click', clearCheckedShoppingItems);
+
+  const clearAllBtn = document.createElement('button');
+  clearAllBtn.type = 'button';
+  clearAllBtn.className = 'shopping-clear-btn';
+  clearAllBtn.textContent = 'Clear all';
+  clearAllBtn.addEventListener('click', clearAllShoppingItems);
+
+  controls.append(clearCheckedBtn, clearAllBtn);
+  content.appendChild(controls);
+
+  // Group by recipe, preserving first-seen order
+  const groups = new Map();
+  for (const item of shoppingList) {
+    if (!groups.has(item.recipe)) groups.set(item.recipe, []);
+    groups.get(item.recipe).push(item);
+  }
+
+  const list = document.createElement('div');
+  list.className = 'shopping-list';
+  for (const [recipeName, items] of groups) {
+    const groupLbl = document.createElement('div');
+    groupLbl.className = 'shopping-group-label';
+    groupLbl.textContent = recipeName;
+    list.appendChild(groupLbl);
+    for (const item of items) list.appendChild(makeShoppingRow(item));
+  }
+  content.appendChild(list);
+}
+
+function makeShoppingRow(item) {
+  const row = document.createElement('label');
+  row.className = 'shopping-row' + (item.checked ? ' shopping-row-checked' : '');
+
+  const cb = document.createElement('input');
+  cb.type = 'checkbox';
+  cb.checked = item.checked;
+  cb.addEventListener('change', () => toggleShoppingItem(item.id));
+
+  const text = document.createElement('span');
+  text.className = 'shopping-row-text';
+  text.textContent = item.amount ? `${item.name} — ${item.amount}` : item.name;
+
+  row.append(cb, text);
+  return row;
+}
+
+// ---------------------------------------------------------------------------
 // Bootstrap
 // ---------------------------------------------------------------------------
 
@@ -879,6 +1126,11 @@ async function init() {
     addIngredient(input.value);
     input.value = '';
   });
+
+  // Shopping list panel
+  const shoppingToggle = document.getElementById('shopping-toggle');
+  if (shoppingToggle) shoppingToggle.addEventListener('click', openShoppingPanel);
+  renderShoppingBadge();
 
   // Mobile rail toggle
   const railToggle = document.getElementById('rail-toggle');

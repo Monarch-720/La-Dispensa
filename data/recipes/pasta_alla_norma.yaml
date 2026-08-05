@@ -1,4 +1,5 @@
 name: Pasta alla Norma
+servings: 4
 prep_minutes: 15
 cook_minutes: 30
 complexity: 2
@@ -11,22 +12,22 @@ teaches: >
   rich aubergine together.
 ingredients:
   core:
-    - spaghetti
-    - aubergine
-    - tinned tomatoes
-    - ricotta salata
+    - spaghetti: 400g
+    - aubergine: 2 medium (about 600g), cut into 2cm cubes
+    - tinned tomatoes: 400g (1 tin)
+    - ricotta salata: 80g, to crumble over
   supporting:
-    - basil
-    - onion
+    - basil: a generous handful of leaves
+    - onion: 1/2, finely diced
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried oregano
+    - olive oil: 100ml, for frying
+    - garlic: 2 cloves, minced
+    - table salt: 1 tsp, plus to taste
+    - black pepper: to taste
+    - dried oregano: 1 tsp
 method:
-  - Cut aubergine into 2cm cubes, toss with salt, leave in a colander 15 minutes, then pat dry.
-  - Fry aubergine in generous olive oil over high heat in batches until deeply golden. Drain on paper and set aside.
-  - In the same pan soften onion in olive oil. Add garlic, cook 1 minute. Add tomatoes and oregano, simmer 15 minutes.
-  - Cook pasta until al dente. Add fried aubergine to the sauce.
-  - Drain pasta, toss through the sauce. Plate and crumble ricotta salata over the top with fresh basil and black pepper.
+  - Cut the aubergine into 2cm cubes. Toss with salt and leave in a colander for 15 minutes to draw out excess moisture, then pat thoroughly dry with kitchen paper — dry aubergine browns instead of steaming.
+  - Fry the aubergine in generous olive oil over high heat, in batches, for 4-5 minutes per batch, until deeply golden on all sides. Drain on kitchen paper and set aside.
+  - In the same pan, soften the onion in a little olive oil over medium heat for 8 minutes. Add the garlic and cook for 1 minute until fragrant. Add the tomatoes and oregano, season, and simmer for 15 minutes, stirring occasionally, until thickened.
+  - Meanwhile, cook the pasta in well-salted water until al dente. Add the fried aubergine to the sauce for the final few minutes so it warms through and picks up flavour without turning mushy.
+  - Drain the pasta and toss it through the sauce. Plate and crumble the ricotta salata generously over the top, finishing with torn basil leaves and a grind of black pepper.

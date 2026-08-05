@@ -1,4 +1,5 @@
 name: Spaghetti all'Arrabbiata
+servings: 4
 prep_minutes: 5
 cook_minutes: 25
 complexity: 1
@@ -8,20 +9,21 @@ teaches: >
   carelessly it is just spicy; given time it is warm all the way through.
 ingredients:
   core:
-    - spaghetti
-    - tinned tomatoes
-    - dried chilli flakes
+    - spaghetti: 400g
+    - tinned tomatoes: 400g tin
+    - dried chilli flakes: 1-2 tsp, to taste
   supporting:
-    - flat leaf parsley
-    - parmesan
+    - flat leaf parsley: small handful, chopped
+    - pecorino romano: 20g, grated (optional, at the table)
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 3 tbsp
+    - garlic: 3 cloves, thinly sliced
+    - table salt: 1 tbsp, for the pasta water
+    - black pepper: to taste
 method:
-  - Warm olive oil in a wide pan over medium heat. Add garlic and chilli flakes and cook gently 2 minutes until fragrant — the garlic must not brown.
-  - Add tinned tomatoes and crush them. Season with salt. Simmer uncovered for 20-25 minutes until thick and the oil has risen to the surface.
-  - Bring well-salted water to the boil and cook pasta until al dente. Reserve a cup of pasta water before draining.
-  - Drain pasta and add to the sauce. Toss over medium heat for 1 minute, adding pasta water to loosen if needed. The sauce should cling rather than pool.
-  - Serve at once. No parmesan — the dish stands on its heat and acidity alone.
+  - Warm the olive oil in a wide pan over medium-low heat. Add the garlic and chilli flakes and let them sizzle gently for 2-3 minutes until the garlic turns pale gold and translucent — never brown, or the sauce turns bitter — and the chilli has visibly coloured the oil.
+  - Add the tinned tomatoes, crushing them with a spoon or your hands as they go in. Season with salt.
+  - Simmer uncovered for 20-25 minutes, stirring occasionally, until the sauce has thickened and reduced and a slick of oil has risen to the surface — the traditional sign a Roman sugo is ready.
+  - Meanwhile, bring a large pan of well-salted water to the boil and cook the spaghetti until al dente. Reserve a cup of the starchy pasta water just before draining.
+  - Drain the pasta and add it to the sauce. Toss over medium heat for 1 minute, adding a splash of pasta water if the sauce looks too thick — it should cling to the strands rather than pool in the bowl.
+  - Scatter over the parsley and serve at once, without cheese — the dish is traditionally left to stand on its heat and acidity alone. Offer pecorino at the table only for those who want it.

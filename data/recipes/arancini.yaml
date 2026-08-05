@@ -1,6 +1,7 @@
 name: Arancini al Ragù
+servings: 6
 prep_minutes: 60
-cook_minutes: 45
+cook_minutes: 60
 complexity: 3
 teaches: >
   Arancini teach the logic of breading in order: flour first (keys the surface),
@@ -12,27 +13,35 @@ teaches: >
   is hot.
 ingredients:
   core:
-    - arborio rice
-    - minced beef
-    - tinned tomatoes
-    - mozzarella
-    - eggs
-    - plain flour
-    - breadcrumbs
-    - parmesan
+    - arborio rice: 400g
+    - minced beef: 150g
+    - tinned tomatoes: 400g tin
+    - mozzarella: 150g, cut into small cubes
+    - eggs: 2, beaten
+    - plain flour: 100g
+    - breadcrumbs: 200g
+    - parmesan: 60g, grated
   supporting:
-    - onion
-    - dry red wine
-    - frozen peas
+    - minced pork: 150g
+    - onion: 1 small, finely chopped
+    - dry red wine: 100ml
+    - frozen peas: 100g
+    - saffron: a generous pinch of threads or 1/4 tsp powder
+    - unsalted butter: 30g
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried bay leaves
+    - olive oil: for frying, plus 2 tbsp for the ragù
+    - garlic: 2 cloves, crushed
+    - table salt: 1 tsp
+    - black pepper: to taste
+    - dried bay leaves: 1
 method:
-  - Cook the rice risotto-style, stirring into warm stock a ladleful at a time until absorbed. Beat in parmesan. Spread on a tray, cool completely, then refrigerate 1 hour.
-  - Brown mince in olive oil, then add onion, garlic, tomatoes, peas and bay. Cook until very thick with no pooling liquid. Season and cool completely.
-  - Wet hands. Take a handful of rice, flatten, place a cube of mozzarella and a spoonful of ragù in the centre. Close the rice around it and shape into a ball or cone. Refrigerate 30 minutes.
-  - Set up a breading station — flour, beaten egg, breadcrumbs in three separate bowls. Coat each arancino in flour, then egg, then breadcrumbs. Press firmly.
-  - Fry at 180°C in deep oil for 4-5 minutes, turning, until golden all over. Drain and rest 2 minutes before serving.
+  - Bring a litre of well-salted water to the boil and add the arborio rice. Cook at a steady boil, stirring occasionally, for 15-18 minutes until all the water is absorbed and the rice is dense and tender — this absorption method, not a stirred risotto, is what gives arancini rice its compact, sliceable texture.
+  - A few minutes before the rice is done, stir in the saffron so its colour spreads evenly through the grains. Once the water is gone, take the pan off the heat and beat in the butter and parmesan until the rice turns glossy and slightly sticky.
+  - Spread the rice out on a large tray in a thin, even layer and leave to cool completely, then cover and refrigerate for at least 1 hour — it must be cold and firm enough to shape without collapsing.
+  - Meanwhile, brown the minced beef and pork together in olive oil over high heat for 5-6 minutes, breaking the meat up with a spoon, until no pink remains. Add the onion and garlic and cook for 3 minutes until softened.
+  - Add the red wine and let it bubble for 1-2 minutes until mostly evaporated. Add the tomatoes, peas and bay leaf, season, and simmer uncovered for 30-35 minutes, stirring occasionally, until thick enough that a spoon drawn through leaves a clear trail with no pooling liquid. Discard the bay leaf and cool completely — a wet ragù is the single biggest cause of arancini bursting in the fryer.
+  - Wet your hands to stop the rice sticking. Take a handful of the cold rice, flatten it in your palm, and press a shallow well in the centre. Fill with a cube of mozzarella and a heaped teaspoon of the cold ragù.
+  - Close the rice around the filling and shape firmly into a ball or cone, patching any gaps with extra rice so the filling is completely sealed inside. Refrigerate the shaped arancini for 30 minutes to firm up further.
+  - Set up a breading station with the flour, beaten egg and breadcrumbs in three separate shallow bowls. Coat each arancino first in flour, then egg, then breadcrumbs, pressing the crumbs on firmly to form a complete shell.
+  - Heat the frying oil to 175-180°C — a cube of bread dropped in should turn golden in about 30 seconds. Fry the arancini in batches for 4-5 minutes, turning occasionally, until deep golden and crisp all over.
+  - Drain on kitchen paper and rest for a couple of minutes before serving — the filling inside stays extremely hot.

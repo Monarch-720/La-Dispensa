@@ -1,4 +1,5 @@
 name: Stracciatella
+servings: 4
 prep_minutes: 5
 cook_minutes: 10
 complexity: 1
@@ -9,18 +10,19 @@ teaches: >
   a solid omelette. Stop stirring and it sets in one piece.
 ingredients:
   core:
-    - eggs
-    - chicken stock
-    - parmesan
+    - eggs: 4
+    - chicken stock: 1.2 liters
+    - parmesan: 50g, finely grated
   supporting:
-    - lemon
-    - flat leaf parsley
+    - lemon: zest of 1/2, plus a few drops of juice
+    - flat leaf parsley: small handful, chopped
+    - nutmeg: 1 pinch, freshly grated
   pantry:
-    - table salt
-    - black pepper
+    - table salt: to taste
+    - black pepper: to taste
 method:
-  - Bring stock to a steady simmer in a saucepan. Taste and season if needed — it is the base of the soup.
-  - Beat eggs with finely grated parmesan, a pinch of salt and a squeeze of lemon juice.
-  - While stirring the stock in a continuous circular motion, drizzle the egg mixture in a thin, steady stream.
-  - Keep stirring for 30-60 seconds as the egg cooks into fine ribbons. The moment strands form, remove from heat.
-  - Serve immediately with more parmesan, parsley and plenty of black pepper.
+  - Bring the stock to a steady simmer in a saucepan. Taste and season if needed — it is the base of the whole soup, so it needs to taste good on its own.
+  - In a bowl, beat the eggs with the finely grated parmesan, the lemon zest, nutmeg and a pinch of salt until smooth. Loosen the mixture with a small ladleful of the warm stock, whisked in — a thinner mixture breaks into fine shreds in the pot instead of clumping into one mass.
+  - While stirring the simmering stock in a continuous circular motion with one hand, drizzle in the egg mixture in a thin, steady stream with the other, keeping the stock at a gentle simmer rather than a hard boil.
+  - Keep stirring for about 2 minutes as the egg sets into fine ribbons (stracci) — countless little rags rather than a solid sheet. Off the heat, stir through the lemon juice, which cuts through the richness of the egg and cheese.
+  - Serve immediately, topped with extra parmesan, parsley and plenty of black pepper.

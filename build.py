@@ -71,6 +71,24 @@ def loose_equal(a: str, b: str) -> bool:
 
 
 # ---------------------------------------------------------------------------
+# Ingredient entries — each is either a bare string (name only, no amount) or
+# a single-key mapping {name: amount}, e.g. `- guanciale: 150g`.
+# ---------------------------------------------------------------------------
+
+def ingredient_name(entry) -> str:
+    if isinstance(entry, dict):
+        return str(next(iter(entry)))
+    return str(entry)
+
+
+def ingredient_amount(entry) -> str | None:
+    if isinstance(entry, dict):
+        value = next(iter(entry.values()))
+        return str(value) if value is not None else None
+    return None
+
+
+# ---------------------------------------------------------------------------
 # Loading
 # ---------------------------------------------------------------------------
 
@@ -203,6 +221,17 @@ def validate_recipe(recipe: dict, pantry: list[str], errors: list[str]) -> None:
             f"  The real failure mode is everything drifting to 2 — be specific about which applies."
         )
 
+    # --- Servings field ---
+    servings = recipe.get("servings")
+    if servings is None:
+        errors.append(
+            f"{path}: '{name}' is missing servings (required, integer > 0)."
+        )
+    elif not isinstance(servings, int) or isinstance(servings, bool) or servings <= 0:
+        errors.append(
+            f"{path}: '{name}' — servings must be an integer greater than zero, got {servings!r}."
+        )
+
     # --- Method field ---
     method = recipe.get("method")
     if not method:
@@ -222,9 +251,28 @@ def validate_recipe(recipe: dict, pantry: list[str], errors: list[str]) -> None:
                 )
 
     ings = recipe.get("ingredients", {})
-    core = ings.get("core") or []
-    supporting = ings.get("supporting") or []
-    pantry_ings = ings.get("pantry") or []
+    core_entries = ings.get("core") or []
+    supporting_entries = ings.get("supporting") or []
+    pantry_entries = ings.get("pantry") or []
+
+    core = [ingredient_name(e) for e in core_entries]
+    supporting = [ingredient_name(e) for e in supporting_entries]
+    pantry_ings = [ingredient_name(e) for e in pantry_entries]
+
+    # Every ingredient entry must carry an amount
+    for tier_name, entries in (
+        ("core", core_entries),
+        ("supporting", supporting_entries),
+        ("pantry", pantry_entries),
+    ):
+        for entry in entries:
+            amount = ingredient_amount(entry)
+            if not amount or not amount.strip():
+                errors.append(
+                    f"{path}: '{name}' — {tier_name} ingredient '{ingredient_name(entry)}' "
+                    f"is missing an amount (required, e.g. '400g' or 'to taste'). Use the "
+                    f"form `- {ingredient_name(entry)}: <amount>`."
+                )
 
     # Must have core ingredients
     if not core:
@@ -234,9 +282,7 @@ def validate_recipe(recipe: dict, pantry: list[str], errors: list[str]) -> None:
         )
 
     # No ingredient in both core and supporting
-    core_set = {normalise(i) for i in core}
     for s in supporting:
-        s_norm = normalise(s)
         for c in core:
             if loose_equal(s, c):
                 errors.append(
@@ -322,8 +368,8 @@ def build() -> None:
     all_recipe_ings: list[str] = []
     for r in recipes:
         ings = r.get("ingredients", {})
-        all_recipe_ings.extend(ings.get("core") or [])
-        all_recipe_ings.extend(ings.get("supporting") or [])
+        all_recipe_ings.extend(ingredient_name(e) for e in (ings.get("core") or []))
+        all_recipe_ings.extend(ingredient_name(e) for e in (ings.get("supporting") or []))
 
     # --- Pantry breadth check (reported against kitchen.yaml, not recipes) ---
     check_pantry_breadth(pantry, all_recipe_ings, errors)
@@ -346,6 +392,16 @@ def build() -> None:
 
     # --- Emit JSON ---
     DOCS.mkdir(exist_ok=True)
+
+    def emit_ingredients(ings: dict) -> dict:
+        return {
+            tier: [
+                {"name": ingredient_name(e), "amount": ingredient_amount(e)}
+                for e in (ings.get(tier) or [])
+            ]
+            for tier in ("core", "supporting", "pantry")
+        }
+
     output = {
         "pantry": pantry,
         "substitutions": sub_groups,
@@ -358,7 +414,8 @@ def build() -> None:
                 "prep_minutes": r.get("prep_minutes"),
                 "cook_minutes": r.get("cook_minutes"),
                 "complexity": r.get("complexity"),
-                "ingredients": r.get("ingredients", {}),
+                "servings": r.get("servings"),
+                "ingredients": emit_ingredients(r.get("ingredients", {})),
             }
             for r in recipes
         ],
@@ -378,7 +435,7 @@ def _overlap_report(recipes: list[dict]) -> None:
     core_counts: Counter = Counter()
     for r in recipes:
         for ing in (r.get("ingredients", {}).get("core") or []):
-            core_counts[_singularise(ing.lower())] += 1
+            core_counts[_singularise(ingredient_name(ing).lower())] += 1
 
     distinct = len(core_counts)
     solo = sum(1 for v in core_counts.values() if v == 1)

@@ -1,4 +1,5 @@
 name: Pasta e Fagioli
+servings: 4
 prep_minutes: 20
 cook_minutes: 50
 complexity: 1
@@ -7,26 +8,26 @@ teaches: >
   no roux needed. Teaches building body through ingredient choice rather than technique.
 ingredients:
   core:
-    - tinned tomatoes
-    - dried borlotti beans
-    - ditalini pasta
-    - chicken stock
-    - celery
-    - carrot
+    - tinned tomatoes: 400g tin
+    - dried borlotti beans: 250g, soaked overnight
+    - ditalini pasta: 200g
+    - chicken stock: 1.5 litres
+    - celery: 2 stalks, finely diced
+    - carrot: 1 large, finely diced
   supporting:
-    - guanciale
-    - rosemary
-    - parmesan
+    - guanciale: 100g, diced
+    - rosemary: 1 sprig
+    - parmesan: 40g, finely grated, plus extra to serve
   pantry:
-    - olive oil
-    - garlic
-    - onion
-    - table salt
-    - black pepper
-    - dried bay leaves
+    - olive oil: 2 tbsp
+    - garlic: 2 cloves, sliced
+    - onion: 1 medium, finely diced
+    - table salt: to taste
+    - black pepper: 1 tsp, coarsely ground, plus extra to serve
+    - dried bay leaves: 1 leaf
 method:
-  - Dice celery and carrot and cook in olive oil over medium-low heat for 10 minutes until soft and sweet.
-  - Add garlic and cook 1 minute. Add drained borlotti beans — mash roughly half against the side of the pot. Add tomatoes, rosemary sprig, bay leaf and stock. Season.
-  - Simmer 20 minutes until the broth is thick. Taste and adjust seasoning.
-  - Add ditalini directly to the pot. Stir often and add water if needed. Cook until pasta is just tender — it will carry on cooking in the residual heat.
-  - Remove bay and rosemary. Finish with a generous pour of olive oil and plenty of black pepper. Let sit 5 minutes before serving — the dish thickens as it stands.
+  - Dice the celery, carrot and onion. Put the diced guanciale in the pot cold with the olive oil and bring up to medium-low heat slowly, so the fat renders out gradually rather than frying. Once the fat starts to run, add the diced vegetables and cook for 10 minutes, stirring occasionally, until they are soft and sweet and the guanciale edges are lightly golden.
+  - Add the garlic and cook for 1 minute until fragrant but not coloured. Tip in the drained, soaked borlotti beans and mash roughly half of them against the side of the pot with a spoon — this is what gives the broth its body, not flour or cream. Add the tomatoes, rosemary sprig, bay leaf and chicken stock. Season lightly, remembering the guanciale and stock both already carry salt.
+  - Bring to a simmer and cook uncovered for 20 minutes, until the beans are fully tender through to the centre and the broth has reduced and thickened slightly. Taste and adjust the seasoning.
+  - Stir the ditalini directly into the pot. Cook, stirring often and adding a splash of water if the soup gets too thick, until the pasta is just tender — check 2 minutes before the packet time, since it keeps cooking in the residual heat and the pot should still look slightly loose rather than stiff.
+  - Remove the bay leaf and rosemary sprig. Finish with a generous pour of olive oil, the grated parmesan and plenty of black pepper, stirring them through off the heat so the cheese turns silky rather than stringy. Let the soup sit for 5 minutes before serving — it thickens noticeably, almost to a stew, as it stands.

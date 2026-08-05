@@ -1,4 +1,5 @@
 name: Spaghetti alla Carbonara
+servings: 4
 prep_minutes: 10
 cook_minutes: 20
 complexity: 3
@@ -9,18 +10,18 @@ teaches: >
   heat management — not recipe knowledge.
 ingredients:
   core:
-    - spaghetti
-    - eggs
-    - parmesan
-  supporting:
-    - guanciale
-    - pecorino romano
+    - spaghetti: 400g
+    - eggs: 6, yolks only (whites reserved for another use)
+    - guanciale: 150g, cut into lardons
+    - pecorino romano: 100g, finely grated
+  supporting: []
   pantry:
-    - black pepper
-    - table salt
+    - black pepper: 1 1/2 tsp, coarsely ground
+    - table salt: for the pasta water
 method:
-  - Cut guanciale into lardons. Place in a cold pan and bring to medium heat slowly — the fat should render gradually, not fry. Cook until the edges are slightly crisp. Turn off heat but leave in pan.
-  - Beat eggs and extra yolks together with very finely grated pecorino and parmesan. Add a generous amount of black pepper. The mixture should be thick and glossy.
-  - Cook spaghetti in well-salted water until al dente. Reserve at least 200ml pasta water before draining.
-  - Drain pasta and immediately add to the guanciale pan (off the heat). Toss for 30 seconds to coat in the fat.
-  - Add the egg mixture and toss vigorously, adding pasta water a splash at a time until the sauce is silky and coats every strand. The moment it looks thick enough, stop — it continues to set on the plate. If it scrambles, you were over the heat. Serve at once.
+  - Cut the guanciale into lardons roughly 1cm thick. Place in a cold pan and bring up to medium heat slowly, so the fat renders gradually rather than fries — cook for 6-8 minutes until the edges turn just crisp. Turn off the heat and leave the guanciale sitting in its rendered fat.
+  - While the guanciale renders, whisk the egg yolks in a bowl with the finely grated pecorino and a generous amount of black pepper. Whisk until thick and glossy with no dry streaks of cheese — this is your sauce, not a garnish.
+  - Bring a large pot of well-salted water to the boil and cook the spaghetti until al dente, 1 minute short of the packet time. Just before draining, reserve at least 200ml of the starchy pasta water in a jug or mug.
+  - Drain the pasta and add it to the guanciale pan, off the heat entirely — check the pan is no longer hot to the touch. Toss for 30 seconds so every strand picks up the rendered fat.
+  - Add the yolk and pecorino mixture and toss vigorously off the heat, adding pasta water a splash at a time until the sauce is silky and coats every strand — it will look loose at first and then suddenly come together. The moment it looks thick enough, stop tossing; it continues to set on the plate from residual heat.
+  - If it scrambles into curds, the pan or pasta was too hot — there is no fixing it, only starting again with the heat further away. Serve immediately, with extra pecorino at the table.

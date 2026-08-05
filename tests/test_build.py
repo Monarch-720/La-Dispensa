@@ -13,7 +13,8 @@ import yaml
 # Make sure build.py is importable
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from build import normalise, loose_equal, check_pantry_breadth, validate_recipe, \
-    validate_substitution_groups, check_duplicate_names, _singularise
+    validate_substitution_groups, check_duplicate_names, _singularise, \
+    ingredient_name, ingredient_amount
 
 
 # ---------------------------------------------------------------------------
@@ -180,12 +181,37 @@ class TestPantryBreadth:
 
 
 # ---------------------------------------------------------------------------
+# Ingredient entry helpers (name/amount)
+# ---------------------------------------------------------------------------
+
+class TestIngredientHelpers:
+    def test_name_from_bare_string(self):
+        assert ingredient_name("guanciale") == "guanciale"
+
+    def test_name_from_dict(self):
+        assert ingredient_name({"guanciale": "150g"}) == "guanciale"
+
+    def test_amount_from_bare_string_is_none(self):
+        assert ingredient_amount("guanciale") is None
+
+    def test_amount_from_dict(self):
+        assert ingredient_amount({"guanciale": "150g"}) == "150g"
+
+
+# ---------------------------------------------------------------------------
 # Validation: per-recipe rules
 # ---------------------------------------------------------------------------
 
+def _with_amounts(entries):
+    """Wrap bare ingredient-name strings with a placeholder amount so tests that
+    aren't exercising amount validation don't trip it. Entries already given as
+    {name: amount} dicts pass through unchanged."""
+    return [e if isinstance(e, dict) else {e: "1 unit"} for e in entries]
+
+
 def _make_recipe(name="Test Dish", core=None, supporting=None, pantry_ings=None,
                  recipe_id="test", prep_minutes=15, cook_minutes=30, complexity=2,
-                 method=None):
+                 servings=4, method=None):
     return {
         "name": name,
         "_id": recipe_id,
@@ -193,11 +219,12 @@ def _make_recipe(name="Test Dish", core=None, supporting=None, pantry_ings=None,
         "prep_minutes": prep_minutes,
         "cook_minutes": cook_minutes,
         "complexity": complexity,
+        "servings": servings,
         "method": method if method is not None else ["Step one.", "Step two."],
         "ingredients": {
-            "core": core if core is not None else ["spaghetti", "eggs"],
-            "supporting": supporting if supporting is not None else [],
-            "pantry": pantry_ings if pantry_ings is not None else [],
+            "core": _with_amounts(core if core is not None else ["spaghetti", "eggs"]),
+            "supporting": _with_amounts(supporting if supporting is not None else []),
+            "pantry": _with_amounts(pantry_ings if pantry_ings is not None else []),
         },
     }
 
@@ -340,6 +367,82 @@ class TestTimeFields:
         combined = " ".join(comp_errors)
         assert "forgiving" in combined and "unforgiving" in combined, \
             "Error message must quote complexity definitions"
+
+
+# ---------------------------------------------------------------------------
+# Validation: servings field
+# ---------------------------------------------------------------------------
+
+class TestServingsField:
+    def test_servings_required(self):
+        recipe = _make_recipe()
+        del recipe["servings"]
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("servings" in e for e in errors)
+
+    def test_servings_must_be_positive(self):
+        recipe = _make_recipe(servings=0)
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("servings" in e for e in errors)
+
+    def test_servings_negative_rejected(self):
+        recipe = _make_recipe(servings=-2)
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("servings" in e for e in errors)
+
+    def test_servings_float_rejected(self):
+        recipe = _make_recipe(servings=2.5)
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("servings" in e for e in errors)
+
+    def test_servings_valid(self):
+        recipe = _make_recipe(servings=6)
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert not any("servings" in e for e in errors)
+
+
+# ---------------------------------------------------------------------------
+# Validation: ingredient amounts
+# ---------------------------------------------------------------------------
+
+class TestIngredientAmounts:
+    def test_bare_string_core_ingredient_missing_amount(self):
+        recipe = _make_recipe()
+        recipe["ingredients"]["core"] = ["spaghetti", "eggs"]  # no amounts
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("missing an amount" in e for e in errors)
+
+    def test_bare_string_supporting_ingredient_missing_amount(self):
+        recipe = _make_recipe(supporting=[])
+        recipe["ingredients"]["supporting"] = ["parmesan"]
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("missing an amount" in e and "parmesan" in e for e in errors)
+
+    def test_bare_string_pantry_ingredient_missing_amount(self):
+        recipe = _make_recipe(pantry_ings=[])
+        recipe["ingredients"]["pantry"] = ["black pepper"]
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("missing an amount" in e and "black pepper" in e for e in errors)
+
+    def test_empty_string_amount_rejected(self):
+        recipe = _make_recipe(core=[{"eggs": ""}])
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert any("missing an amount" in e for e in errors)
+
+    def test_dict_amount_passes(self):
+        recipe = _make_recipe(core=[{"spaghetti": "400g"}, {"eggs": "4"}])
+        errors = []
+        validate_recipe(recipe, pantry=[], errors=errors)
+        assert not any("missing an amount" in e for e in errors)
 
 
 # ---------------------------------------------------------------------------

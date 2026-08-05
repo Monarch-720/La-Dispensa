@@ -1,4 +1,5 @@
 name: Pasta agli Spinaci e Ricotta
+servings: 4
 prep_minutes: 15
 cook_minutes: 20
 complexity: 2
@@ -10,22 +11,23 @@ teaches: >
   mixture into a cohesive coating while the residual heat warms it through.
 ingredients:
   core:
-    - spaghetti
-    - spinach
-    - ricotta
-    - parmesan
+    - spaghetti: 400g
+    - spinach: 300g, washed
+    - ricotta: 250g
+    - parmesan: 60g, finely grated
   supporting:
-    - lemon
-    - onion
-    - nutmeg
+    - lemon: 1, zested
+    - onion: 1/2, finely diced
+    - nutmeg: a small pinch, freshly grated
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
+    - olive oil: 2 tbsp
+    - garlic: 1 clove, minced
+    - table salt: 1 tsp, plus to taste
+    - black pepper: to taste
 method:
-  - Bring a large pan of well-salted water to the boil. Cook pasta until al dente. Reserve 300ml pasta water before draining.
-  - Meanwhile soften onion in olive oil over medium heat 8 minutes. Add garlic 1 minute. Add spinach in batches and wilt down.
-  - Season spinach with nutmeg, salt and pepper.
-  - Drain pasta. Remove pan from heat. Add pasta to the spinach pan. Add ricotta, half the parmesan and a ladleful of pasta water. Toss gently off the heat until a creamy coating forms, adding more water if needed.
-  - Taste and adjust. Serve with lemon zest, remaining parmesan and black pepper.
+  - Bring a large pot of well-salted water to the boil and cook the pasta until al dente. Reserve about 300ml of the starchy pasta water in a jug before draining.
+  - Meanwhile, warm the olive oil in a wide pan over medium heat and soften the onion for 8 minutes, until translucent. Add the garlic and cook for 1 minute until fragrant.
+  - Add the spinach in batches, letting each batch wilt down for a minute before adding the next, until all the spinach has collapsed into the pan, about 3-4 minutes total.
+  - Season the spinach with the nutmeg, salt and pepper.
+  - Drain the pasta and remove the pan from the heat. Add the pasta to the spinach pan along with the well-drained ricotta, half the parmesan and a ladleful of the reserved pasta water. Toss gently off the heat for a minute, until a creamy coating forms around the pasta — add a little more pasta water if it looks tight or grainy.
+  - Taste and adjust the seasoning. Serve topped with the lemon zest, the remaining parmesan and a good grind of black pepper.

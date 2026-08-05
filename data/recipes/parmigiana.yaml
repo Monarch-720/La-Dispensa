@@ -1,4 +1,5 @@
 name: Parmigiana di Melanzane
+servings: 6
 prep_minutes: 30
 cook_minutes: 60
 complexity: 2
@@ -10,23 +11,24 @@ teaches: >
   minutes before cutting so the layers compress and slice cleanly.
 ingredients:
   core:
-    - aubergine
-    - tinned tomatoes
-    - mozzarella
-    - parmesan
-    - eggs
+    - aubergine: 3 large (about 1kg), sliced lengthways
+    - tinned tomatoes: 800g (2 tins)
+    - mozzarella: 400g, sliced, for layering
+    - parmesan: 100g, finely grated, for layering and topping
+    - eggs: 2, beaten, for coating the aubergine
   supporting:
-    - basil
-    - onion
+    - basil: a generous handful of leaves, for layering
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried oregano
+    - olive oil: 200ml, for shallow-frying
+    - plain flour: 100g, for dredging
+    - garlic: 2 cloves, minced
+    - table salt: 1 tsp, plus to taste for salting the aubergine
+    - black pepper: to taste
+    - dried oregano: 1 tsp
 method:
-  - Slice aubergine lengthways 5mm thick. Salt generously, layer in a colander, leave 20 minutes, then pat very dry.
-  - Beat eggs. Dip each aubergine slice in egg, then shallow-fry in olive oil in batches over medium-high heat until golden on both sides. Drain on paper.
-  - Soften onion in olive oil, add garlic and tomatoes, season and simmer 15 minutes to make a simple tomato sauce.
-  - Preheat oven to 200°C. Layer in a baking dish — sauce first, then aubergine, sliced mozzarella, parmesan and basil. Repeat, finishing with sauce and parmesan.
-  - Bake 35-40 minutes until bubbling and golden. Rest 20 minutes before serving.
+  - Slice the aubergines lengthways into 5mm-thick slices. Salt them generously on both sides, layer them in a colander set over a bowl, and leave for 30-40 minutes to draw out the excess moisture so they fry crisp rather than soggy. Pat very dry with kitchen paper before cooking.
+  - Dust each aubergine slice lightly in flour, shaking off the excess, then dip in the beaten egg. Shallow-fry in batches in hot olive oil over medium-high heat for 2-3 minutes per side, until golden brown. Drain on kitchen paper — every slice must be fully cooked at this stage, since it won't soften further once layered and baked.
+  - In a separate pan, warm a little olive oil over medium heat and cook the garlic for 1 minute until fragrant but not coloured. Add the tomatoes and oregano, season, and simmer for 15-20 minutes, stirring occasionally, until the sauce has thickened enough to coat the back of a spoon.
+  - Preheat the oven to 190°C. In a baking dish, spread a thin layer of tomato sauce, then a layer of fried aubergine, then sliced mozzarella, a scattering of parmesan and a few basil leaves. Repeat the layers until everything is used, finishing with a layer of sauce and a generous final layer of parmesan.
+  - Bake for 30-35 minutes, until the top is deeply golden and the sauce is bubbling at the edges of the dish.
+  - Rest for 20 minutes before serving — this allows the layers to compress so they slice cleanly rather than collapsing.

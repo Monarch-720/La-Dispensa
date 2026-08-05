@@ -1,6 +1,7 @@
 name: Minestrone
+servings: 6
 prep_minutes: 20
-cook_minutes: 40
+cook_minutes: 45
 complexity: 1
 teaches: >
   Minestrone teaches sequential layering: vegetables go in order of cooking time
@@ -9,25 +10,26 @@ teaches: >
   flour or roux.
 ingredients:
   core:
-    - tinned cannellini beans
-    - celery
-    - carrot
-    - courgette
-    - tinned tomatoes
+    - tinned cannellini beans: 400g (1 tin), drained and rinsed
+    - celery: 2 sticks, diced
+    - carrot: 2 medium, diced
+    - courgette: 1 medium, diced
+    - tinned tomatoes: 400g (1 tin)
   supporting:
-    - ditalini pasta
-    - onion
-    - flat leaf parsley
-    - parmesan
+    - potato: 2 medium, diced
+    - ditalini pasta: 100g
+    - onion: 1 medium, diced
+    - flat leaf parsley: a small handful, chopped
+    - parmesan: a rind about 5cm, plus 40g finely grated to serve
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried bay leaves
-    - dried oregano
+    - olive oil: 3 tbsp, plus more to finish
+    - garlic: 2 cloves, minced
+    - table salt: 1 tsp, plus to taste
+    - black pepper: to taste
+    - dried bay leaves: 1 leaf
+    - dried oregano: 1 tsp
 method:
-  - Dice onion, celery and carrot. Cook in olive oil over medium heat for 10 minutes until soft. Add garlic, bay and oregano.
-  - Add courgette and stir to coat. Add tomatoes and enough water to cover by 5cm. Season with salt.
-  - Simmer 20 minutes. Add drained beans and ditalini if using. Cook until pasta is just al dente — it will keep cooking.
-  - Adjust salt and pepper. Finish with a generous pour of olive oil and parmesan at the table.
+  - Dice the onion, celery and carrot into small, even pieces. Warm the olive oil in a large pot over medium heat and cook the vegetables for 10 minutes, stirring occasionally, until softened and translucent but not browned. Add the garlic, bay leaf and oregano and cook for 1 minute until fragrant.
+  - Add the potato and courgette and stir to coat in the oil for a minute — potato goes in with the harder vegetables since it takes longest to break down. Add the tomatoes, crushing them lightly with a spoon, then add enough water to cover everything by about 5cm. If you have a parmesan rind, drop it in now to simmer and season with salt.
+  - Bring to a simmer and cook, partially covered, for 25 minutes until the potato and other vegetables are tender. Add the drained beans and the ditalini, if using, and cook for a further 8-10 minutes until the pasta is just al dente — it will keep softening in the residual heat.
+  - Fish out the parmesan rind (if you used one) and the bay leaf. Taste and adjust the salt and pepper — the soup should taste rounded, not flat, and the starch from the beans and pasta should have thickened the broth on its own with no need for flour or cream. Ladle into bowls and finish each with a generous pour of olive oil, a scattering of parsley and grated parmesan at the table.

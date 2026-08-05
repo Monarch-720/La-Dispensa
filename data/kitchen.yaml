@@ -83,8 +83,47 @@ substitutions:
     members:
       - braising steak
       - beef shin
+      - veal shin
 
   - group: lamb
     members:
       - lamb cutlets
       - lamb chops
+
+  - group: escalopes
+    members:
+      - veal escalopes
+      - turkey escalopes
+      - pork escalopes
+
+  - group: sponge fingers
+    members:
+      - savoiardi
+      - sponge fingers
+
+  - group: marsala wine
+    members:
+      - marsala wine
+      - dry sherry
+      - brandy
+
+  - group: borlotti beans
+    members:
+      - dried borlotti beans
+      - tinned borlotti beans
+
+  - group: wheat flour
+    members:
+      - 00 flour
+      - plain flour
+
+  - group: small soup pasta
+    members:
+      - ditalini pasta
+      - macaroni
+      - conchigliette
+
+  - group: dried mushrooms
+    members:
+      - dried porcini
+      - dried mixed wild mushrooms

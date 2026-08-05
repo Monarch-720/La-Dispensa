@@ -1,4 +1,5 @@
 name: Pasta alla Gricia
+servings: 4
 prep_minutes: 5
 cook_minutes: 18
 complexity: 3
@@ -11,16 +12,14 @@ teaches: >
   vigorously off the heat until the sauce moves like a wave around the pan.
 ingredients:
   core:
-    - spaghetti
-    - guanciale
-    - pecorino romano
-  supporting:
-    - dry white wine
+    - spaghetti: 400g
+    - guanciale: 150g, cut into lardons
+    - pecorino romano: 80g, finely grated
   pantry:
-    - black pepper
+    - black pepper: 1 tbsp, coarsely ground
 method:
-  - Cut guanciale into lardons. Cook in a cold pan over medium heat, rendering slowly, until the fat is translucent and the edges crisp, 8-10 minutes. Deglaze with white wine if using; reduce completely. Remove guanciale but keep all the fat in the pan.
-  - Cook pasta in well-salted water until very al dente — it will finish cooking in the sauce. Reserve at least 400ml pasta water.
-  - Grate pecorino finely. Combine with a few tablespoons of pasta water and mix to a paste.
-  - Drain pasta, add to the guanciale fat pan off the heat. Add pasta water gradually, tossing constantly. Add pecorino paste and toss vigorously until the sauce emulsifies and coats every strand.
-  - Return guanciale. Grind over an aggressive amount of black pepper. Serve immediately.
+  - Cut the guanciale into lardons about 1cm thick. Place in a cold pan and bring up to medium heat gradually, letting the fat render slowly rather than frying — this takes 8-10 minutes, until the fat turns translucent and the edges crisp. Remove the guanciale with a slotted spoon, keeping all the rendered fat in the pan.
+  - Bring a large pot of well-salted water to the boil and cook the pasta until very al dente, about 1-2 minutes short of the packet time — it will finish cooking in the sauce. Reserve at least 400ml of the pasta water before draining.
+  - Finely grate the pecorino and combine it in a bowl with a few tablespoons of the hot pasta water, mixing until it forms a smooth, loose paste with no lumps.
+  - Drain the pasta and add it to the guanciale fat, off the heat. Add the pasta water gradually, a splash at a time, tossing constantly. Add the pecorino paste and toss vigorously until the sauce emulsifies into a glossy coating that clings to every strand — it should move like a wave around the pan, not sit in a puddle.
+  - Return the guanciale to the pan and toss through. Grind over a generous, aggressive amount of black pepper and serve immediately, while the sauce is still loose and hot.

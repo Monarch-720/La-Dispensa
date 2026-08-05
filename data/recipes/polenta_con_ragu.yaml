@@ -1,4 +1,5 @@
 name: Polenta con Ragù
+servings: 6
 prep_minutes: 15
 cook_minutes: 90
 complexity: 2
@@ -11,26 +12,27 @@ teaches: >
   which is why both cook simultaneously rather than sequentially.
 ingredients:
   core:
-    - polenta
-    - minced beef
-    - tinned tomatoes
-    - parmesan
-    - butter
+    - polenta: 250g
+    - minced beef: 500g
+    - tinned tomatoes: 2 x 400g tins
+    - parmesan: 60g, finely grated, plus extra to serve
+    - butter: 50g
   supporting:
-    - onion
-    - celery
-    - carrot
-    - dry red wine
-    - rosemary
+    - onion: 1 medium, finely diced
+    - celery: 1 stalk, finely diced
+    - carrot: 1 medium, finely diced
+    - dry red wine: 150ml
+    - rosemary: 1 sprig
   pantry:
-    - olive oil
-    - garlic
-    - table salt
-    - black pepper
-    - dried bay leaves
+    - olive oil: 2 tbsp
+    - garlic: 2 cloves, sliced
+    - table salt: to taste
+    - black pepper: to taste
+    - dried bay leaves: 1 leaf
 method:
-  - Brown mince in olive oil in batches over high heat. Set aside. Soften onion, celery and carrot in the same pan 10 minutes.
-  - Return mince, add garlic, rosemary and bay. Deglaze with wine. Add tomatoes, season, and simmer covered on the lowest heat for at least 60 minutes.
-  - When the ragù is nearly done, bring 1 litre well-salted water to the boil. Pour in polenta in a steady stream, whisking constantly.
-  - Switch to a wooden spoon. Stir every minute for 30-40 minutes over low heat until polenta pulls from the sides. Beat in butter and parmesan.
-  - Pour polenta onto plates or a board. Spoon ragù over the top.
+  - Brown the mince in olive oil in batches over high heat, breaking it up as little as possible so it colours rather than stews, about 4-5 minutes per batch. Set the browned mince aside. Soften the onion, celery and carrot in the same pan for 10 minutes over medium-low heat, scraping up the browned bits left behind by the meat.
+  - Return the mince to the pan with the garlic, rosemary and bay leaf. Pour in the red wine and let it bubble hard for 1-2 minutes, scraping the base until the fond lifts and the raw alcohol smell has cooked off.
+  - Add the tomatoes and season. Bring to a bare simmer, cover, and cook on the lowest heat for at least 60 minutes, stirring occasionally, until the sauce has turned deep red-brown and clings heavily to the spoon rather than pooling around it.
+  - When the ragù is nearly done, bring about 1.2 litres of well-salted water to the boil in a separate wide pot. Pour in the polenta in a thin, steady stream while whisking constantly to stop lumps forming.
+  - Switch to a wooden spoon once the polenta thickens, and drop the heat to its lowest setting. Stir every minute or so for 35-40 minutes, scraping the base and sides each time, until it pulls cleanly away from the pan and tastes fully grainy-soft rather than gritty. Beat in the butter and parmesan until glossy.
+  - Spoon the polenta onto plates or a board and top generously with the ragù.

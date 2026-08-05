@@ -78,18 +78,19 @@ recipe's JSON key). The file must include:
 
 ```yaml
 name: Unique Dish Name
+servings: 4
 teaches: >
   One or two sentences on the technique this dish drills. Not a method — the
   transferable principle.
 ingredients:
   core:
-    - arborio rice
-    - saffron
+    - arborio rice: 320g
+    - saffron: a large pinch
   supporting:
-    - shallot
+    - shallot: 1, finely diced
   pantry:
-    - olive oil
-    - table salt
+    - olive oil: 2 tbsp
+    - table salt: to taste
 ```
 
 Then run `python build.py` to validate and regenerate `docs/recipes.json`.
@@ -104,6 +105,20 @@ Then run `python build.py` to validate and regenerate `docs/recipes.json`.
 - An ingredient cannot appear in both `core` and `supporting`.
 - A `core` ingredient cannot match a global pantry staple (it would always be
   satisfied, making it useless as a gate).
+
+**Rules for ingredient amounts:**
+
+- Every ingredient entry — in `core`, `supporting`, and `pantry` alike — is a
+  single-key mapping of the ingredient's exact name to an amount string, e.g.
+  `- guanciale: 150g`. A bare string with no amount fails validation.
+- The name is still what's used for matching against the cupboard, pantry
+  staples, and substitution groups, so it must be worded exactly as it appears
+  elsewhere (`data/kitchen.yaml` substitution groups, other recipes for
+  duplicate-name checks). Only the amount is free text.
+- Amounts for genuinely variable seasoning can be qualitative ("to taste", "a
+  drizzle") rather than precise — the point is to inform the cook, not to
+  support unit conversion or scaling arithmetic (see "What is deliberately not
+  implemented" below).
 
 ---
 
@@ -152,6 +167,15 @@ treated as the same member.
 Two dishes with the same name would be indistinguishable in the UI. Names must
 be unique across the library.
 
+### 7. Missing ingredient amount
+Every `core`, `supporting`, and `pantry` entry must be a `name: amount` mapping.
+A bare string (no amount) fails validation — the shopping list and recipe view
+both depend on every ingredient carrying a quantity.
+
+### 8. Missing servings
+Every recipe must declare `servings` as an integer greater than zero. Amounts
+are only meaningful relative to a serving count.
+
 ---
 
 ## The twin-matcher trap
@@ -192,21 +216,37 @@ with no build step.
 
 ## What is deliberately not implemented
 
-**Quantities.** "500g pasta" vs "a handful of pasta" — normalising these across
-recipes and a user's cupboard would require a proper unit system and is out of
-scope. The app answers "can I cook this?" not "do I have enough?".
+**Unit conversion or scaling arithmetic.** Every ingredient carries a
+human-readable amount ("400g", "a large pinch", "to taste"), and every recipe
+declares `servings`, but the app does not do unit math — it won't scale
+"400g spaghetti, serves 4" to "300g, serves 3" for you, and it won't reconcile
+"200g" in your cupboard against "400g" a recipe calls for. The app answers
+"can I cook this, and with what?", not "do I have precisely enough?".
 
-**Cross-device sync.** Cupboard state lives in `localStorage`, per device. It
-works offline, needs no account, and has no server costs. If you add an
-ingredient on your phone, it won't appear on your laptop. This is intentional.
-
-**Method text.** Each recipe has a `teaches` field explaining the core technique,
-but no step-by-step method. There are excellent recipe sources for that; this
-app answers a different question.
+**Cross-device sync of the cupboard and shopping list.** Both live in
+`localStorage`, per device (unless you use household sync for the cupboard —
+see above). If you add an ingredient or a shopping list item on your phone, it
+won't appear on your laptop. This is intentional.
 
 **Quantities of substitutes.** If you're using pecorino instead of parmesan, the
-correct amount depends on context. The app surfaces the swap; you calibrate it.
+recipe's amount is for the original ingredient — the correct swapped amount
+depends on context. The app surfaces the swap; you calibrate the quantity.
 
 **Dietary filters.** The library is small enough to scan visually, and the tier
 ladder shows which ingredients you're missing. Adding filter UI is left to
 whoever maintains their own fork.
+
+---
+
+## Shopping list
+
+Each recipe's modal has an **"Add missing to shopping list"** button (shown
+whenever a core or supporting ingredient isn't in your cupboard) that copies
+those ingredients — with their amounts and the recipe they're for — into a
+persistent shopping list, grouped by recipe. Open it from the **Shopping
+list** button in the header.
+
+Ticking an item off marks it checked (struck through) and adds it straight to
+your cupboard, so it immediately counts toward matching future recipes.
+"Clear checked" removes ticked-off items; "Clear all" empties the list. Like
+the cupboard, the list lives in `localStorage` and is per-device.
